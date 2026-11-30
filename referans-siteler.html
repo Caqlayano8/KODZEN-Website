@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c14">
+  <title>Referans Siteler — Artrium AVM | KODZEN TEKNOLOJİ</title>
+  <meta name="description" content="KODZEN TEKNOLOJİ tarafından Artrium AVM için hazırlanan çok dilli web sitesi, içerik yönetimi, mağaza rehberi ve güvenli yönetici panelini keşfedin.">
+  <link rel="canonical" href="https://kodzen.tr/referans-siteler.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Artrium AVM — KODZEN Referans Projesi">
+  <meta property="og:description" content="Mağazaları, etkinlikleri ve ziyaretçi deneyimini bir araya getiren dijital platform.">
+  <meta property="og:url" content="https://kodzen.tr/referans-siteler.html">
+  <meta property="og:image" content="https://artriumavm.com.tr/assets/artrium-corridor-migros-shutter.png">
+  <meta property="og:site_name" content="KODZEN TEKNOLOJİ">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/bootstrap-icons/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="vendor/aos/aos.css">
+  <link rel="stylesheet" href="vendor/fonts/local-fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/themes.css">
+  <style>
+    #reference-page { overflow: hidden; }
+    #reference-page .ref-hero { position: relative; padding: clamp(64px, 9vw, 124px) 0 76px; }
+    #reference-page .ref-hero::before { content: ""; position: absolute; width: 560px; height: 560px; top: 5%; right: -240px; border-radius: 50%; background: radial-gradient(circle, rgba(0,196,160,.16), transparent 68%); pointer-events: none; }
+    #reference-page .ref-kicker { display: inline-flex; align-items: center; gap: 10px; padding: 8px 13px; border: 1px solid var(--border-teal); border-radius: 999px; color: var(--primary); font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; }
+    #reference-page .ref-kicker i { font-size: .9rem; }
+    #reference-page .ref-title { max-width: 730px; margin: 24px 0 20px; font-size: clamp(2.8rem, 6.7vw, 5.6rem); line-height: .99; letter-spacing: -.055em; }
+    #reference-page .ref-title em { color: var(--primary); font-style: normal; }
+    #reference-page .ref-lead { max-width: 600px; color: var(--text-muted); font-size: clamp(1.05rem, 1.5vw, 1.22rem); line-height: 1.8; }
+    #reference-page .ref-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    #reference-page .ref-actions .btn { display: inline-flex; align-items: center; gap: 9px; border-radius: 8px; padding: 13px 19px; font-weight: 650; }
+    #reference-page .ref-actions .btn-primary { background: var(--primary); border-color: var(--primary); color: #07120f; }
+    #reference-page .ref-actions .btn-outline-light { border-color: rgba(255,255,255,.2); color: var(--text-main); }
+    #reference-page .ref-note { color: var(--text-dim); font-size: .78rem; margin-top: 15px; }
+    #reference-page .ref-window { position: relative; margin: 22px 0 0 18px; padding: 12px; border: 1px solid rgba(255,255,255,.15); border-radius: 18px; background: linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035)); box-shadow: 0 32px 100px rgba(0,0,0,.45); transform: perspective(1100px) rotateY(-5deg) rotateX(2deg); }
+    #reference-page .ref-window-top { display: flex; align-items: center; gap: 7px; height: 32px; padding: 0 5px 10px; color: var(--text-dim); font: .68rem 'JetBrains Mono',monospace; }
+    #reference-page .ref-window-top i { width: 8px; height: 8px; border-radius: 50%; background: #ff6a5f; }
+    #reference-page .ref-window-top i:nth-child(2) { background: #ffc04d; }
+    #reference-page .ref-window-top i:nth-child(3) { background: #3dcc79; }
+    #reference-page .ref-window-top span { margin-left: 8px; }
+    #reference-page .ref-shot { position: relative; display: block; overflow: hidden; aspect-ratio: 1.46; border-radius: 10px; background: #12383b; }
+    #reference-page .ref-shot img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .65s ease; }
+    #reference-page .ref-shot:hover img { transform: scale(1.035); }
+    #reference-page .ref-shot::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent,rgba(4,18,20,.8)); pointer-events: none; }
+    #reference-page .ref-shot-caption { position: absolute; z-index: 1; left: 20px; right: 20px; bottom: 17px; display: flex; align-items: end; justify-content: space-between; gap: 12px; color: #fff; }
+    #reference-page .ref-shot-caption strong { display: block; font-size: 1rem; }
+    #reference-page .ref-shot-caption small { color: rgba(255,255,255,.74); }
+    #reference-page .ref-facts { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; margin-top: 24px; }
+    #reference-page .ref-fact { padding: 14px 12px; border: 1px solid var(--border); border-radius: 10px; background: rgba(255,255,255,.025); }
+    #reference-page .ref-fact b { display: block; color: #fff; font-size: 1rem; }
+    #reference-page .ref-fact span { color: var(--text-dim); font-size: .76rem; }
+    #reference-page .ref-section { padding: 92px 0; border-top: 1px solid var(--border); }
+    #reference-page .ref-section-title { max-width: 700px; margin: 15px 0 42px; font-size: clamp(2rem,4.5vw,3.6rem); letter-spacing: -.04em; line-height: 1.1; }
+    #reference-page .ref-feature { height: 100%; padding: 26px; border: 1px solid var(--border); border-radius: 16px; background: linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018)); transition: border-color .25s, transform .25s, background .25s; }
+    #reference-page .ref-feature:hover { transform: translateY(-4px); border-color: var(--border-teal); background: rgba(0,196,160,.045); }
+    #reference-page .ref-feature-icon { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--border-teal); border-radius: 12px; color: var(--primary); font-size: 1.2rem; }
+    #reference-page .ref-feature h3 { margin: 22px 0 9px; font-size: 1.08rem; }
+    #reference-page .ref-feature p { margin: 0; color: var(--text-muted); font-size: .94rem; line-height: 1.75; }
+    #reference-page .ref-security { position: relative; overflow: hidden; padding: clamp(28px,5vw,54px); border: 1px solid rgba(0,196,160,.25); border-radius: 20px; background: radial-gradient(ellipse at 100% 0,rgba(0,196,160,.14),transparent 45%),var(--bg-card); }
+    #reference-page .ref-security h2 { max-width: 620px; font-size: clamp(1.8rem,4vw,3rem); letter-spacing: -.04em; }
+    #reference-page .ref-security p { max-width: 680px; color: var(--text-muted); line-height: 1.8; }
+    #reference-page .ref-security-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    #reference-page .ref-security-list span { padding: 9px 12px; border: 1px solid rgba(255,255,255,.1); border-radius: 8px; color: #d7e8e5; background: rgba(0,0,0,.14); font-size: .82rem; }
+    #reference-page .ref-cta { padding: 70px 24px; text-align: center; border: 1px solid var(--border); border-radius: 20px; background: linear-gradient(120deg,rgba(0,196,160,.1),rgba(96,165,250,.07)); }
+    #reference-page .ref-cta h2 { font-size: clamp(2rem,4vw,3.3rem); letter-spacing: -.04em; }
+    #reference-page .ref-cta p { max-width: 620px; margin: 15px auto 24px; color: var(--text-muted); }
+    @media(max-width:991px) { #reference-page .ref-window { margin: 45px 0 0; transform: none; } }
+    @media(max-width:575px) { #reference-page .ref-hero { padding-top: 48px; } #reference-page .ref-facts { grid-template-columns: repeat(2,1fr); } #reference-page .ref-section { padding: 64px 0; } #reference-page .ref-shot-caption { left: 13px; bottom: 12px; } }
+    @media(prefers-reduced-motion:reduce) { #reference-page .ref-window,#reference-page .ref-feature,#reference-page .ref-shot img { transition: none; transform: none; } }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" id="mainNavbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-logo-text">KODZEN<span class="brand-brain"> {&#129504;}</span></span>
+      <span class="brand-sub">TEKNOLOJİ</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Menüyü aç/kapat">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto gap-1"></ul>
+    </div>
+  </div>
+</nav>
+
+<main id="reference-page">
+  <section class="ref-hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-up">
+          <span class="ref-kicker"><i class="bi bi-stars" aria-hidden="true"></i> KODZEN / REFERANS PROJESİ</span>
+          <h1 class="ref-title">Artrium’un<br><em>dijital buluşma</em><br>noktası.</h1>
+          <p class="ref-lead">Artrium AVM için mağazaları, kampanyaları ve ziyaretçi deneyimini bir araya getiren modern, çok dilli bir web platformu tasarladık ve geliştirdik.</p>
+          <div class="ref-actions">
+            <a class="btn btn-primary" href="https://artriumavm.com.tr/" target="_blank" rel="noopener noreferrer">Canlı siteyi ziyaret et <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline-light" href="iletisim.html">Benzer proje iste</a>
+          </div>
+          <p class="ref-note">Artrium AVM’nin herkese açık kurumsal sitesi.</p>
+        </div>
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="ref-window">
+            <div class="ref-window-top" aria-hidden="true"><i></i><i></i><i></i><span>artriumavm.com.tr</span></div>
+            <a class="ref-shot" href="https://artriumavm.com.tr/" target="_blank" rel="noopener noreferrer" aria-label="Artrium AVM canlı sitesini yeni sekmede aç">
+              <img src="https://artriumavm.com.tr/assets/artrium-corridor-migros-shutter.png" alt="Artrium Alışveriş ve Yaşam Merkezi mağaza koridoru" width="1600" height="900" fetchpriority="high">
+              <span class="ref-shot-caption"><span><strong>ARTRİUM AVM</strong><small>Alışveriş ve Yaşam Merkezi · Artvin</small></span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></span>
+            </a>
+          </div>
+          <div class="ref-facts" aria-label="Proje özellikleri">
+            <div class="ref-fact"><b>4 dil</b><span>Çok dilli deneyim</span></div>
+            <div class="ref-fact"><b>Yönetim</b><span>İçerik kontrolü</span></div>
+            <div class="ref-fact"><b>2 adım</b><span>Panel girişi</span></div>
+            <div class="ref-fact"><b>Mobil</b><span>Uyumlu tasarım</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section">
+    <div class="container">
+      <span class="ref-kicker"><i class="bi bi-grid-1x2" aria-hidden="true"></i> PROJEDE NELER VAR?</span>
+      <h2 class="ref-section-title">Ziyaretçinin ihtiyacı,<br>yönetimin kontrolü.</h2>
+      <div class="row g-3">
+        <div class="col-md-6 col-xl-4"><article class="ref-feature"><span class="ref-feature-icon"><i class="bi bi-shop-window" aria-hidden="true"></i></span><h3>Mağaza ve kat rehberi</h3><p>Mağazalar, kategoriler ve kat planları tek yerde; ziyaretçi aradığı markayı ve bulunduğu katı kolayca bulur.</p></article></div>
+        <div class="col-md-6 col-xl-4"><article class="ref-feature"><span class="ref-feature-icon"><i class="bi bi-sliders" aria-hidden="true"></i></span><h3>Yönetilebilir içerik</h3><p>Yetkili ekip mağaza logolarını, kampanyaları, etkinlikleri, görselleri ve sayfa bölümlerini yönetim panelinden güncelleyebilir.</p></article></div>
+        <div class="col-md-6 col-xl-4"><article class="ref-feature"><span class="ref-feature-icon"><i class="bi bi-translate" aria-hidden="true"></i></span><h3>Çok dilli erişim</h3><p>Türkçe, İngilizce, Arapça ve Gürcüce içerik desteğiyle farklı ziyaretçilere anlaşılır bir deneyim sunar.</p></article></div>
+        <div class="col-md-6 col-xl-4"><article class="ref-feature"><span class="ref-feature-icon"><i class="bi bi-megaphone" aria-hidden="true"></i></span><h3>Etkinlik ve kampanyalar</h3><p>Duyurular, kampanya görselleri ve açılış penceresi panelden düzenlenebilir; içerikler gerektiğinde yayına alınıp pasife çekilebilir.</p></article></div>
+        <div class="col-md-6 col-xl-4"><article class="ref-feature"><span class="ref-feature-icon"><i class="bi bi-chat-dots" aria-hidden="true"></i></span><h3>Ziyaretçi soru-cevap asistanı</h3><p>Mağaza, kat, kampanya ve ulaşım sorularına site içeriğinden yanıt veren KRTZEN rehberi ziyaretçiye hızlı yön bulma desteği sağlar.</p></article></div>
+        <div class="col-md-6 col-xl-4"><article class="ref-feature"><span class="ref-feature-icon"><i class="bi bi-universal-access" aria-hidden="true"></i></span><h3>Erişilebilirlik ve mobil uyum</h3><p>Klavye ile gezinme, ekran okuyucu etiketleri, yüksek kontrast seçenekleri ve küçük ekranlara uyum tasarıma dahil edildi.</p></article></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section">
+    <div class="container">
+      <div class="ref-security" data-aos="fade-up">
+        <span class="ref-kicker"><i class="bi bi-shield-lock" aria-hidden="true"></i> PANEL GÜVENLİĞİ</span>
+        <h2 class="mt-4">Yönetim paneli korumalı. Güvenlik görünmez kalmaz.</h2>
+        <p>Yönetici alanı ziyaretçi menüsünde yer almaz ve çok adımlı kimlik doğrulamayla korunur. Oturum ve istek doğrulama kontrolleri, giriş deneme sınırları ve hassas anahtarların şifreli saklanması yönetim altyapısına eklendi.</p>
+        <div class="ref-security-list">
+          <span><i class="bi bi-check2-circle me-1" aria-hidden="true"></i> TOTP iki adımlı doğrulama</span>
+          <span><i class="bi bi-check2-circle me-1" aria-hidden="true"></i> CSRF ve güvenli oturum denetimi</span>
+          <span><i class="bi bi-check2-circle me-1" aria-hidden="true"></i> Giriş denemesi sınırı</span>
+          <span><i class="bi bi-check2-circle me-1" aria-hidden="true"></i> Hassas anahtarlar şifreli saklanır</span>
+        </div>
+        <p class="ref-note mb-0 mt-3">Asistan, Artrium içeriğine bağlı soru-cevap rehberidir. Bu projedeki asistan üretken yapay zekâ olarak tanıtılmıyor; ihtiyaç halinde yapay zekâ özellikleri ayrıca tasarlanıp entegre edilebilir.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container pb-5">
+    <div class="ref-cta">
+      <span class="ref-kicker"><i class="bi bi-lightning-charge" aria-hidden="true"></i> DİJİTAL PROJENİZİ KONUŞALIM</span>
+      <h2 class="mt-4">Sizin için ne geliştirebiliriz?</h2>
+      <p>Kurumsal web sitesi, yönetim paneli, yapay zekâ entegrasyonu veya güvenlik odaklı özel yazılım projenizi birlikte planlayalım.</p>
+      <a class="btn btn-primary" href="iletisim.html">KODZEN ile iletişime geç <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+    <div><span class="brand-logo-text footer-logo-text">KODZEN<span class="brand-brain"> {&#129504;}</span></span><div class="brand-sub">TEKNOLOJİ</div></div>
+    <p class="mb-0 text-muted small">© <span id="copyrightYear"></span> KODZEN TEKNOLOJİ</p>
+    <a href="iletisim.html">İletişim <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+  </div>
+</footer>
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="vendor/aos/aos.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/transitions.js"></script>
+<script src="js/ticker.js"></script>
+<script src="js/google-translate.js"></script>
+<script src="js/page-animations.js"></script>
+<script src="js/navbar-fix.js?v=20261115"></script>
+<script>
+  const year = document.getElementById('copyrightYear');
+  if (year) year.textContent = new Date().getFullYear();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Artrium AVM Web Platformu",
+  "creator": {"@type": "Organization", "name": "KODZEN TEKNOLOJİ", "url": "https://kodzen.tr/"},
+  "url": "https://artriumavm.com.tr/",
+  "image": "https://artriumavm.com.tr/assets/artrium-corridor-migros-shutter.png",
+  "description": "Artrium AVM için geliştirilen çok dilli web platformu, yönetim paneli, mağaza rehberi ve kampanya yönetimi."
+}
+</script>
+</body>
+</html>
