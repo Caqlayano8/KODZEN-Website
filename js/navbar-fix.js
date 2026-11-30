@@ -60,6 +60,7 @@
       '    <li><a class="dropdown-item' + (path === 'referans-siteler.html' ? ' active' : '') + '" href="referans-siteler.html">Referans Siteler</a></li>',
       '  </ul>',
       '</li>',
+      '<li class="nav-item"><a class="nav-link' + (path === 'referans-siteler.html' ? ' active' : '') + '" href="referans-siteler.html">Referanslar</a></li>',
       '<li class="nav-item"><a class="nav-link' + (path === 'fiyatlar.html' ? ' active' : '') + '" href="fiyatlar.html">Fiyatlar</a></li>',
       '<li class="nav-item"><a class="nav-link' + (path === 'demo.html' ? ' active' : '') + '" href="demo.html">Demo</a></li>',
       '<li class="nav-item"><a class="nav-link' + (path === 'iletisim.html' ? ' active' : '') + '" href="iletisim.html">İletişim</a></li>'
