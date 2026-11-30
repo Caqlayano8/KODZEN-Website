@@ -778,7 +778,7 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "KODZEN TEKNOLOJİ",
-  "url": "https://kodzen.io",
+  "url": "https://kodzen.tr/",
   "logo": "https://kodzen.tr/images/logo.png",
   "description": "Yazılım geliştirme, GIS/SCADA sistemleri, akıllı web siteleri, SEO ve kurumsal BT Çözümleri.",
   "founder": {"@type": "Person", "name": "Çağlayan Kurtoğlu"},
@@ -791,119 +791,86 @@
 <script>
 (function() {
   const screen = document.getElementById('introScreen');
+  if (!screen) return;
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let alreadySeen = false;
+  try { alreadySeen = sessionStorage.getItem('kodzen_intro_done') === '1'; } catch (_) {}
+  if (reducedMotion || alreadySeen) {
+    screen.style.display = 'none';
+    return;
+  }
+
+  try { sessionStorage.setItem('kodzen_intro_done', '1'); } catch (_) {}
   const linesContainer = document.getElementById('introLines');
   const progressFill = document.getElementById('introProgressFill');
   const pctEl = document.getElementById('introPct');
   const logoName = document.getElementById('introLogoName');
   const logoSub = document.getElementById('introLogoSub');
-
-  // Particle canvas
   const canvas = document.getElementById('particleCanvas');
-  const ctx = canvas.getContext('2d');
-  let particles = [];
-  function resizeCanvas() {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-  }
-  resizeCanvas();
-  window.addEventListener('resize', resizeCanvas);
-
-  class Particle {
-    constructor() { this.reset(); }
-    reset() {
-      this.x = Math.random() * canvas.width;
-      this.y = Math.random() * canvas.height;
-      this.r = Math.random() * 2 + 0.5;
-      this.speed = Math.random() * 0.5 + 0.2;
-      this.angle = Math.random() * Math.PI * 2;
-      this.alpha = Math.random() * 0.5 + 0.1;
-      this.color = Math.random() > 0.7 ? '#00c4a0' : '#60a5fa';
-    }
-    update() {
-      this.x += Math.cos(this.angle) * this.speed;
-      this.y += Math.sin(this.angle) * this.speed;
-      this.angle += (Math.random() - 0.5) * 0.05;
-      if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) this.reset();
-    }
-    draw() {
-      ctx.beginPath();
-      ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-      ctx.fillStyle = this.color;
-      ctx.globalAlpha = this.alpha;
-      ctx.fill();
-      ctx.globalAlpha = 1;
-    }
-  }
-  for (let i = 0; i < 120; i++) particles.push(new Particle());
-
+  const ctx = canvas && canvas.getContext ? canvas.getContext('2d') : null;
+  const timers = [];
   let animId;
-  function animateParticles() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    particles.forEach(p => { p.update(); p.draw(); });
-    animId = requestAnimationFrame(animateParticles);
-  }
-  animateParticles();
 
-  // Terminal lines
-  const lines = [
-    { text: '$ <span class="cmd">./kodzen_boot --init</span>', delay: 200 },
-    { text: '<span class="ok">&#10004;</span> <span class="info">&#199;ekirdek sistem y&#252;kleniyor...</span>', delay: 500 },
-    { text: '<span class="ok">&#10004;</span> <span class="cmd">AI mod&#252;lleri ba&#351;lat&#305;l&#305;yor</span> <span class="dim">[GPT-4 &middot; Claude &middot; Gemini]</span>', delay: 800 },
-    { text: '<span class="ok">&#10004;</span> <span class="info">GIS/SCADA altyap&#305;s&#305; haz&#305;rlan&#305;yor...</span>', delay: 1100 },
-    { text: '<span class="ok">&#10004;</span> <span class="cmd">WhatsApp Bot servisi aktif</span> <span class="ok">&#9679; ONLINE</span>', delay: 1400 },
-    { text: '<span class="ok">&#10004;</span> <span class="info">G&#252;venlik duvar&#305; devreye al&#305;nd&#305;</span>', delay: 1700 },
-    { text: '<span class="warn">&#9654;</span> <span class="cmd">Web aray&#252;z&#252; olu&#351;turuluyor...</span>', delay: 2000 },
-    { text: '<span class="ok">&#10004;</span> <span class="info">Veritaban&#305; ba&#287;lant&#305;s&#305; kuruldu</span> <span class="dim">[PostgreSQL + MongoDB]</span>', delay: 2300 },
-    { text: '<span class="ok">&#10004;</span> <span class="cmd">G&#246;r&#252;nt&#252; render edildi</span> <span class="dim">[3840&#215;2160 @ 120fps]</span>', delay: 2600 },
-    { text: '<span class="ok">&#10004;</span> <span class="info">SEO optimizasyonu uyguland&#305;</span>', delay: 2900 },
-    { text: '<span class="ok">&#10004; S&#304;STEM HAZIR</span> &mdash; <span class="cmd">kodzen.io ba&#351;lat&#305;l&#305;yor...</span>', delay: 3200 },
-  ];
-
-  let progress = 0;
-  function animateProgress(target, duration) {
-    const start = progress;
-    const startTime = performance.now();
-    function step(now) {
-      const t = Math.min((now - startTime) / duration, 1);
-      progress = Math.round(start + (target - start) * t);
-      progressFill.style.width = progress + '%';
-      pctEl.textContent = progress + '%';
-      if (t < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-
-  // Show logo
-  setTimeout(() => {
-    logoName.classList.add('show');
-    logoSub.classList.add('show');
-  }, 100);
-
-  // Show terminal lines
-  lines.forEach((line, i) => {
-    setTimeout(() => {
-      const div = document.createElement('div');
-      div.className = 'intro-line';
-      div.innerHTML = '<span class="prompt">&#8250;</span> ' + line.text;
-      linesContainer.appendChild(div);
-      requestAnimationFrame(() => {
-        requestAnimationFrame(() => div.classList.add('show'));
-      });
-      // Animate progress
-      const pct = Math.round(((i + 1) / lines.length) * 100);
-      animateProgress(pct, 280);
-    }, line.delay);
-  });
-
-  // Finish and transition to site
-  setTimeout(() => {
-    cancelAnimationFrame(animId);
+  function finish() {
+    timers.forEach(clearTimeout);
+    if (animId) cancelAnimationFrame(animId);
     screen.classList.add('fade-out');
-    setTimeout(() => {
-      screen.style.display = 'none';
-      sessionStorage.setItem('kodzen_intro_done', '1');
-    }, 700);
-  }, 4200);
+    timers.push(setTimeout(() => { screen.style.display = 'none'; }, 360));
+  }
+
+  const skip = document.createElement('button');
+  skip.type = 'button';
+  skip.textContent = 'Atla';
+  skip.setAttribute('aria-label', 'Giriş animasyonunu atla');
+  skip.style.cssText = 'position:absolute;right:24px;bottom:22px;z-index:5;padding:9px 16px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(8,12,20,.75);color:#fff;font:inherit;cursor:pointer';
+  skip.addEventListener('click', finish);
+  screen.appendChild(skip);
+
+  if (ctx && canvas) {
+    const resize = () => { canvas.width = window.innerWidth; canvas.height = window.innerHeight; };
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+    const particles = Array.from({length: 36}, () => ({
+      x: Math.random() * canvas.width, y: Math.random() * canvas.height,
+      r: Math.random() * 1.5 + .5, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35
+    }));
+    const draw = () => {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(p => {
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = '#00c4a0'; ctx.globalAlpha = .45; ctx.fill();
+      });
+      ctx.globalAlpha = 1;
+      animId = requestAnimationFrame(draw);
+    };
+    draw();
+  }
+
+  timers.push(setTimeout(() => {
+    if (logoName) logoName.classList.add('show');
+    if (logoSub) logoSub.classList.add('show');
+  }, 40));
+
+  const lines = [
+    { text: '<span class="ok">&#10004;</span> KODZEN TEKNOLOJİ', delay: 100 },
+    { text: '<span class="info">Yazılım, yapay zeka ve dijital çözümler</span>', delay: 360 },
+    { text: '<span class="ok">&#10004;</span> Hoş geldiniz.', delay: 620 }
+  ];
+  lines.forEach((line, i) => timers.push(setTimeout(() => {
+    if (!linesContainer) return;
+    const row = document.createElement('div');
+    row.className = 'intro-line';
+    row.innerHTML = '<span class="prompt">&#8250;</span> ' + line.text;
+    linesContainer.appendChild(row);
+    requestAnimationFrame(() => row.classList.add('show'));
+    if (progressFill) progressFill.style.width = Math.round(((i + 1) / lines.length) * 100) + '%';
+    if (pctEl) pctEl.textContent = Math.round(((i + 1) / lines.length) * 100) + '%';
+  }, line.delay)));
+  timers.push(setTimeout(finish, 1050));
 })();
 </script>
 <script src="js/ticker.js"></script>
