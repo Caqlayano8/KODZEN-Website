@@ -167,6 +167,7 @@
       'fiyatlar.html': 'fiyatlar.html',
       'demo.html': 'demo.html',
       'iletisim.html': 'iletisim.html',
+      'referans-siteler.html': 'referans-siteler.html',
       'ai-gis.html': 'urunler',
       'ckmesaj.html': 'urunler',
       'whatsypzck.html': 'urunler',
@@ -196,6 +197,7 @@
       '<li class="nav-item"><a class="nav-link' + (active === 'scada.html' ? ' active' : '') + '" href="scada.html">SCADA</a></li>',
       '<li class="nav-item"><a class="nav-link' + (active === 'fiyatlar.html' ? ' active' : '') + '" href="fiyatlar.html">Fiyatlar</a></li>',
       '<li class="nav-item"><a class="nav-link' + (active === 'demo.html' ? ' active' : '') + '" href="demo.html">Demo</a></li>',
+      '<li class="nav-item"><a class="nav-link' + (active === 'referans-siteler.html' ? ' active' : '') + '" href="referans-siteler.html">Referanslar</a></li>',
       '<li class="nav-item"><a class="nav-link' + (active === 'iletisim.html' ? ' active' : '') + '" href="iletisim.html">İletişim</a></li>'
     ].join('');
   }
