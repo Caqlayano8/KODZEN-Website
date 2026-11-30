@@ -28,6 +28,8 @@
 
     var active = activeMap[path] || '';
     var isProducts = active === 'urunler';
+    var isSolutions = isProducts || ['robotik-kodlama.html', 'sosyal-medya-analiz.html', 'webgelistirme.html', 'siberguvenik.html', 'scada.html'].includes(path);
+    var isResources = ['teknoloji-blog.html', 'temalar.html', 'kodzen-tools.html', 'referans-siteler.html'].includes(path);
 
     nav.innerHTML = [
       '<li class="nav-item"><a class="nav-link' + (active === 'index.html' ? ' active' : '') + '" href="index.html">Ana Sayfa</a></li>',
