@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T19:25:53Z",
-  "total_posts": 26,
+  "updated_at": "2026-12-01T16:30:00Z",
+  "total_posts": 32,
   "category_counts": {
     "yazilim": 6,
     "ai": 6,
-    "robotik": 0,
+    "robotik": 6,
     "web": 6,
     "siber": 6,
     "kamera": 2
@@ -16,7 +16,7 @@
       "category_label": "Yazilim Gelistirme",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "image_url": null,
       "source": "GitHub Blog",
       "published_at": "2026-11-30T17:30:00Z",
@@ -29,14 +29,14 @@
       "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "summary_original": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
       "published_display": "2026-11-30",
-      "id": "4df68fd752e7"
+      "id": "13277aeaf06a"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
       "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private...",
-      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "image_url": null,
       "source": "GitHub Blog",
       "published_at": "2026-11-30T16:00:00Z",
@@ -49,14 +49,14 @@
       "title_original": "Private vulnerability reporting is reshaping open source security on GitHub",
       "summary_original": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private...",
       "published_display": "2026-11-30",
-      "id": "d35f1985f0fa"
+      "id": "96fa78145b03"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
       "title": "Art of play in the age of AI",
-      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
-      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
       "image_url": null,
       "source": "GitHub Blog",
       "published_at": "2026-11-25T16:00:00Z",
@@ -65,18 +65,18 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "Art of play in the age of AI Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog . Art of play in the age of AI Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog . GitHub Dev Platform",
+      "keywords": "Art of play in the age of AI Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog . Art of play in the age of AI Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog . GitHub Dev Platform",
       "title_original": "Art of play in the age of AI",
-      "summary_original": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+      "summary_original": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
       "published_display": "2026-11-25",
-      "id": "64114c650829"
+      "id": "586bc56c13ef"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
       "title": "How to choose the next safe step in application modernization",
       "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl...",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "image_url": null,
       "source": "GitHub Blog",
       "published_at": "2026-11-25T15:00:00Z",
@@ -89,7 +89,7 @@
       "title_original": "How to choose the next safe step in application modernization",
       "summary_original": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl...",
       "published_display": "2026-11-25",
-      "id": "7fb124d9fec0"
+      "id": "fa47a6271166"
     },
     {
       "category": "yazilim",
@@ -115,8 +115,8 @@
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
       "title": "These are the gifts developers will actually want",
-      "summary": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The G...",
-      "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The G...",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
       "image_url": null,
       "source": "GitHub Blog",
       "published_at": "2026-11-24T16:00:00Z",
@@ -125,11 +125,31 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "These are the gifts developers will actually want The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The G... These are the gifts developers will actually want The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The G... GitHub Dev Platform",
+      "keywords": "These are the gifts developers will actually want The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The G... These are the gifts developers will actually want The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The G... GitHub Dev Platform",
       "title_original": "These are the gifts developers will actually want",
-      "summary_original": "The developer you're shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The G...",
+      "summary_original": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The G...",
       "published_display": "2026-11-24",
-      "id": "cef4b509d6a2"
+      "id": "93f4cc1a93f9"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "image_url": null,
+      "source": "OpenAI News",
+      "published_at": "2026-12-01T16:30:00Z",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "Model"
+      ],
+      "keywords": "OpenAI and AWS expand partnership at re:Invent OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production. OpenAI and AWS expand partnership at re:Invent OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production. AI OpenAI Model",
+      "title_original": "OpenAI and AWS expand partnership at re:Invent",
+      "summary_original": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "published_display": "2026-12-01",
+      "id": "11f4882dfd5b"
     },
     {
       "category": "ai",
@@ -232,24 +252,124 @@
       "id": "2dce9fcc6ac0"
     },
     {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions - Tech.eu",
+      "summary": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions Tech.eu",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUFlQbEM3eUFaUnVhemozcmM4R0xKOFFZR21fZUZIdFE1N1V3SnlFQU1tT3dVYmZ0NWJXSWl2Q3N3TS1obVpWNjl0Vm1RVFl5UUlNY3I4a01fbGR0QllNeFI5QS1QYzVQQV9JN1podkMtWW1neFd6Tk9VMDhJQ0VtMG5JaGxFZ2kwZlk4NjFzdENwTl9HS0hRTTBUaWZIS2diT1I0MndnbWN2dHNxc3plb2w0QUVFWmRGRjljVV9CY25ISG5kak1DcmV5SXFYOGlEeVhDVVBJVVdSTEk3Vk1j?oc=5",
       "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-11-30T00:00:00Z",
+      "source": "Google News Robotics",
+      "published_at": "2026-12-01T14:00:58Z",
       "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
+        "Robotics",
+        "Automation",
+        "Industry"
       ],
-      "keywords": "Smart Biz iT builds a cyber coach for small businesses with dots Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav. Smart Biz iT builds a cyber coach for small businesses with dots Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav. AI OpenAI Model",
-      "title_original": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary_original": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "keywords": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions - Tech.eu Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions Tech.eu Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions - Tech.eu Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions Tech.eu Robotics Automation Industry",
+      "title_original": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions - Tech.eu",
+      "summary_original": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions Tech.eu",
+      "published_display": "2026-12-01",
+      "id": "c81b705a06d3"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens - Yahoo Finance",
+      "summary": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMENzVjdnNTk2cUNNc0JKaHdEV3pKY3Vrc3hPcXg2YkN2YXVWWFBTTTNxQkIzWHMydzZueXlPbWNWY1dvTjFQaGNTV0VEVHRhUjM1UHZFUTVkLVVxMndfOTNVYUR2Yk14d3liTDJCa0NLYUx1QnF2Yk9oV0N6eEp6ZjZSMA?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-11-30T13:02:00Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens - Yahoo Finance PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens Yahoo Finance PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens - Yahoo Finance PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens Yahoo Finance Robotics Automation Industry",
+      "title_original": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens - Yahoo Finance",
+      "summary_original": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens Yahoo Finance",
       "published_display": "2026-11-30",
-      "id": "5cd218e88578"
+      "id": "a36e2b22a6f1"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation",
+      "summary": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0tmTUhrS2VBY01ONGttMFdvME5oX2lELXNUbldYUDRkOWs1UjlCRUZGbEp5aFdGeGxkaGtOZlA0LUF6RkxoWEo2RUlCSkwwbk9memowMFhEQzloRGxCTGZJdWtxN3NrUUZBWnVLZklIRGxKTm9xZFIzZERxMXRncXJBWHNudXFPNENQbXBXcnpYdENYTW9zOVlwZ1BZZkhoTE9oVWt3T3JuYmgtcUpQUzVWOE8wWFFvaFU2Qw?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-11-25T15:16:41Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation Robotics Automation Industry",
+      "title_original": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation",
+      "summary_original": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation",
+      "published_display": "2026-11-25",
+      "id": "fa2ddee04bbc"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Gobano Robotics reports 99.5 percent success rate for autonomous laundry robot - Robotics & Automation News",
+      "summary": "Gobano Robotics reports 99.5 percent success rate for autonomous laundry robot Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZC1ubDU3dG01ajVncThzRkgyd0tCck1VVTRpWTViazh0Tl95ZXBPeDNZSE12RTVsZ1FDODlGV3dHYV85OFhfSFVIOHRDYWF5amltNmFHUzF3c1dqcVFBWFFRSXVUVDk5X2JJLWR4VUQwaUJJcEMzaEFzNFZGQU5vd2NpRURnLWZIZGNGNWVNZk0yVzV5Q0ZrQ0M0eFJDZ3ZMVGVvZnhlWGtMRk5DUnRuMUdhMlU0TDdhMDdzSVhqY2paWDhjMTlCVWFVUTZVUTBR?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-11-22T15:56:51Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Gobano Robotics reports 99.5 percent success rate for autonomous laundry robot - Robotics & Automation News Gobano Robotics reports 99.5 percent success rate for autonomous laundry robot Robotics & Automation News Gobano Robotics reports 99.5 percent success rate for autonomous laundry robot - Robotics & Automation News Gobano Robotics reports 99.5 percent success rate for autonomous laundry robot Robotics & Automation News Robotics Automation Industry",
+      "title_original": "Gobano Robotics reports 99.5 percent success rate for autonomous laundry robot - Robotics & Automation News",
+      "summary_original": "Gobano Robotics reports 99.5 percent success rate for autonomous laundry robot Robotics & Automation News",
+      "published_display": "2026-11-22",
+      "id": "1ad4417eb741"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Industrial automation: Growth and uncertainty on '27 docket - A3 Association for Advancing Automation",
+      "summary": "Industrial automation: Growth and uncertainty on '27 docket A3 Association for Advancing Automation",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUEoyV2Q0T1dteU9TaWlkaWJsMjFqd3ZuaXdGRnA4bXpxRUFyald6MnJoZkFPd3k0V3FrM2Y0QzFSNFNlRjZQUmZTQ3d6bC01bDh0S2RwRm45WmFPNmZRRkFlU3FQU3M1YXlmZTRQR1lkRkszMzRIRDI0SW1EdHBGRXFkX1BsbDIxajJpNGF3eXVsS2xYNEdudkN1WTJZaVpFMElGYWN2T3pCMkJu?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-11-19T20:32:42Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Industrial automation: Growth and uncertainty on '27 docket - A3 Association for Advancing Automation Industrial automation: Growth and uncertainty on '27 docket A3 Association for Advancing Automation Industrial automation: Growth and uncertainty on '27 docket - A3 Association for Advancing Automation Industrial automation: Growth and uncertainty on '27 docket A3 Association for Advancing Automation Robotics Automation Industry",
+      "title_original": "Industrial automation: Growth and uncertainty on '27 docket - A3 Association for Advancing Automation",
+      "summary_original": "Industrial automation: Growth and uncertainty on '27 docket A3 Association for Advancing Automation",
+      "published_display": "2026-11-19",
+      "id": "7094fce53cca"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "3 Industrial Robotics Stocks For Investors Watching The US Automation Boom - Yahoo Finance",
+      "summary": "3 Industrial Robotics Stocks For Investors Watching The US Automation Boom Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkhTLUF4WEU5WkFpVW1lVW1zenQ5cTI1bTRPeUNFNzJxczBUYU9NdnJybmVSSnJ2a09Jc2tfNkZlOWxZWWh3S2Y5OHJqR1NMcFBOSEJhbnRrWlJyVnVTa3BXTkNhRkpYNHNFQ1BIUTd1eVo5S0EycVlOX3FiVnc5VzBQc2MzZURGbG1IaXdfUGNmVTZGelNQYUs2eV9Zd2JwVUdISXFB?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-11-19T08:00:00Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "3 Industrial Robotics Stocks For Investors Watching The US Automation Boom - Yahoo Finance 3 Industrial Robotics Stocks For Investors Watching The US Automation Boom Yahoo Finance 3 Industrial Robotics Stocks For Investors Watching The US Automation Boom - Yahoo Finance 3 Industrial Robotics Stocks For Investors Watching The US Automation Boom Yahoo Finance Robotics Automation Industry",
+      "title_original": "3 Industrial Robotics Stocks For Investors Watching The US Automation Boom - Yahoo Finance",
+      "summary_original": "3 Industrial Robotics Stocks For Investors Watching The US Automation Boom Yahoo Finance",
+      "published_display": "2026-11-19",
+      "id": "b035843cd22a"
     },
     {
       "category": "web",
@@ -374,6 +494,66 @@
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
+      "title": "WAGO OS Linux",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and...",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "image_url": null,
+      "source": "CISA Advisories",
+      "published_at": "2026-12-01T12:00:00Z",
+      "tags": [
+        "CISA",
+        "Advisory",
+        "Threat"
+      ],
+      "keywords": "WAGO OS Linux View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and... WAGO OS Linux View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and... CISA Advisory Threat",
+      "title_original": "WAGO OS Linux",
+      "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and...",
+      "published_display": "2026-12-01",
+      "id": "05c8b2b72369"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolk...",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "image_url": null,
+      "source": "CISA Advisories",
+      "published_at": "2026-12-01T12:00:00Z",
+      "tags": [
+        "CISA",
+        "Advisory",
+        "Threat"
+      ],
+      "keywords": "OFFIS DCMTK (DICOM Toolkit) View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolk... OFFIS DCMTK (DICOM Toolkit) View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolk... CISA Advisory Threat",
+      "title_original": "OFFIS DCMTK (DICOM Toolkit)",
+      "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolk...",
+      "published_display": "2026-12-01",
+      "id": "17b884df0238"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versio...",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "image_url": null,
+      "source": "CISA Advisories",
+      "published_at": "2026-12-01T12:00:00Z",
+      "tags": [
+        "CISA",
+        "Advisory",
+        "Threat"
+      ],
+      "keywords": "Nextgen Healthcare Mirth Connect View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versio... Nextgen Healthcare Mirth Connect View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versio... CISA Advisory Threat",
+      "title_original": "Nextgen Healthcare Mirth Connect",
+      "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versio...",
+      "published_display": "2026-12-01",
+      "id": "091edcfad76a"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
       "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
       "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
@@ -430,66 +610,6 @@
       "summary_original": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability CVE-2026-129243 OSGeo GeoServer Incorre...",
       "published_display": "2026-11-27",
       "id": "282832fae034"
-    },
-    {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "image_url": null,
-      "source": "CISA Advisories",
-      "published_at": "2026-11-25T12:00:00Z",
-      "tags": [
-        "CISA",
-        "Advisory",
-        "Threat"
-      ],
-      "keywords": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800... CISA Adds 10 Known Exploited Vulnerabilities to Catalog CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800... CISA Advisory Threat",
-      "title_original": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "summary_original": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800...",
-      "published_display": "2026-11-25",
-      "id": "027ada14204e"
-    },
-    {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of mater...",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-      "image_url": null,
-      "source": "CISA Advisories",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "CISA",
-        "Advisory",
-        "Threat"
-      ],
-      "keywords": "Schneider Electric EcoStruxure Power Build Rapsody software View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of mater... Schneider Electric EcoStruxure Power Build Rapsody software View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of mater... CISA Advisory Threat",
-      "title_original": "Schneider Electric EcoStruxure Power Build Rapsody software",
-      "summary_original": "View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of mater...",
-      "published_display": "2026-11-24",
-      "id": "abda134ac089"
-    },
-    {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "AutomationDirect C-More EA9 Programming Software",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malic...",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-      "image_url": null,
-      "source": "CISA Advisories",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "CISA",
-        "Advisory",
-        "Threat"
-      ],
-      "keywords": "AutomationDirect C-More EA9 Programming Software View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malic... AutomationDirect C-More EA9 Programming Software View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malic... CISA Advisory Threat",
-      "title_original": "AutomationDirect C-More EA9 Programming Software",
-      "summary_original": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malic...",
-      "published_display": "2026-11-24",
-      "id": "288d1576b2a0"
     },
     {
       "category": "kamera",
