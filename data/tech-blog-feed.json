@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T20:00:00Z",
+  "updated_at": "2026-12-03T19:22:34Z",
   "total_posts": 34,
   "category_counts": {
     "yazilim": 6,
@@ -14,8 +14,8 @@
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "Yapay zeka kodun daha fazlasını yazarken nasıl güvenli bir şekilde derleme yapabilirsiniz?",
-      "summary": "Yapay zeka daha fazla ve daha hızlı kod yazar ancak güvenliğin yine de sizin karar vermenize ihtiyacı vardır. GitHub'ın, çalıştığınız yerde statik ve yapay zeka destekli güvenlik analizini nasıl birleştirdiğini görün. Yazı Yapay zeka kodun daha fazlasını yazarken nasıl güvenli bir şekilde derleme yaparsınız? göründü...",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared...",
       "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -25,17 +25,17 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "Yapay zeka kodun daha fazlasını yazarken nasıl güvenli bir şekilde derleme yapabilirsiniz? Yapay zeka daha fazla ve daha hızlı kod yazar ancak güvenliğin yine de sizin karar vermenize ihtiyacı vardır. GitHub'ın, çalıştığınız yerde statik ve yapay zeka destekli güvenlik analizini nasıl birleştirdiğini görün. Yazı Yapay zeka kodun daha fazlasını yazarken nasıl güvenli bir şekilde derleme yaparsınız? göründü... How do you build securely when AI is writing more of the code? AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared... GitHub Dev Platform",
+      "keywords": "How do you build securely when AI is writing more of the code? AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared... How do you build securely when AI is writing more of the code? AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared... GitHub Dev Platform",
       "title_original": "How do you build securely when AI is writing more of the code?",
       "summary_original": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared...",
       "published_display": "2026-12-02",
-      "id": "20c6f5a6ebe1"
+      "id": "a03c79dcbe6e"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "Daha fazla aracı, daha az kör nokta: GitHub Copilot kod incelemesinin içinde",
-      "summary": "Copilot kod incelemesi, daha az gürültüyle daha fazla hata bulmak için bağımsız AI incelemecilerini nasıl birleştirir? Daha fazla aracı, daha az kör nokta: GitHub İçinde Copilot kod incelemesi yazısı ilk olarak GitHub Blogunda göründü.",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -45,17 +45,17 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "Daha fazla aracı, daha az kör nokta: GitHub Copilot kod incelemesinin içinde Copilot kod incelemesi, daha az gürültüyle daha fazla hata bulmak için bağımsız AI incelemecilerini nasıl birleştirir? Daha fazla aracı, daha az kör nokta: GitHub İçinde Copilot kod incelemesi yazısı ilk olarak GitHub Blogunda göründü. More agents, fewer blind spots: Inside GitHub Copilot code review How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog . GitHub Dev Platform",
+      "keywords": "More agents, fewer blind spots: Inside GitHub Copilot code review How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog . More agents, fewer blind spots: Inside GitHub Copilot code review How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog . GitHub Dev Platform",
       "title_original": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "summary_original": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
       "published_display": "2026-11-30",
-      "id": "081e134616dd"
+      "id": "13277aeaf06a"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "Özel güvenlik açığı raporlaması GitHub'da açık kaynak güvenliğini yeniden şekillendiriyor",
-      "summary": "Daha fazla veri havuzu, güvenlik açığı raporları için özel bir kanal açıyor ve araştırmacılar bunu rekor ölçekte kullanıyor. Verilerin bize benimseme, yanıt süreleri, tavsiye niteliğindeki meta veriler ve önümüzdeki çalışmalar hakkında neler söylediğini burada bulabilirsiniz. Gönderi Özel...",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private...",
       "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -65,17 +65,17 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "Özel güvenlik açığı raporlaması GitHub'da açık kaynak güvenliğini yeniden şekillendiriyor Daha fazla veri havuzu, güvenlik açığı raporları için özel bir kanal açıyor ve araştırmacılar bunu rekor ölçekte kullanıyor. Verilerin bize benimseme, yanıt süreleri, tavsiye niteliğindeki meta veriler ve önümüzdeki çalışmalar hakkında neler söylediğini burada bulabilirsiniz. Gönderi Özel... Private vulnerability reporting is reshaping open source security on GitHub More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private... GitHub Dev Platform",
+      "keywords": "Private vulnerability reporting is reshaping open source security on GitHub More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private... Private vulnerability reporting is reshaping open source security on GitHub More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private... GitHub Dev Platform",
       "title_original": "Private vulnerability reporting is reshaping open source security on GitHub",
       "summary_original": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private...",
       "published_display": "2026-11-30",
-      "id": "6d886294f64f"
+      "id": "96fa78145b03"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "Yapay zeka çağında oyun sanatı",
-      "summary": "Artık kod her zamankinden daha hızlı gönderildiğinden, sırf eğlence olsun diye projelere harcayacak daha fazla zamanınız var. İşte geliştiriciler olarak bu süreçten öğrenebileceklerimiz. Yapay Zeka Çağında Oyun Sanatı yazısı ilk olarak GitHub Blogunda yayınlandı.",
+      "title": "Art of play in the age of AI",
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
       "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -85,17 +85,17 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "Yapay zeka çağında oyun sanatı Artık kod her zamankinden daha hızlı gönderildiğinden, sırf eğlence olsun diye projelere harcayacak daha fazla zamanınız var. İşte geliştiriciler olarak bu süreçten öğrenebileceklerimiz. Yapay Zeka Çağında Oyun Sanatı yazısı ilk olarak GitHub Blogunda yayınlandı. Art of play in the age of AI Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog . GitHub Dev Platform",
+      "keywords": "Art of play in the age of AI Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog . Art of play in the age of AI Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog . GitHub Dev Platform",
       "title_original": "Art of play in the age of AI",
       "summary_original": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
       "published_display": "2026-11-25",
-      "id": "9d32cb24cb32"
+      "id": "586bc56c13ef"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "Uygulama modernizasyonunda bir sonraki güvenli adım nasıl seçilir?",
-      "summary": "Eski bir uygulamayı nasıl değerlendireceğinizi, sınırlı bir modernizasyon adımı seçmeyi ve yöntemi GitHub Copilot aracı becerisiyle yeniden kullanmayı öğrenin. Uygulama modernizasyonunda bir sonraki güvenli adım nasıl seçilir yazısı ilk olarak GitHub Bl'de yayınlandı...",
+      "title": "How to choose the next safe step in application modernization",
+      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl...",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -105,17 +105,17 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "Uygulama modernizasyonunda bir sonraki güvenli adım nasıl seçilir? Eski bir uygulamayı nasıl değerlendireceğinizi, sınırlı bir modernizasyon adımı seçmeyi ve yöntemi GitHub Copilot aracı becerisiyle yeniden kullanmayı öğrenin. Uygulama modernizasyonunda bir sonraki güvenli adım nasıl seçilir yazısı ilk olarak GitHub Bl'de yayınlandı... How to choose the next safe step in application modernization Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl... GitHub Dev Platform",
+      "keywords": "How to choose the next safe step in application modernization Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl... How to choose the next safe step in application modernization Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl... GitHub Dev Platform",
       "title_original": "How to choose the next safe step in application modernization",
       "summary_original": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl...",
       "published_display": "2026-11-25",
-      "id": "1136c5588587"
+      "id": "fa47a6271166"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "Tutarsız dokümanlar AI kodlama aracılarına zarar verir mi?",
-      "summary": "Dokümanlarınızın bir yerinde iki sayfa aynı fikirde değil. Kodlama temsilcileri sıklıkla bunu fark eder, yine de yanlış sayfayı takip eder ve bunun bedelini fazladan jetonlarla veya bozuk bir yapıyla öderler. Tutarsız dokümanlar AI kodlama aracılarına zarar verir mi? İlk olarak Microsoft'ta ortaya çıktı...",
+      "title": "Do inconsistent docs hurt AI coding agents?",
+      "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for...",
       "url": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
       "image_url": null,
       "source": "Microsoft DevBlogs",
@@ -125,257 +125,257 @@
         "Dev",
         "Cloud"
       ],
-      "keywords": "Tutarsız dokümanlar AI kodlama aracılarına zarar verir mi? Dokümanlarınızın bir yerinde iki sayfa aynı fikirde değil. Kodlama temsilcileri sıklıkla bunu fark eder, yine de yanlış sayfayı takip eder ve bunun bedelini fazladan jetonlarla veya bozuk bir yapıyla öderler. Tutarsız dokümanlar AI kodlama aracılarına zarar verir mi? İlk olarak Microsoft'ta ortaya çıktı... Do inconsistent docs hurt AI coding agents? Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for... Microsoft Dev Cloud",
+      "keywords": "Do inconsistent docs hurt AI coding agents? Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for... Do inconsistent docs hurt AI coding agents? Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for... Microsoft Dev Cloud",
       "title_original": "Do inconsistent docs hurt AI coding agents?",
       "summary_original": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for...",
       "published_display": "2026-11-25",
-      "id": "920ec6d1d854"
+      "id": "0ff580be2596"
     },
     {
       "category": "ai",
       "category_label": "Yapay Zeka",
-      "title": "Sınır istihbaratına talep",
-      "summary": "OpenAI Ekonomik Araştırma, sınır muhakeme modellerinin iş dünyasında kullanımının nasıl arttığını ve kullanımın roller ve yeteneklere göre nasıl değiştiğini inceliyor.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-03T18:00:00Z",
+      "tags": [
+        "AI",
+        "Product",
+        "Google"
+      ],
+      "keywords": "Introducing mid-conversation instructions in the Gemini API Update system instructions and tools mid-conversation while preserving your prompt cache. Introducing mid-conversation instructions in the Gemini API Update system instructions and tools mid-conversation while preserving your prompt cache. AI Product Google",
+      "title_original": "Introducing mid-conversation instructions in the Gemini API",
+      "summary_original": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "published_display": "2026-12-03",
+      "id": "8e5bb501d317"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "summary": "Generative AI",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png",
+      "source": "Google Research Blog",
+      "published_at": "2026-12-03T17:11:00Z",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
+      ],
+      "keywords": "Introducing MedGemma 2: Our most capable open model for health AI developers Generative AI Introducing MedGemma 2: Our most capable open model for health AI developers Generative AI AI Research Google",
+      "title_original": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "summary_original": "Generative AI",
+      "published_display": "2026-12-03",
+      "id": "dc191457c922"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-03T17:00:00Z",
+      "tags": [
+        "AI",
+        "Product",
+        "Google"
+      ],
+      "keywords": "The latest AI news we announced in November 2026 Here are Google’s latest AI updates from November 2026 The latest AI news we announced in November 2026 Here are Google’s latest AI updates from November 2026 AI Product Google",
+      "title_original": "The latest AI news we announced in November 2026",
+      "summary_original": "Here are Google’s latest AI updates from November 2026",
+      "published_display": "2026-12-03",
+      "id": "beb1fabd67cd"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "url": "https://openai.com/business/customer-stories/intuit",
       "image_url": null,
       "source": "OpenAI News",
-      "published_at": "2026-12-02T20:00:00Z",
+      "published_at": "2026-12-03T14:00:00Z",
       "tags": [
         "AI",
         "OpenAI",
         "Model"
       ],
-      "keywords": "Sınır istihbaratına talep OpenAI Ekonomik Araştırma, sınır muhakeme modellerinin iş dünyasında kullanımının nasıl arttığını ve kullanımın roller ve yeteneklere göre nasıl değiştiğini inceliyor. The demand for frontier intelligence OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities. AI OpenAI Model",
-      "title_original": "The demand for frontier intelligence",
-      "summary_original": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "published_display": "2026-12-02",
-      "id": "3eb193bf72b6"
+      "keywords": "Intuit and OpenAI build NightFalcon to secure complex workflows NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. Intuit and OpenAI build NightFalcon to secure complex workflows NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. AI OpenAI Model",
+      "title_original": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary_original": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "published_display": "2026-12-03",
+      "id": "b037a5586377"
     },
     {
       "category": "ai",
       "category_label": "Yapay Zeka",
-      "title": "Leave a Nest'in CIO'su modası geçmiş bir slaytı noktayla nasıl yakaladı?",
-      "summary": "Seminerden bir gün önce George Yoshida'nın noktası güncelliğini kaybetmiş bir slayt gördü. Leave a Nest'in CIO'su, noktasının Slack'teki BT isteklerini yerine getirmesine nasıl yardımcı olduğunu paylaşıyor.",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-03T14:00:00Z",
+      "tags": [
+        "AI",
+        "Product",
+        "Google"
+      ],
+      "keywords": "3 Gemini holiday trends — and prompts to try See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try. 3 Gemini holiday trends — and prompts to try See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try. AI Product Google",
+      "title_original": "3 Gemini holiday trends — and prompts to try",
+      "summary_original": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "published_display": "2026-12-03",
+      "id": "7d240f611f5d"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
       "image_url": null,
       "source": "OpenAI News",
-      "published_at": "2026-12-02T20:00:00Z",
+      "published_at": "2026-12-03T12:00:00Z",
       "tags": [
         "AI",
         "OpenAI",
         "Model"
       ],
-      "keywords": "Leave a Nest'in CIO'su modası geçmiş bir slaytı noktayla nasıl yakaladı? Seminerden bir gün önce George Yoshida'nın noktası güncelliğini kaybetmiş bir slayt gördü. Leave a Nest'in CIO'su, noktasının Slack'teki BT isteklerini yerine getirmesine nasıl yardımcı olduğunu paylaşıyor. How Leave a Nest’s CIO caught an outdated slide with his dot The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack. AI OpenAI Model",
-      "title_original": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary_original": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "published_display": "2026-12-02",
-      "id": "2bef385ca127"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "OpenAI ve Salesforce, Salesforce iş akışlarını ChatGPT'ye ve noktalara taşımak için ortaklığını genişletiyor",
-      "summary": "OpenAI ve Salesforce, güncellenmiş eklenti aracılığıyla satış, pazarlama ve gelir operasyonları iş akışlarını ChatGPT ve noktalara getirmek için ortaklıklarını genişletiyor.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-02T01:05:00Z",
-      "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
-      ],
-      "keywords": "OpenAI ve Salesforce, Salesforce iş akışlarını ChatGPT'ye ve noktalara taşımak için ortaklığını genişletiyor OpenAI ve Salesforce, güncellenmiş eklenti aracılığıyla satış, pazarlama ve gelir operasyonları iş akışlarını ChatGPT ve noktalara getirmek için ortaklıklarını genişletiyor. OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin. AI OpenAI Model",
-      "title_original": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary_original": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "published_display": "2026-12-02",
-      "id": "2c1b0a872fca"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Momentic, ürünler değiştikçe uyum sağlayan yazılım testleri oluşturur",
-      "summary": "Momentic'in temsilcileri GPT-6.2 Sol ve GPT-6 Luna'yı kullanarak iş akışlarını test ediyor, hata giderme uygulamalarını yapıyor, hataları teşhis ediyor ve daha fazlasını yaparak mühendislere geliştirme yapma özgürlüğü veriyor.",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-02T00:00:00Z",
-      "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
-      ],
-      "keywords": "Momentic, ürünler değiştikçe uyum sağlayan yazılım testleri oluşturur Momentic'in temsilcileri GPT-6.2 Sol ve GPT-6 Luna'yı kullanarak iş akışlarını test ediyor, hata giderme uygulamalarını yapıyor, hataları teşhis ediyor ve daha fazlasını yaparak mühendislere geliştirme yapma özgürlüğü veriyor. Momentic builds software tests that adapt as products change Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build. AI OpenAI Model",
-      "title_original": "Momentic builds software tests that adapt as products change",
-      "summary_original": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "published_display": "2026-12-02",
-      "id": "e1c9201f8658"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "GoDaddy, OpenAI Daybreak'i günlük güvenlik çalışmalarına nasıl getiriyor?",
-      "summary": "GoDaddy, kod incelemesini ve güvenlik açığı önceliklendirmesini hızlandırmak, kırmızı ekipleri güçlendirmek ve güvenlik testlerini ürün geliştirmeye entegre etmek için OpenAI Daybreak'i kullanıyor.",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-02T00:00:00Z",
-      "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
-      ],
-      "keywords": "GoDaddy, OpenAI Daybreak'i günlük güvenlik çalışmalarına nasıl getiriyor? GoDaddy, kod incelemesini ve güvenlik açığı önceliklendirmesini hızlandırmak, kırmızı ekipleri güçlendirmek ve güvenlik testlerini ürün geliştirmeye entegre etmek için OpenAI Daybreak'i kullanıyor. How GoDaddy brings OpenAI Daybreak into everyday security work GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development. AI OpenAI Model",
-      "title_original": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary_original": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "published_display": "2026-12-02",
-      "id": "4f45db6172bb"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "ChatGPT'de noktalar daha fazla kişiye ulaştırılıyor",
-      "summary": "Noktalar artık dünya çapında ChatGPT Plus ile kullanılabilir. Günlük görevleri yerine getiren, uygulamalarınız genelinde çalışan, evde ve işte yardımcı olan proaktif bir asistan edinin.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-02T00:00:00Z",
-      "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
-      ],
-      "keywords": "ChatGPT'de noktalar daha fazla kişiye ulaştırılıyor Noktalar artık dünya çapında ChatGPT Plus ile kullanılabilir. Günlük görevleri yerine getiren, uygulamalarınız genelinde çalışan, evde ve işte yardımcı olan proaktif bir asistan edinin. Bringing dots to more people in ChatGPT Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work. AI OpenAI Model",
-      "title_original": "Bringing dots to more people in ChatGPT",
-      "summary_original": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "published_display": "2026-12-02",
-      "id": "8a900f31973f"
+      "keywords": "How we measure alignment We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short. How we measure alignment We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short. AI OpenAI Model",
+      "title_original": "How we measure alignment",
+      "summary_original": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "published_display": "2026-12-03",
+      "id": "3704de8641e1"
     },
     {
       "category": "robotik",
       "category_label": "Robotik",
-      "title": "THEMA ve IGH, Yapay Zeka, Robotik ve Otomasyonun Tekstil Üretimini Dönüştürmesi İçin Hindistan'ı Hedefledi - The Textile Magazine",
-      "summary": "THEMA ve IGH, Yapay Zeka, Robotik ve Otomasyonun Tekstil Üretimini Dönüştürmesi İçin Hindistan'ı Hedefledi The Textile Magazine",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV0poYUtqckVsSmhNM1cxNUJ1V250dFloNmNKSUZURi1DQlBMWDdWbklHaTZnbHQ2c1pINWtUMVRTNHMxNk83STRzSmIyMVpZa2s3SlJiZWlZVUdkVWhYYTJSaEJ4S1NnTmhiNlQzQmlOdkpYS0laY3R5Q09GeXA2SlI1T25XdjRncTN3T2V1d1FiWnpLbnFPYU0wZWgyNFZzN1NnWUlraG95SU9QV2ZXMUFKMUtrQmh6X3JqZVJUa2h3X0s2bGF5ZFExWS0?oc=5",
+      "title": "Cenotian raises $48 million to finance industrial robotics and automation projects - Robotics & Automation News",
+      "summary": "Cenotian raises $48 million to finance industrial robotics and automation projects Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUmFrRzEtWkNab3I1ZEQ1NE5kcUZVa3dRaTNQOTdfRXpjeFFFaUVFVDV6QjJQbFRnM1VxZEtNODVPNEhkTGlySEFNZGJ4WW43UGZYWlA2N0JySXI5VFhJOW44TUlXZ2wzb00yQm0xX2tVOE9OYjVYWFN4ZDRHZVNpTEdVeGgwSloxLWVneGJJTmJrdk5DeXhkaHN0bVB0RERpWFNTOEZtSS1ZRldTdVpqRVdEZmRUMk5ZcDhLaTQxXzBPY21tLWh1T2lQOVUwaGd0ZW9Peg?oc=5",
       "image_url": null,
       "source": "Google News Robotics",
-      "published_at": "2026-12-02T12:00:06Z",
+      "published_at": "2026-12-03T19:22:34Z",
       "tags": [
         "Robotics",
         "Automation",
         "Industry"
       ],
-      "keywords": "THEMA ve IGH, Yapay Zeka, Robotik ve Otomasyonun Tekstil Üretimini Dönüştürmesi İçin Hindistan'ı Hedefledi - The Textile Magazine THEMA ve IGH, Yapay Zeka, Robotik ve Otomasyonun Tekstil Üretimini Dönüştürmesi İçin Hindistan'ı Hedefledi The Textile Magazine THEMA and IGH set sight on India as AI, Robotics and Automation Transform Textile Manufacturing - The Textile Magazine THEMA and IGH set sight on India as AI, Robotics and Automation Transform Textile Manufacturing The Textile Magazine Robotics Automation Industry",
-      "title_original": "THEMA and IGH set sight on India as AI, Robotics and Automation Transform Textile Manufacturing - The Textile Magazine",
-      "summary_original": "THEMA and IGH set sight on India as AI, Robotics and Automation Transform Textile Manufacturing The Textile Magazine",
-      "published_display": "2026-12-02",
-      "id": "28b778d5f112"
+      "keywords": "Cenotian raises $48 million to finance industrial robotics and automation projects - Robotics & Automation News Cenotian raises $48 million to finance industrial robotics and automation projects Robotics & Automation News Cenotian raises $48 million to finance industrial robotics and automation projects - Robotics & Automation News Cenotian raises $48 million to finance industrial robotics and automation projects Robotics & Automation News Robotics Automation Industry",
+      "title_original": "Cenotian raises $48 million to finance industrial robotics and automation projects - Robotics & Automation News",
+      "summary_original": "Cenotian raises $48 million to finance industrial robotics and automation projects Robotics & Automation News",
+      "published_display": "2026-12-03",
+      "id": "2337b1f672bb"
     },
     {
       "category": "robotik",
       "category_label": "Robotik",
-      "title": "Kanada-Hindistan Gelecek Becerileri Zirvesi 2026 Navi Mumbai'de Başlıyor, Yapay Zeka, Robotik, Otomasyon ve Geleceğe Odaklanıyor - Free Press Journal",
-      "summary": "Kanada-Hindistan Gelecek Becerileri Zirvesi 2026 Navi Mumbai'de Başlıyor, Yapay Zeka, Robotik, Otomasyon ve Geleceğe Odaklanıyor Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQnhjYW1qaWpkZEI2eDJqUkFTcUQ0Z2E0U3g5d3NmcE9lRUVReEpnQVJzZlF1bWJLRkc1bUw3cnVxR2ltUV9lT2xxTFJaYXV0Y2JhRXh3SWYzOURMVnJEVVlDOWplSHVkRTZHaHVNa3ZsQ25DZFRDdlExaEZERHBiME1FT0prQjREWFlVZlNRRjdCWmJMUXhNX2RRRm9STU1wUEl6WGVBa1ZkYWh6T0ZmdlBWZGpna1J3NVdrVjBmcGFJMmg4a21IS2FxZWdoVXY2aUZfQmxLbVQ3TVRQQlhFNnhjQkltWUF1N0NUY2lQWnA0WGJLRWVwX9IB_gFBVV95cUxPc2xJd1YtQmVEM2JyM295V2NsazlNejVOeTd4ZjYzV2dHMnJHVDdwVG84cVA1X0syZlJTb1FONDd2WG45ZW90RWM4di02bHJ5WG9iekQwTFZzSHduZlNsYXhqQjRka09xTlJHZ21BQWNGOUk3RldGUVhQWVVNdVV5TlRIaDlIMEszampLaEJrYVRWY3JLYjNGT19XNTBGZlJ3VnF3Mk1DYkVfVHdvaUpPblczbW5oR2pQVTY2d29nV1VhbmVqd1BJdWtqdk9mRnA4R0NCRFUxSURBWjdWMkszWWxKZE0xclhFMVhNbVZ2ei1fcVlicTVzWkNWSmtRZw?oc=5",
+      "title": "Ho Chi Minh City steps up robotics adoption in industrial development - Vietnam+ (VietnamPlus)",
+      "summary": "Ho Chi Minh City steps up robotics adoption in industrial development Vietnam+ (VietnamPlus)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcVFRdkJseW9vQ1k1UllWWEhIcFlxdU9SbU9obGwzaXh5M3hlaEVfR1BoZmt0eHdDaDFlQnpGal92a0dUSXhxSnU2SHU2V2ZzT1lOeFRabGZnUk9zU2NYZ3p3WXJqWWNtajdGMU9aZmVfTWw3Slh3bUJ2SjBLSjZTcU9iWG45alg4cnZMZF9ST0cyTmJsTzVkMElrWU5yd1RyaHZfTV9RaWxKRmlNVGRV?oc=5",
       "image_url": null,
       "source": "Google News Robotics",
-      "published_at": "2026-12-01T16:11:12Z",
+      "published_at": "2026-12-03T16:41:31Z",
       "tags": [
         "Robotics",
         "Automation",
         "Industry"
       ],
-      "keywords": "Kanada-Hindistan Gelecek Becerileri Zirvesi 2026 Navi Mumbai'de Başlıyor, Yapay Zeka, Robotik, Otomasyon ve Geleceğe Odaklanıyor - Free Press Journal Kanada-Hindistan Gelecek Becerileri Zirvesi 2026 Navi Mumbai'de Başlıyor, Yapay Zeka, Robotik, Otomasyon ve Geleceğe Odaklanıyor Free Press Journal Canada–India Future Skills Summit 2026 Begins In Navi Mumbai, Focuses On AI, Robotics, Automation And Future - Free Press Journal Canada–India Future Skills Summit 2026 Begins In Navi Mumbai, Focuses On AI, Robotics, Automation And Future Free Press Journal Robotics Automation Industry",
-      "title_original": "Canada–India Future Skills Summit 2026 Begins In Navi Mumbai, Focuses On AI, Robotics, Automation And Future - Free Press Journal",
-      "summary_original": "Canada–India Future Skills Summit 2026 Begins In Navi Mumbai, Focuses On AI, Robotics, Automation And Future Free Press Journal",
+      "keywords": "Ho Chi Minh City steps up robotics adoption in industrial development - Vietnam+ (VietnamPlus) Ho Chi Minh City steps up robotics adoption in industrial development Vietnam+ (VietnamPlus) Ho Chi Minh City steps up robotics adoption in industrial development - Vietnam+ (VietnamPlus) Ho Chi Minh City steps up robotics adoption in industrial development Vietnam+ (VietnamPlus) Robotics Automation Industry",
+      "title_original": "Ho Chi Minh City steps up robotics adoption in industrial development - Vietnam+ (VietnamPlus)",
+      "summary_original": "Ho Chi Minh City steps up robotics adoption in industrial development Vietnam+ (VietnamPlus)",
+      "published_display": "2026-12-03",
+      "id": "05d350a612a7"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions - Tech.eu",
+      "summary": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions Tech.eu",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUFlQbEM3eUFaUnVhemozcmM4R0xKOFFZR21fZUZIdFE1N1V3SnlFQU1tT3dVYmZ0NWJXSWl2Q3N3TS1obVpWNjl0Vm1RVFl5UUlNY3I4a01fbGR0QllNeFI5QS1QYzVQQV9JN1podkMtWW1neFd6Tk9VMDhJQ0VtMG5JaGxFZ2kwZlk4NjFzdENwTl9HS0hRTTBUaWZIS2diT1I0MndnbWN2dHNxc3plb2w0QUVFWmRGRjljVV9CY25ISG5kak1DcmV5SXFYOGlEeVhDVVBJVVdSTEk3Vk1j?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-01T14:00:58Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions - Tech.eu Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions Tech.eu Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions - Tech.eu Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions Tech.eu Robotics Automation Industry",
+      "title_original": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions - Tech.eu",
+      "summary_original": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions Tech.eu",
       "published_display": "2026-12-01",
-      "id": "85efb05ac7af"
+      "id": "c81b705a06d3"
     },
     {
       "category": "robotik",
       "category_label": "Robotik",
-      "title": "Navi Mumbai, Yapay Zeka, Robotik ve Gelişmiş Odaklı Vashi'de Kanada-Hindistan Gelecek Becerileri Zirvesi 2026'ya Ev Sahipliği Yapacak - Free Press Journal",
-      "summary": "Navi Mumbai, Vashi'de Yapay Zeka, Robotik ve İleri Düzey Odaklı Kanada-Hindistan Gelecek Becerileri Zirvesi 2026'ya Ev Sahipliği Yapacak Free Press Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSUZCN3NxLVk3N195cHd0cGJmSEp0bl9VVTRtcmxzVWtWWmp5TmlvTldjbHVEWDc5RUtad2QtU1RPbFJaeTU5VjR6WFdZUjNqeW1JbVNjd1VOMXpPME12QmVHemZNRWZpcWFvdFVSQWU5bmo3SkM4MFVwOHkzbVNOYnd0b1M0cjRaR3BwcG9pa3JteVVQSERMOHBzZFdUV1I2VkV5aDVtLThVUVE4NHo1cVpCTVpEZmZiZTVsakNJaXItODZFZi1uQWU1RmJIdmlZeHZKckNsMWFHcF9NNDRybU1xc2VYUTRhZ2oxV0IwX3fSAfYBQVVfeXFMTW9oYzdGMFY5eXV2d0h0SHJlNnhqM2ZXemdqcW03cjJDWGI5QmZsal8tXzVzcWZ5bHBDdVRoRUxQc1NqaXREZENYMnZ3OFBnLW1oMUtzUlJnTDFMay0yaDM3eGstZ0RHdVZJUzYxUUJHQS1yNGE5b1I2MXExS0toQ0NHUlNGMF9pNXpZZ2c4U2hqdlh3TkR1LWJydFczTlRtUzFRX051bzlNMkY1VmM5ODhCYzFtaTdnTFpVZVJibU9halo4eFFzMENmOXd1WkxjQ1I0ZXdDbGU4anJXUmpkdXBabzZmTGx3ek5xQ2lGRkstUkR3bXZB?oc=5",
+      "title": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens - Yahoo Finance",
+      "summary": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMENzVjdnNTk2cUNNc0JKaHdEV3pKY3Vrc3hPcXg2YkN2YXVWWFBTTTNxQkIzWHMydzZueXlPbWNWY1dvTjFQaGNTV0VEVHRhUjM1UHZFUTVkLVVxMndfOTNVYUR2Yk14d3liTDJCa0NLYUx1QnF2Yk9oV0N6eEp6ZjZSMA?oc=5",
       "image_url": null,
       "source": "Google News Robotics",
-      "published_at": "2026-11-30T16:10:24Z",
+      "published_at": "2026-11-30T13:02:00Z",
       "tags": [
         "Robotics",
         "Automation",
         "Industry"
       ],
-      "keywords": "Navi Mumbai, Yapay Zeka, Robotik ve Gelişmiş Odaklı Vashi'de Kanada-Hindistan Gelecek Becerileri Zirvesi 2026'ya Ev Sahipliği Yapacak - Free Press Journal Navi Mumbai, Vashi'de Yapay Zeka, Robotik ve İleri Düzey Odaklı Kanada-Hindistan Gelecek Becerileri Zirvesi 2026'ya Ev Sahipliği Yapacak Free Press Journal Navi Mumbai To Host Canada-India Future Skills Summit 2026 In Vashi With Focus On AI, Robotics And Advanced - Free Press Journal Navi Mumbai To Host Canada-India Future Skills Summit 2026 In Vashi With Focus On AI, Robotics And Advanced Free Press Journal Robotics Automation Industry",
-      "title_original": "Navi Mumbai To Host Canada-India Future Skills Summit 2026 In Vashi With Focus On AI, Robotics And Advanced - Free Press Journal",
-      "summary_original": "Navi Mumbai To Host Canada-India Future Skills Summit 2026 In Vashi With Focus On AI, Robotics And Advanced Free Press Journal",
+      "keywords": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens - Yahoo Finance PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens Yahoo Finance PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens - Yahoo Finance PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens Yahoo Finance Robotics Automation Industry",
+      "title_original": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens - Yahoo Finance",
+      "summary_original": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens Yahoo Finance",
       "published_display": "2026-11-30",
-      "id": "ced9cb1fe9c4"
+      "id": "a36e2b22a6f1"
     },
     {
       "category": "robotik",
       "category_label": "Robotik",
-      "title": "Eczane Otomasyon Pazarında Robotik 15,68 Dolara Ulaşacak - openPR.com",
-      "summary": "Eczane Otomasyon Pazarında Robotik 15,68 Dolara Ulaşacak openPR.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYTBBdWdUamNxWU5MbXlFZ2lQRzVmRnZHdVZPTVVzLWNyVVNld3k1ZWdKRG1ERUZGU0lfZ3ZNV2s0QlRHazRTV1lLdGxpQUV3TkR6MU1LMTZLOWNxU0I2ZHJJOEtLdktQeWczQ1BpcGp6TXNQSlF1SDZ6QURBVVNNdDNyemZiMkJqU1dKc1I0QW1ET2U3NVBJcw?oc=5",
+      "title": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation",
+      "summary": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV0tmTUhrS2VBY01ONGttMFdvME5oX2lELXNUbldYUDRkOWs1UjlCRUZGbEp5aFdGeGxkaGtOZlA0LUF6RkxoWEo2RUlCSkwwbk9memowMFhEQzloRGxCTGZJdWtxN3NrUUZBWnVLZklIRGxKTm9xZFIzZERxMXRncXJBWHNudXFPNENQbXBXcnpYdENYTW9zOVlwZ1BZZkhoTE9oVWt3T3JuYmgtcUpQUzVWOE8wWFFvaFU2Qw?oc=5",
       "image_url": null,
       "source": "Google News Robotics",
-      "published_at": "2026-11-30T09:45:27Z",
+      "published_at": "2026-11-25T15:16:41Z",
       "tags": [
         "Robotics",
         "Automation",
         "Industry"
       ],
-      "keywords": "Eczane Otomasyon Pazarında Robotik 15,68 Dolara Ulaşacak - openPR.com Eczane Otomasyon Pazarında Robotik 15,68 Dolara Ulaşacak openPR.com Robotics in Pharmacy Automation Market to Reach USD 15.68 - openPR.com Robotics in Pharmacy Automation Market to Reach USD 15.68 openPR.com Robotics Automation Industry",
-      "title_original": "Robotics in Pharmacy Automation Market to Reach USD 15.68 - openPR.com",
-      "summary_original": "Robotics in Pharmacy Automation Market to Reach USD 15.68 openPR.com",
-      "published_display": "2026-11-30",
-      "id": "193aa822a7c2"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Sektör İçgörüleri: Robotik, Otomasyon ve Fiziksel Yapay Zeka için Haftanın En Büyük Finansmanı - A3 Otomasyonu Geliştirme Derneği",
-      "summary": "Sektör İçgörüleri: Robotik, Otomasyon ve Fiziksel Yapay Zeka için Haftanın En İyi Finansmanı A3 Otomasyonu Geliştirme Derneği",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUo2LVUycjMzcmxfQUE1XzEyRXUxWF9rbThOcFJIUFItQ3RCU0Q4Tm9nVXNXUVVYOWh6Zy01UDZCcFR2VVpodGZGbWZSS3hxSlJLTl9lVC02NVVoeXg1anFxRnNQcEhwOE9IM3NmSWpPYjY3U1VTUnZVYnRVOU9YaUFiQW9VVllYT2RqRlBadHNFQ1piNzF5TFczcHVFcU9zN0JZZ2ZrM0hhLUdsUXA4eGswOTlhZTA?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-11-18T08:00:00Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Sektör İçgörüleri: Robotik, Otomasyon ve Fiziksel Yapay Zeka için Haftanın En Büyük Finansmanı - A3 Otomasyonu Geliştirme Derneği Sektör İçgörüleri: Robotik, Otomasyon ve Fiziksel Yapay Zeka için Haftanın En İyi Finansmanı A3 Otomasyonu Geliştirme Derneği Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation Robotics Automation Industry",
+      "keywords": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation Robotics Automation Industry",
       "title_original": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation",
       "summary_original": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation",
-      "published_display": "2026-11-18",
-      "id": "902aa55944fa"
+      "published_display": "2026-11-25",
+      "id": "fa2ddee04bbc"
     },
     {
       "category": "robotik",
       "category_label": "Robotik",
-      "title": "Sektör İçgörüleri: Robotik, Otomasyon ve Fiziksel Yapay Zeka için Haftanın En Büyük Finansmanı - A3 Otomasyonu Geliştirme Derneği",
-      "summary": "Sektör İçgörüleri: Robotik, Otomasyon ve Fiziksel Yapay Zeka için Haftanın En İyi Finansmanı A3 Otomasyonu Geliştirme Derneği",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZml6aDZlQ0U5MXN1cl8wREhIQnp2QXd5dVJlclY3WnJOYlBORjBicVVieEl2NTU3bzNTTEpSd0lfZ1pmWU5HNEZjeGl0SDdEQzdmM2ZJalhIRUE1SVhBME9oa1VLV0ZqNUJkYUtKRUYtOU52VHdiNWlmSmJBNEswc2I3cS1RRlpzYUJHUDNEQlBQQmFmTmxPbU51VDJaZ2F5TUJVVjdVVEYtblFyZ1Q4NnMydm5UWFJjSlk2OWg5MlVJVHA3QXBKdkloNA?oc=5",
+      "title": "UK Industrial Robotics Market Size, Share,Trends, Growth Analysis Report, 2031 - MarketsandMarkets",
+      "summary": "UK Industrial Robotics Market Size, Share,Trends, Growth Analysis Report, 2031 MarketsandMarkets",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXZkbDUyTFRJM25UcVhNVHpIMTRISlpRYnUtQkhvR1lQQXEycVdscG02cFRWNTZaY1lMMTNlS1RzT0VDaW1kZC03WXNvQzVXVVRLZEh5VXNrRy0wbDRtZjY2MkN0U1c1TE5Jdy12bVZfLWZSWGphMFhhb1hwOUlQcW55Y1lsekJYV2ZncDd0WW0tUQ?oc=5",
       "image_url": null,
       "source": "Google News Robotics",
-      "published_at": "2026-11-11T18:15:14Z",
+      "published_at": "2026-11-22T22:22:33Z",
       "tags": [
         "Robotics",
         "Automation",
         "Industry"
       ],
-      "keywords": "Sektör İçgörüleri: Robotik, Otomasyon ve Fiziksel Yapay Zeka için Haftanın En Büyük Finansmanı - A3 Otomasyonu Geliştirme Derneği Sektör İçgörüleri: Robotik, Otomasyon ve Fiziksel Yapay Zeka için Haftanın En İyi Finansmanı A3 Otomasyonu Geliştirme Derneği Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation Robotics Automation Industry",
-      "title_original": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation",
-      "summary_original": "Industry Insights: The Week's Top Funding for Robotics, Automation, and Physical AI A3 Association for Advancing Automation",
-      "published_display": "2026-11-11",
-      "id": "8611917b120c"
+      "keywords": "UK Industrial Robotics Market Size, Share,Trends, Growth Analysis Report, 2031 - MarketsandMarkets UK Industrial Robotics Market Size, Share,Trends, Growth Analysis Report, 2031 MarketsandMarkets UK Industrial Robotics Market Size, Share,Trends, Growth Analysis Report, 2031 - MarketsandMarkets UK Industrial Robotics Market Size, Share,Trends, Growth Analysis Report, 2031 MarketsandMarkets Robotics Automation Industry",
+      "title_original": "UK Industrial Robotics Market Size, Share,Trends, Growth Analysis Report, 2031 - MarketsandMarkets",
+      "summary_original": "UK Industrial Robotics Market Size, Share,Trends, Growth Analysis Report, 2031 MarketsandMarkets",
+      "published_display": "2026-11-22",
+      "id": "cf36e3efd3d4"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Eylül ayında web platformunda yeni",
-      "summary": "Eylül 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin.",
+      "title": "New to the web platform in September",
+      "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during September 2026.",
       "url": "https://web.dev/blog/web-platform-09-2026?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -385,17 +385,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Eylül ayında web platformunda yeni Eylül 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in September Discover some of the interesting features that have landed in stable and beta web browsers during September 2026. Web Performance Frontend",
+      "keywords": "New to the web platform in September Discover some of the interesting features that have landed in stable and beta web browsers during September 2026. New to the web platform in September Discover some of the interesting features that have landed in stable and beta web browsers during September 2026. Web Performance Frontend",
       "title_original": "New to the web platform in September",
       "summary_original": "Discover some of the interesting features that have landed in stable and beta web browsers during September 2026.",
       "published_display": "2026-10-02",
-      "id": "5c34f3e54888"
+      "id": "408e82c9a4bc"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Ağustos 2026 Temel aylık özet",
-      "summary": "Ağustos 2026'da Baseline ile ilgili çeşitli olayları okuyun.",
+      "title": "August 2026 Baseline monthly digest",
+      "summary": "Read about various happenings with Baseline during August 2026.",
       "url": "https://web.dev/blog/baseline-digest-aug-2026?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -405,17 +405,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Ağustos 2026 Temel aylık özet Ağustos 2026'da Baseline ile ilgili çeşitli olayları okuyun. August 2026 Baseline monthly digest Read about various happenings with Baseline during August 2026. Web Performance Frontend",
+      "keywords": "August 2026 Baseline monthly digest Read about various happenings with Baseline during August 2026. August 2026 Baseline monthly digest Read about various happenings with Baseline during August 2026. Web Performance Frontend",
       "title_original": "August 2026 Baseline monthly digest",
       "summary_original": "Read about various happenings with Baseline during August 2026.",
       "published_display": "2026-09-28",
-      "id": "1285588553ae"
+      "id": "e508abcdedaa"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Kodlama aracınızla Interop 2027 için desteklenecek özellikleri bulun",
-      "summary": "Olumlu oylanacak Interop 2027 tekliflerini veya önerilecek özellikleri bulmak için kodlama aracınızı nasıl kullanabileceğinizi öğrenin.",
+      "title": "Find features to support for Interop 2027 with your coding agent",
+      "summary": "Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose.",
       "url": "https://web.dev/blog/coding-agents-interop-proposals?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -425,17 +425,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Kodlama aracınızla Interop 2027 için desteklenecek özellikleri bulun Olumlu oylanacak Interop 2027 tekliflerini veya önerilecek özellikleri bulmak için kodlama aracınızı nasıl kullanabileceğinizi öğrenin. Find features to support for Interop 2027 with your coding agent Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose. Web Performance Frontend",
+      "keywords": "Find features to support for Interop 2027 with your coding agent Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose. Find features to support for Interop 2027 with your coding agent Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose. Web Performance Frontend",
       "title_original": "Find features to support for Interop 2027 with your coding agent",
       "summary_original": "Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose.",
       "published_display": "2026-09-18",
-      "id": "b0fc1fea72f2"
+      "id": "25b3b04990ea"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Interop 2027 için tekliflerinizi gönderin",
-      "summary": "Hangi web platformu özelliklerinin Interop 2027'nin parçası olması gerektiğini bize bildirmenin zamanı geldi.",
+      "title": "Submit your proposals for Interop 2027",
+      "summary": "It's time to let us know which web platform features should be part of Interop 2027.",
       "url": "https://web.dev/blog/interop-2027-proposals?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -445,17 +445,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Interop 2027 için tekliflerinizi gönderin Hangi web platformu özelliklerinin Interop 2027'nin parçası olması gerektiğini bize bildirmenin zamanı geldi. Submit your proposals for Interop 2027 It's time to let us know which web platform features should be part of Interop 2027. Web Performance Frontend",
+      "keywords": "Submit your proposals for Interop 2027 It's time to let us know which web platform features should be part of Interop 2027. Submit your proposals for Interop 2027 It's time to let us know which web platform features should be part of Interop 2027. Web Performance Frontend",
       "title_original": "Submit your proposals for Interop 2027",
       "summary_original": "It's time to let us know which web platform features should be part of Interop 2027.",
       "published_display": "2026-09-03",
-      "id": "7943b22010d8"
+      "id": "ac94551a1969"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Ağustos ayında web platformundaki yenilikler",
-      "summary": "Ağustos 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin.",
+      "title": "New to the web platform in August",
+      "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during August 2026.",
       "url": "https://web.dev/blog/web-platform-08-2026?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -465,17 +465,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Ağustos ayında web platformundaki yenilikler Ağustos 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in August Discover some of the interesting features that have landed in stable and beta web browsers during August 2026. Web Performance Frontend",
+      "keywords": "New to the web platform in August Discover some of the interesting features that have landed in stable and beta web browsers during August 2026. New to the web platform in August Discover some of the interesting features that have landed in stable and beta web browsers during August 2026. Web Performance Frontend",
       "title_original": "New to the web platform in August",
       "summary_original": "Discover some of the interesting features that have landed in stable and beta web browsers during August 2026.",
       "published_display": "2026-08-28",
-      "id": "c9819a0e1539"
+      "id": "3c96f0492623"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Temmuz 2026 Temel aylık özet",
-      "summary": "Temmuz 2026'da Baseline ile ilgili çeşitli olayları okuyun.",
+      "title": "July 2026 Baseline monthly digest",
+      "summary": "Read about various happenings with Baseline during July 2026.",
       "url": "https://web.dev/blog/baseline-digest-jul-2026?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -485,17 +485,57 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Temmuz 2026 Temel aylık özet Temmuz 2026'da Baseline ile ilgili çeşitli olayları okuyun. July 2026 Baseline monthly digest Read about various happenings with Baseline during July 2026. Web Performance Frontend",
+      "keywords": "July 2026 Baseline monthly digest Read about various happenings with Baseline during July 2026. July 2026 Baseline monthly digest Read about various happenings with Baseline during July 2026. Web Performance Frontend",
       "title_original": "July 2026 Baseline monthly digest",
       "summary_original": "Read about various happenings with Baseline during July 2026.",
       "published_display": "2026-08-10",
-      "id": "b5218533adc8"
+      "id": "7ce65a96eb3e"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Varlock Cloudflare'e katılıyor",
-      "summary": "Varlock, ortam değişkenlerine yapılandırılmış şema doğrulama ve güvenlik korkulukları getirmek için Cloudflare'e katılıyor. Yerel geliştirme, üretim ve yapay zeka iş akışlarındaki sırları korumak için birlikte açık standartlar oluşturuyoruz.",
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2...",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png",
+      "source": "Cloudflare Security",
+      "published_at": "2026-12-03T12:13:29Z",
+      "tags": [
+        "Cloudflare",
+        "Security",
+        "Web"
+      ],
+      "keywords": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027 Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2... Project Quantum Leap: Cloudflare will be fully post-quantum in 2027 Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2... Cloudflare Security Web",
+      "title_original": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "summary_original": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2...",
+      "published_display": "2026-12-03",
+      "id": "a013153f720d"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a fre...",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "image_url": null,
+      "source": "CISA Advisories",
+      "published_at": "2026-12-03T12:00:00Z",
+      "tags": [
+        "CISA",
+        "Advisory",
+        "Threat"
+      ],
+      "keywords": "CISA Adds One Known Exploited Vulnerability to Catalog CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a fre... CISA Adds One Known Exploited Vulnerability to Catalog CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a fre... CISA Advisory Threat",
+      "title_original": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary_original": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a fre...",
+      "published_display": "2026-12-03",
+      "id": "59710e8782fa"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
+      "title": "Varlock is joining Cloudflare",
+      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
       "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
       "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M8T07BZPAN1QPARWKWTG1TWB.png",
       "source": "Cloudflare Security",
@@ -505,17 +545,17 @@
         "Security",
         "Web"
       ],
-      "keywords": "Varlock Cloudflare'e katılıyor Varlock, ortam değişkenlerine yapılandırılmış şema doğrulama ve güvenlik korkulukları getirmek için Cloudflare'e katılıyor. Yerel geliştirme, üretim ve yapay zeka iş akışlarındaki sırları korumak için birlikte açık standartlar oluşturuyoruz. Varlock is joining Cloudflare Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows. Cloudflare Security Web",
+      "keywords": "Varlock is joining Cloudflare Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows. Varlock is joining Cloudflare Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows. Cloudflare Security Web",
       "title_original": "Varlock is joining Cloudflare",
       "summary_original": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
       "published_display": "2026-12-02",
-      "id": "2f67a2d4364a"
+      "id": "8b7313032b4e"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Savunma Kritik Altyapısı Topluluk Koordinasyon Kılavuzu",
-      "summary": "Askeri tesisler, genellikle özel kuruluşların, ticari ortakların ve yerel yönetimlerin sahip olduğu ve işlettiği elektrik, su, ulaşım, iletişim, yakıt ve diğer temel hizmetler dahil olmak üzere kritik altyapıya bağlıdır.",
+      "title": "Defense Critical Infrastructure Community Coordination Guide",
+      "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local govern...",
       "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
       "image_url": null,
       "source": "CISA Advisories",
@@ -525,17 +565,17 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "Savunma Kritik Altyapısı Topluluk Koordinasyon Kılavuzu Askeri tesisler, genellikle özel kuruluşların, ticari ortakların ve yerel yönetimlerin sahip olduğu ve işlettiği elektrik, su, ulaşım, iletişim, yakıt ve diğer temel hizmetler dahil olmak üzere kritik altyapıya bağlıdır. Defense Critical Infrastructure Community Coordination Guide Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local govern... CISA Advisory Threat",
+      "keywords": "Defense Critical Infrastructure Community Coordination Guide Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local govern... Defense Critical Infrastructure Community Coordination Guide Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local govern... CISA Advisory Threat",
       "title_original": "Defense Critical Infrastructure Community Coordination Guide",
       "summary_original": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local govern...",
       "published_display": "2026-12-02",
-      "id": "9d5317428fcc"
+      "id": "8663cd58e915"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "WAGO İşletim Sistemi Linux",
-      "summary": "CSAF Özetini Görüntüle Bu güvenlik açıklarının başarıyla kullanılması, düşük ayrıcalıklı uzak bir saldırganın, yönlendirme parametrelerine kabuk komutları eklemesine veya cihaz adresleme ve...",
+      "title": "WAGO OS Linux",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and...",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
       "image_url": null,
       "source": "CISA Advisories",
@@ -545,17 +585,17 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "WAGO İşletim Sistemi Linux CSAF Özetini Görüntüle Bu güvenlik açıklarının başarıyla kullanılması, düşük ayrıcalıklı uzak bir saldırganın, yönlendirme parametrelerine kabuk komutları eklemesine veya cihaz adresleme ve... WAGO OS Linux View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and... CISA Advisory Threat",
+      "keywords": "WAGO OS Linux View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and... WAGO OS Linux View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and... CISA Advisory Threat",
       "title_original": "WAGO OS Linux",
       "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and...",
       "published_display": "2026-12-01",
-      "id": "117cde0ba820"
+      "id": "05c8b2b72369"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "OFFIS DCMTK (DICOM Araç Takımı)",
-      "summary": "CSAF Özetini Görüntüleyin Bu güvenlik açıklarından başarıyla yararlanılması, bir saldırganın yetkisiz değişiklikler yapmasına olanak tanıyarak ürünün bütünlüğünü ve kullanılabilirliğini etkileyebilir. OFFIS DCMTK'nin (DICOM Toolk) aşağıdaki sürümleri...",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolk...",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
       "image_url": null,
       "source": "CISA Advisories",
@@ -565,57 +605,17 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "OFFIS DCMTK (DICOM Araç Takımı) CSAF Özetini Görüntüleyin Bu güvenlik açıklarından başarıyla yararlanılması, bir saldırganın yetkisiz değişiklikler yapmasına olanak tanıyarak ürünün bütünlüğünü ve kullanılabilirliğini etkileyebilir. OFFIS DCMTK'nin (DICOM Toolk) aşağıdaki sürümleri... OFFIS DCMTK (DICOM Toolkit) View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolk... CISA Advisory Threat",
+      "keywords": "OFFIS DCMTK (DICOM Toolkit) View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolk... OFFIS DCMTK (DICOM Toolkit) View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolk... CISA Advisory Threat",
       "title_original": "OFFIS DCMTK (DICOM Toolkit)",
       "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolk...",
       "published_display": "2026-12-01",
-      "id": "1d4bdf6e241f"
-    },
-    {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "Nextgen Healthcare Mirth Connect",
-      "summary": "CSAF Özetini Görüntüleyin Bu güvenlik açıklarından başarıyla yararlanılması, bir saldırganın rastgele komut dosyaları yürütmesine, kimlik bilgileri edinmesine ve bir sunucunun kimliğine bürünmesine olanak tanıyarak ortadaki adam saldırısına neden olabilir. Aşağıdaki versiyon...",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "image_url": null,
-      "source": "CISA Advisories",
-      "published_at": "2026-12-01T12:00:00Z",
-      "tags": [
-        "CISA",
-        "Advisory",
-        "Threat"
-      ],
-      "keywords": "Nextgen Healthcare Mirth Connect CSAF Özetini Görüntüleyin Bu güvenlik açıklarından başarıyla yararlanılması, bir saldırganın rastgele komut dosyaları yürütmesine, kimlik bilgileri edinmesine ve bir sunucunun kimliğine bürünmesine olanak tanıyarak ortadaki adam saldırısına neden olabilir. Aşağıdaki versiyon... Nextgen Healthcare Mirth Connect View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versio... CISA Advisory Threat",
-      "title_original": "Nextgen Healthcare Mirth Connect",
-      "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versio...",
-      "published_display": "2026-12-01",
-      "id": "091edcfad76a"
-    },
-    {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "Ajanssal Saldırı Çerçevelerinin Kötü Amaçlı Kullanımına Karşı Savunma",
-      "summary": "Amaç CISA, geleneksel saldırgan siber saldırılara göre izinsiz girişlerin hızını ve ölçeğini artırmak için ARTEX, Cairn, PentAGI, HexStrike ve Cyber ​​Strike AI gibi ajansal saldırı çerçevelerini (AOF'ler) kullanan siber tehdit aktörlerini gözlemledi...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "image_url": null,
-      "source": "CISA Advisories",
-      "published_at": "2026-11-30T12:00:00Z",
-      "tags": [
-        "CISA",
-        "Advisory",
-        "Threat"
-      ],
-      "keywords": "Ajanssal Saldırı Çerçevelerinin Kötü Amaçlı Kullanımına Karşı Savunma Amaç CISA, geleneksel saldırgan siber saldırılara göre izinsiz girişlerin hızını ve ölçeğini artırmak için ARTEX, Cairn, PentAGI, HexStrike ve Cyber ​​Strike AI gibi ajansal saldırı çerçevelerini (AOF'ler) kullanan siber tehdit aktörlerini gözlemledi... Defending Against Malicious Use of Agentic Offensive Frameworks Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber... CISA Advisory Threat",
-      "title_original": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "summary_original": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber...",
-      "published_display": "2026-11-30",
-      "id": "77c3058edfe8"
+      "id": "17b884df0238"
     },
     {
       "category": "kamera",
       "category_label": "Kamera Sistemleri",
-      "title": "Akıllı evinizi bilgisayar korsanlarından nasıl korursunuz, yönlendiriciler, kameralar ve TV'ler için on adım - Pasquale Pillitteri",
-      "summary": "Akıllı evinizi bilgisayar korsanlarından nasıl korursunuz, yönlendiriciler, kameralar ve TV'ler için on adım Pasquale Pillitteri",
+      "title": "How to protect your smart home from hackers, ten steps for routers, cameras and TVs - Pasquale Pillitteri",
+      "summary": "How to protect your smart home from hackers, ten steps for routers, cameras and TVs Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGdkejRkcDNGMzlSV3M5UWFCZGdMUE13Y0JtV1ZER3U1dGVEOUJ6TDlxN1VDaGg0U0l4S0JPYldwbFNoT0lCc25CMUMtcUxoUTJrUDRlTUJaX05zT2pyRzQ2YVpUVG11MUpITnN5T0ZfX0w5bmlXMmRDODZ2YUpYTA?oc=5",
       "image_url": null,
       "source": "Google News Camera Security",
@@ -625,17 +625,17 @@
         "Video",
         "Surveillance"
       ],
-      "keywords": "Akıllı evinizi bilgisayar korsanlarından nasıl korursunuz, yönlendiriciler, kameralar ve TV'ler için on adım - Pasquale Pillitteri Akıllı evinizi bilgisayar korsanlarından nasıl korursunuz, yönlendiriciler, kameralar ve TV'ler için on adım Pasquale Pillitteri How to protect your smart home from hackers, ten steps for routers, cameras and TVs - Pasquale Pillitteri How to protect your smart home from hackers, ten steps for routers, cameras and TVs Pasquale Pillitteri IP Camera Video Surveillance",
+      "keywords": "How to protect your smart home from hackers, ten steps for routers, cameras and TVs - Pasquale Pillitteri How to protect your smart home from hackers, ten steps for routers, cameras and TVs Pasquale Pillitteri How to protect your smart home from hackers, ten steps for routers, cameras and TVs - Pasquale Pillitteri How to protect your smart home from hackers, ten steps for routers, cameras and TVs Pasquale Pillitteri IP Camera Video Surveillance",
       "title_original": "How to protect your smart home from hackers, ten steps for routers, cameras and TVs - Pasquale Pillitteri",
       "summary_original": "How to protect your smart home from hackers, ten steps for routers, cameras and TVs Pasquale Pillitteri",
       "published_display": "2026-11-15",
-      "id": "7a390a446adb"
+      "id": "b5138c167bef"
     },
     {
       "category": "kamera",
       "category_label": "Kamera Sistemleri",
-      "title": "Siber güvenlik uzmanları Montreal sokaklarına gelecek yeni güvenlik kameralarıyla ilgili endişelerini dile getiriyor - CBC",
-      "summary": "Siber güvenlik uzmanları Montreal sokaklarına gelecek yeni güvenlik kameralarıyla ilgili endişelerini dile getiriyor CBC",
+      "title": "Cybersecurity experts raise concerns about new security cameras coming to Montreal streets - CBC",
+      "summary": "Cybersecurity experts raise concerns about new security cameras coming to Montreal streets CBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fN0stZGRYb0xhb3plZUhuRG5wWU9qY2tXOVNCbHBUalhIbEd6NHJNN0JlZlBjUlptbVAtZzZERDg4dDhBVnZHUGZFVVpVYWtxbENYazQwY2N6UQ?oc=5",
       "image_url": null,
       "source": "Google News Camera Security",
@@ -645,17 +645,17 @@
         "Video",
         "Surveillance"
       ],
-      "keywords": "Siber güvenlik uzmanları Montreal sokaklarına gelecek yeni güvenlik kameralarıyla ilgili endişelerini dile getiriyor - CBC Siber güvenlik uzmanları Montreal sokaklarına gelecek yeni güvenlik kameralarıyla ilgili endişelerini dile getiriyor CBC Cybersecurity experts raise concerns about new security cameras coming to Montreal streets - CBC Cybersecurity experts raise concerns about new security cameras coming to Montreal streets CBC IP Camera Video Surveillance",
+      "keywords": "Cybersecurity experts raise concerns about new security cameras coming to Montreal streets - CBC Cybersecurity experts raise concerns about new security cameras coming to Montreal streets CBC Cybersecurity experts raise concerns about new security cameras coming to Montreal streets - CBC Cybersecurity experts raise concerns about new security cameras coming to Montreal streets CBC IP Camera Video Surveillance",
       "title_original": "Cybersecurity experts raise concerns about new security cameras coming to Montreal streets - CBC",
       "summary_original": "Cybersecurity experts raise concerns about new security cameras coming to Montreal streets CBC",
       "published_display": "2026-11-03",
-      "id": "94fc1efc78a9"
+      "id": "8529eec3c93e"
     },
     {
       "category": "kamera",
       "category_label": "Kamera Sistemleri",
-      "title": "Ukrayna'da Dahua IP kameraları hacklendi, P2P Easy4IP üzerinden saldırı - Pasquale Pillitteri",
-      "summary": "Dahua IP kameraları Ukrayna'da hacklendi ve P2P Easy4IP Pasquale Pillitteri aracılığıyla saldırıya uğradı",
+      "title": "Dahua IP cameras hacked in Ukraine, attack via P2P Easy4IP - Pasquale Pillitteri",
+      "summary": "Dahua IP cameras hacked in Ukraine, attack via P2P Easy4IP Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUw1OTVXTWlncHZfWXFrSUVMczM0SnVoamtFOUM0aWRLbFUzZVRweFpEbjc4clFYVUh5WWVKSm9qR2JmeVFZb1lKeDZxWGEzc0NubjVwRmN2TWp5enN0NjdtSTVXMjEyZlhTRFdmd1p3MjFvNk14OUZISkxwbGJpcEtoVVRrNGZYZWh3Z1VMRVI?oc=5",
       "image_url": null,
       "source": "Google News Camera Security",
@@ -665,17 +665,17 @@
         "Video",
         "Surveillance"
       ],
-      "keywords": "Ukrayna'da Dahua IP kameraları hacklendi, P2P Easy4IP üzerinden saldırı - Pasquale Pillitteri Dahua IP kameraları Ukrayna'da hacklendi ve P2P Easy4IP Pasquale Pillitteri aracılığıyla saldırıya uğradı Dahua IP cameras hacked in Ukraine, attack via P2P Easy4IP - Pasquale Pillitteri Dahua IP cameras hacked in Ukraine, attack via P2P Easy4IP Pasquale Pillitteri IP Camera Video Surveillance",
+      "keywords": "Dahua IP cameras hacked in Ukraine, attack via P2P Easy4IP - Pasquale Pillitteri Dahua IP cameras hacked in Ukraine, attack via P2P Easy4IP Pasquale Pillitteri Dahua IP cameras hacked in Ukraine, attack via P2P Easy4IP - Pasquale Pillitteri Dahua IP cameras hacked in Ukraine, attack via P2P Easy4IP Pasquale Pillitteri IP Camera Video Surveillance",
       "title_original": "Dahua IP cameras hacked in Ukraine, attack via P2P Easy4IP - Pasquale Pillitteri",
       "summary_original": "Dahua IP cameras hacked in Ukraine, attack via P2P Easy4IP Pasquale Pillitteri",
       "published_display": "2026-10-27",
-      "id": "7964082882ee"
+      "id": "afee413b1cf2"
     },
     {
       "category": "kamera",
       "category_label": "Kamera Sistemleri",
-      "title": "Saldırganlar P2P Erişimi ve Kimlik Doğrulama Zayıflıklarını Kullanarak Ukrayna'daki Dahua IP Kameralarını Ele Geçirdi - Hacker Haberleri",
-      "summary": "Saldırganlar P2P Erişimi ve Kimlik Doğrulama Zayıflıklarını Kullanarak Ukrayna'daki Dahua IP Kameralarını Ele Geçirdi Hacker Haberleri",
+      "title": "Attackers Hijack Dahua IP Cameras in Ukraine Using P2P Access and Auth Weaknesses - The Hacker News",
+      "summary": "Attackers Hijack Dahua IP Cameras in Ukraine Using P2P Access and Auth Weaknesses The Hacker News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDhSSkd2am02dnhMampDZEFUZS04ZUFIVkdDNkptVVlNV0xzTVVoZW9QX182SE9nQzZTTGVlQWQzbVAyeExCdTNiY0R6QXQ4SWZxZDg5d3VjZlJNNGdvOG1XeHN1QUktTFI3SXN3aDNsZEVGN0xNRWNNLTdLNzluZg?oc=5",
       "image_url": null,
       "source": "Google News Camera Security",
@@ -685,11 +685,11 @@
         "Video",
         "Surveillance"
       ],
-      "keywords": "Saldırganlar P2P Erişimi ve Kimlik Doğrulama Zayıflıklarını Kullanarak Ukrayna'daki Dahua IP Kameralarını Ele Geçirdi - Hacker Haberleri Saldırganlar P2P Erişimi ve Kimlik Doğrulama Zayıflıklarını Kullanarak Ukrayna'daki Dahua IP Kameralarını Ele Geçirdi Hacker Haberleri Attackers Hijack Dahua IP Cameras in Ukraine Using P2P Access and Auth Weaknesses - The Hacker News Attackers Hijack Dahua IP Cameras in Ukraine Using P2P Access and Auth Weaknesses The Hacker News IP Camera Video Surveillance",
+      "keywords": "Attackers Hijack Dahua IP Cameras in Ukraine Using P2P Access and Auth Weaknesses - The Hacker News Attackers Hijack Dahua IP Cameras in Ukraine Using P2P Access and Auth Weaknesses The Hacker News Attackers Hijack Dahua IP Cameras in Ukraine Using P2P Access and Auth Weaknesses - The Hacker News Attackers Hijack Dahua IP Cameras in Ukraine Using P2P Access and Auth Weaknesses The Hacker News IP Camera Video Surveillance",
       "title_original": "Attackers Hijack Dahua IP Cameras in Ukraine Using P2P Access and Auth Weaknesses - The Hacker News",
       "summary_original": "Attackers Hijack Dahua IP Cameras in Ukraine Using P2P Access and Auth Weaknesses The Hacker News",
       "published_display": "2026-10-27",
-      "id": "d151b5a67629"
+      "id": "dea87be07742"
     }
   ]
 }
