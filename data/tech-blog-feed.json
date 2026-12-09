@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T17:00:00Z",
+  "updated_at": "2026-12-08T22:34:04Z",
   "total_posts": 35,
   "category_counts": {
     "yazilim": 6,
@@ -11,6 +11,26 @@
     "kamera": 5
   },
   "posts": [
+    {
+      "category": "yazilim",
+      "category_label": "Yazilim Gelistirme",
+      "title": "Secure your repository in two minutes with gh secure",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "image_url": null,
+      "source": "GitHub Blog",
+      "published_at": "2026-12-08T20:06:26Z",
+      "tags": [
+        "GitHub",
+        "Dev",
+        "Platform"
+      ],
+      "keywords": "Secure your repository in two minutes with gh secure Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog . Secure your repository in two minutes with gh secure Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog . GitHub Dev Platform",
+      "title_original": "Secure your repository in two minutes with gh secure",
+      "summary_original": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "published_display": "2026-12-08",
+      "id": "d9753dc093dd"
+    },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
@@ -112,24 +132,44 @@
       "id": "586bc56c13ef"
     },
     {
-      "category": "yazilim",
-      "category_label": "Yazilim Gelistirme",
-      "title": "How to choose the next safe step in application modernization",
-      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl...",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "image_url": null,
-      "source": "GitHub Blog",
-      "published_at": "2026-11-25T15:00:00Z",
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "summary": "Climate & Sustainability",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png",
+      "source": "Google Research Blog",
+      "published_at": "2026-12-08T22:34:04Z",
       "tags": [
-        "GitHub",
-        "Dev",
-        "Platform"
+        "AI",
+        "Research",
+        "Google"
       ],
-      "keywords": "How to choose the next safe step in application modernization Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl... How to choose the next safe step in application modernization Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl... GitHub Dev Platform",
-      "title_original": "How to choose the next safe step in application modernization",
-      "summary_original": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Bl...",
-      "published_display": "2026-11-25",
-      "id": "fa47a6271166"
+      "keywords": "Global models, local rivers: our flood forecasting pilot with the WMO Climate & Sustainability Global models, local rivers: our flood forecasting pilot with the WMO Climate & Sustainability AI Research Google",
+      "title_original": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "summary_original": "Climate & Sustainability",
+      "published_display": "2026-12-08",
+      "id": "d98d3a59e864"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "image_url": null,
+      "source": "OpenAI News",
+      "published_at": "2026-12-08T18:00:00Z",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "Model"
+      ],
+      "keywords": "Scaling a coordinated response to critical vulnerabilities Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available. Scaling a coordinated response to critical vulnerabilities Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available. AI OpenAI Model",
+      "title_original": "Scaling a coordinated response to critical vulnerabilities",
+      "summary_original": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "published_display": "2026-12-08",
+      "id": "17b89cef9263"
     },
     {
       "category": "ai",
@@ -210,46 +250,6 @@
       "summary_original": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
       "published_display": "2026-12-08",
       "id": "e65fcd1d3ac9"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-07T18:00:00Z",
-      "tags": [
-        "AI",
-        "Product",
-        "Google"
-      ],
-      "keywords": "Join Google and Kaggle’s new AI Evaluation Intensive Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open. Join Google and Kaggle’s new AI Evaluation Intensive Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open. AI Product Google",
-      "title_original": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary_original": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "published_display": "2026-12-07",
-      "id": "acf8bc9a04f0"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-05T09:00:00Z",
-      "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
-      ],
-      "keywords": "Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected. Joint statement from OpenAI and Anthropic on recent advances in cryptography OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected. AI OpenAI Model",
-      "title_original": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary_original": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "published_display": "2026-12-05",
-      "id": "70d7d63b74e2"
     },
     {
       "category": "robotik",
