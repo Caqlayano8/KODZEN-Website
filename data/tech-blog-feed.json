@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T01:36:41Z",
+  "updated_at": "2026-12-10T22:01:44Z",
   "total_posts": 36,
   "category_counts": {
     "yazilim": 6,
@@ -11,6 +11,26 @@
     "kamera": 6
   },
   "posts": [
+    {
+      "category": "yazilim",
+      "category_label": "Yazilim Gelistirme",
+      "title": "Update on the May 2026 GitHub security incident",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "image_url": null,
+      "source": "GitHub Blog",
+      "published_at": "2026-12-10T22:01:44Z",
+      "tags": [
+        "GitHub",
+        "Dev",
+        "Platform"
+      ],
+      "keywords": "Update on the May 2026 GitHub security incident We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog . Update on the May 2026 GitHub security incident We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog . GitHub Dev Platform",
+      "title_original": "Update on the May 2026 GitHub security incident",
+      "summary_original": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+      "published_display": "2026-12-10",
+      "id": "a229995d1ff5"
+    },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
@@ -112,144 +132,164 @@
       "id": "01322e453990"
     },
     {
-      "category": "yazilim",
-      "category_label": "Yazilim Gelistirme",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared...",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "image_url": null,
-      "source": "GitHub Blog",
-      "published_at": "2026-12-02T18:30:34Z",
-      "tags": [
-        "GitHub",
-        "Dev",
-        "Platform"
-      ],
-      "keywords": "How do you build securely when AI is writing more of the code? AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared... How do you build securely when AI is writing more of the code? AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared... GitHub Dev Platform",
-      "title_original": "How do you build securely when AI is writing more of the code?",
-      "summary_original": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared...",
-      "published_display": "2026-12-02",
-      "id": "a03c79dcbe6e"
-    },
-    {
       "category": "ai",
       "category_label": "Yapay Zeka",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
-      "published_at": "2026-12-09T22:30:00Z",
+      "published_at": "2026-12-10T17:00:00Z",
       "tags": [
         "AI",
         "Product",
         "Google"
       ],
-      "keywords": "Try your Google AI Ultra plan in eligible coding agents Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi. Try your Google AI Ultra plan in eligible coding agents Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi. AI Product Google",
-      "title_original": "Try your Google AI Ultra plan in eligible coding agents",
-      "summary_original": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "published_display": "2026-12-09",
-      "id": "7a2f26c6096a"
+      "keywords": "Search Live adds new visual responses for your voice conversations. Google Search Live now delivers visual responses to support voice conversations. Get the details. Search Live adds new visual responses for your voice conversations. Google Search Live now delivers visual responses to support voice conversations. Get the details. AI Product Google",
+      "title_original": "Search Live adds new visual responses for your voice conversations.",
+      "summary_original": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "published_display": "2026-12-10",
+      "id": "076f866c9282"
     },
     {
       "category": "ai",
       "category_label": "Yapay Zeka",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-09T18:00:00Z",
-      "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
-      ],
-      "keywords": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm. AI OpenAI Model",
-      "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary_original": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "published_display": "2026-12-09",
-      "id": "118dbfecb6da"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
       "source": "Google AI Blog",
-      "published_at": "2026-12-09T17:00:00Z",
+      "published_at": "2026-12-10T17:00:00Z",
       "tags": [
         "AI",
         "Product",
         "Google"
       ],
-      "keywords": "We’re co-designing an AI research assistant for policymakers. Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details. We’re co-designing an AI research assistant for policymakers. Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details. AI Product Google",
-      "title_original": "We’re co-designing an AI research assistant for policymakers.",
-      "summary_original": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "published_display": "2026-12-09",
-      "id": "ef49cec6108a"
+      "keywords": "New updates to SynthID Detector Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new. New updates to SynthID Detector Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new. AI Product Google",
+      "title_original": "New updates to SynthID Detector",
+      "summary_original": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "published_display": "2026-12-10",
+      "id": "20550831b3a3"
     },
     {
       "category": "ai",
       "category_label": "Yapay Zeka",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-09T16:00:00Z",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-10T17:00:00Z",
       "tags": [
         "AI",
-        "OpenAI",
-        "Model"
-      ],
-      "keywords": "How Mazda and OpenAI are rethinking automotive design with Astra Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research. How Mazda and OpenAI are rethinking automotive design with Astra Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research. AI OpenAI Model",
-      "title_original": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary_original": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "published_display": "2026-12-09",
-      "id": "ddbf0f5a011c"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-09T09:00:00Z",
-      "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
-      ],
-      "keywords": "How much water and electricity does AI use? New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits. How much water and electricity does AI use? New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits. AI OpenAI Model",
-      "title_original": "How much water and electricity does AI use?",
-      "summary_original": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "published_display": "2026-12-09",
-      "id": "6c8fac68246b"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "summary": "Climate & Sustainability",
-      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png",
-      "source": "Google Research Blog",
-      "published_at": "2026-12-08T22:34:04Z",
-      "tags": [
-        "AI",
-        "Research",
+        "Product",
         "Google"
       ],
-      "keywords": "Global models, local rivers: our flood forecasting pilot with the WMO Climate & Sustainability Global models, local rivers: our flood forecasting pilot with the WMO Climate & Sustainability AI Research Google",
-      "title_original": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "summary_original": "Climate & Sustainability",
+      "keywords": "Playground is expanding to more countries and languages around the world. Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new. Playground is expanding to more countries and languages around the world. Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new. AI Product Google",
+      "title_original": "Playground is expanding to more countries and languages around the world.",
+      "summary_original": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "published_display": "2026-12-10",
+      "id": "4bb930975ee9"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-10T16:00:00Z",
+      "tags": [
+        "AI",
+        "Product",
+        "Google"
+      ],
+      "keywords": "Our work with the Farm Bureau to support U.S. farmers We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers. Our work with the Farm Bureau to support U.S. farmers We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers. AI Product Google",
+      "title_original": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary_original": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "published_display": "2026-12-10",
+      "id": "f2c5e86eef05"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "image_url": null,
+      "source": "OpenAI News",
+      "published_at": "2026-12-10T15:00:00Z",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "Model"
+      ],
+      "keywords": "Investing in San Francisco OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground. Investing in San Francisco OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground. AI OpenAI Model",
+      "title_original": "Investing in San Francisco",
+      "summary_original": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "published_display": "2026-12-10",
+      "id": "282206076ee4"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "image_url": null,
+      "source": "OpenAI News",
+      "published_at": "2026-12-10T14:00:00Z",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "Model"
+      ],
+      "keywords": "Honoring human rights defenders On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns. Honoring human rights defenders On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns. AI OpenAI Model",
+      "title_original": "Honoring human rights defenders",
+      "summary_original": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "published_display": "2026-12-10",
+      "id": "1964b21a5a4a"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation - TMCnet",
+      "summary": "Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation TMCnet",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTdqdmJ4RWIwa0xtTlJCdkNiVGExTUNvUUlTV1lIQ0gtWjVCTUs5anB0alNRYlN0WlhQX1VWRF94YTJpaGtNWU80ZlhCME0teVB3LTdaRlc5eGJSMUtTdW5tbWNVNkw4a3Zib0t6VC1rWHQyR2NONWFkbXo0X2h5Mjctd09ROGdnODhJNHVZN3JOUnQxaWVra2FHejh5Ml9IWlZDa3BKVU54UnFZSV9nNVB3?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-10T15:26:12Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation - TMCnet Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation TMCnet Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation - TMCnet Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation TMCnet Robotics Automation Industry",
+      "title_original": "Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation - TMCnet",
+      "summary_original": "Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation TMCnet",
+      "published_display": "2026-12-10",
+      "id": "f910fc81797c"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "From the Modex show floor: robotics, conveyors, and systems on display - Design World",
+      "summary": "From the Modex show floor: robotics, conveyors, and systems on display Design World",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT1FkYlJCbUh5RDBzSjRjR2JEWmtnU0ZDQzctZ1p5Nm45TFNBdGVkckNucDJjODNQYk93WllSekthQW1EWlFwZm1hby1KQXk0MHhXVUs0cjhOMThsV19Ia2plS3lNRGdjd2JYQXBfazFlSjZJb3IwQkdCazBWNWMyVHA2bEhESHRYeFlmc0prckRmaTIzQm1ER1dFNFJPZw?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-08T16:23:51Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "From the Modex show floor: robotics, conveyors, and systems on display - Design World From the Modex show floor: robotics, conveyors, and systems on display Design World From the Modex show floor: robotics, conveyors, and systems on display - Design World From the Modex show floor: robotics, conveyors, and systems on display Design World Robotics Automation Industry",
+      "title_original": "From the Modex show floor: robotics, conveyors, and systems on display - Design World",
+      "summary_original": "From the Modex show floor: robotics, conveyors, and systems on display Design World",
       "published_display": "2026-12-08",
-      "id": "d98d3a59e864"
+      "id": "e21900affe8c"
     },
     {
       "category": "robotik",
@@ -294,22 +334,22 @@
     {
       "category": "robotik",
       "category_label": "Robotik",
-      "title": "Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation - Cannabis Business Times",
-      "summary": "Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation Cannabis Business Times",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQd0dkQlJOY2lzZzN4YzJyWjI3OVgtTV9qam5jcGpNOENreWVlTDU0MllkNmVPTWdndXI0OEhUZklVNnRVTThtc2Nncm04VkZFRnhtWjdGUFZUSmJKVEg0SVpJRV94S0liWmJ2VWFlRDJjel92c1JHbnJ2Zm1PT0Fpc283NFhVbG9NMEF6N0RTQ2pZMHZMRjdyS2J5VGJjeFY0WDdXcTl5QXg3VEpQeXdWaG9JcmJOV1R2UDdySGJyblVxR2hQX0RtLVJZUlE4YlR5VTBHd2lNenVFSW5wM1VYbDhSbDBYZGR3V3ozQ203TEJLMnpTZGNheFZXN2dJbEpLcEVuX2VnSQ?oc=5",
+      "title": "How Can Investors Access the Robotics and Automation Sector Through the Global X ROBO ETF? - Kalkine",
+      "summary": "How Can Investors Access the Robotics and Automation Sector Through the Global X ROBO ETF? Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMS1CQmFhLXZSajIxZDEtNWlEX0JmQkNaS1lSRXktYWZ4cWppYV90NWlYSExXc3hVa2FSWEpOMkRFOUJ5NHJWTGpwUFFmY0V5aDFuZWtKQld4T1daaEYzOTJtXzNGdEhmSUpyQ25TZmdqT1Uwc256UklVa1JEMUN6MDBHX2pDc1NsQlQzV3E2VUQydVZTRnBIOEhWaU1xRklHT1dQWS1hOERZYzNkd2NoZFdzaTd2ZW1WcFA2dVVMeE5JMktLT2R3cGY5ZFR4b3RM?oc=5",
       "image_url": null,
       "source": "Google News Robotics",
-      "published_at": "2026-12-07T23:41:55Z",
+      "published_at": "2026-12-08T00:47:00Z",
       "tags": [
         "Robotics",
         "Automation",
         "Industry"
       ],
-      "keywords": "Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation - Cannabis Business Times Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation Cannabis Business Times Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation - Cannabis Business Times Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation Cannabis Business Times Robotics Automation Industry",
-      "title_original": "Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation - Cannabis Business Times",
-      "summary_original": "Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation Cannabis Business Times",
-      "published_display": "2026-12-07",
-      "id": "8dba1709bb8c"
+      "keywords": "How Can Investors Access the Robotics and Automation Sector Through the Global X ROBO ETF? - Kalkine How Can Investors Access the Robotics and Automation Sector Through the Global X ROBO ETF? Kalkine How Can Investors Access the Robotics and Automation Sector Through the Global X ROBO ETF? - Kalkine How Can Investors Access the Robotics and Automation Sector Through the Global X ROBO ETF? Kalkine Robotics Automation Industry",
+      "title_original": "How Can Investors Access the Robotics and Automation Sector Through the Global X ROBO ETF? - Kalkine",
+      "summary_original": "How Can Investors Access the Robotics and Automation Sector Through the Global X ROBO ETF? Kalkine",
+      "published_display": "2026-12-08",
+      "id": "6f33676355b9"
     },
     {
       "category": "robotik",
@@ -330,46 +370,6 @@
       "summary_original": "Free Robotics, Automation Training Available Business Journal Daily",
       "published_display": "2026-12-07",
       "id": "1cd68d400d95"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Interview with Opportunity Austin COO: Building a national center for robotics manufacturing - Robotics & Automation News",
-      "summary": "Interview with Opportunity Austin COO: Building a national center for robotics manufacturing Robotics & Automation News",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeUdldGVqVHZfd09tNVpYT0pvZjZQUWpJcGl3dkNObXprUTdxdGpQa2dFVF9LTjk4WFo1aFRTbER3UlV2Y0dma3FNUXR0N2NIOXdzN3ZJLVlfVW9nYlJkWWRaWmVIWWZIeXQzeTVxTmU5MW11ZmdSbnFsVTNSay1leFFIbEJKWkhEZzNrOWItb0w4Tks4LWRuVEdTYWxTbkFRb3ZEVGFxWEJWM1E3TGs2QW1aR1k1UFE3Yl9nZmgtVzF5VUFFVEJ1STBvYzEwSWFtOWNKWHBScnRVTGprTzdsVGJ3?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-04T12:25:55Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Interview with Opportunity Austin COO: Building a national center for robotics manufacturing - Robotics & Automation News Interview with Opportunity Austin COO: Building a national center for robotics manufacturing Robotics & Automation News Interview with Opportunity Austin COO: Building a national center for robotics manufacturing - Robotics & Automation News Interview with Opportunity Austin COO: Building a national center for robotics manufacturing Robotics & Automation News Robotics Automation Industry",
-      "title_original": "Interview with Opportunity Austin COO: Building a national center for robotics manufacturing - Robotics & Automation News",
-      "summary_original": "Interview with Opportunity Austin COO: Building a national center for robotics manufacturing Robotics & Automation News",
-      "published_display": "2026-12-04",
-      "id": "abe193b2ef6d"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’ - Robotics & Automation News",
-      "summary": "Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’ Robotics & Automation News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUEFUM0lvbVRCWW5lSGpHM0RYdHFfWVVldjE5MnJvenlqc091R3FQN0hJaVhqdDh0QjRIQzI3U2FFWHA5MUU0R1VlQzV2T1Nic1pwRjZBV0lic2Z0elpVNVUxWjZiOGx3aEdfZzYzM1J1VUo0SnpBYi1OckFiU0JfWlNlWDdDbUdRVERJeTBtbTlDajNtTjFvakIwbUxJVnBhYlhrYV9YWFNTdUVhN0ZFRkUtUU9aQW5rWk4xb0RheTlpOC1GazJ1SkwwcTQ4eGY5RDRGVFdFSzg0bHhlTHZUVDZCdG4?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-04T11:55:12Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’ - Robotics & Automation News Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’ Robotics & Automation News Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’ - Robotics & Automation News Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’ Robotics & Automation News Robotics Automation Industry",
-      "title_original": "Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’ - Robotics & Automation News",
-      "summary_original": "Interview with Vecna Robotics COO: ‘Mobile robots will become part of industrial infrastructure’ Robotics & Automation News",
-      "published_display": "2026-12-04",
-      "id": "c36126e91aa4"
     },
     {
       "category": "web",
@@ -494,122 +494,122 @@
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-      "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
-      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GHQPFS2YHCMV16098QJY.png",
-      "source": "Cloudflare Security",
-      "published_at": "2026-12-09T20:27:24Z",
-      "tags": [
-        "Cloudflare",
-        "Security",
-        "Web"
-      ],
-      "keywords": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale. Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale. Cloudflare Security Web",
-      "title_original": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-      "summary_original": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
-      "published_display": "2026-12-09",
-      "id": "d4ab20c5adcf"
-    },
-    {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux K...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Bus...",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
       "image_url": null,
       "source": "CISA Advisories",
-      "published_at": "2026-12-09T12:00:00Z",
+      "published_at": "2026-12-10T12:00:00Z",
       "tags": [
         "CISA",
         "Advisory",
         "Threat"
       ],
-      "keywords": "CISA Adds Six Known Exploited Vulnerabilities to Catalog CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux K... CISA Adds Six Known Exploited Vulnerabilities to Catalog CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux K... CISA Advisory Threat",
-      "title_original": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-      "summary_original": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux K...",
-      "published_display": "2026-12-09",
-      "id": "f8dc489a28f2"
+      "keywords": "CyberPower Systems PowerPanel Business Edition (PPBE) View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Bus... CyberPower Systems PowerPanel Business Edition (PPBE) View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Bus... CISA Advisory Threat",
+      "title_original": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Bus...",
+      "published_display": "2026-12-10",
+      "id": "bb1f2c66830e"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Siemens Mendix Runtime",
-      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Sieme...",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "title": "Systerel S2OPC",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5...",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
       "image_url": null,
       "source": "CISA Advisories",
-      "published_at": "2026-12-08T12:00:00Z",
+      "published_at": "2026-12-10T12:00:00Z",
       "tags": [
         "CISA",
         "Advisory",
         "Threat"
       ],
-      "keywords": "Siemens Mendix Runtime View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Sieme... Siemens Mendix Runtime View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Sieme... CISA Advisory Threat",
-      "title_original": "Siemens Mendix Runtime",
-      "summary_original": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Sieme...",
-      "published_display": "2026-12-08",
-      "id": "abadc3702256"
+      "keywords": "Systerel S2OPC View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5... Systerel S2OPC View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5... CISA Advisory Threat",
+      "title_original": "Systerel S2OPC",
+      "summary_original": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5...",
+      "published_display": "2026-12-10",
+      "id": "ade11d28ef18"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Siemens Mendix OIDC Provider",
-      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest...",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "title": "Sunhillo Sureline",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affec...",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
       "image_url": null,
       "source": "CISA Advisories",
-      "published_at": "2026-12-08T12:00:00Z",
+      "published_at": "2026-12-10T12:00:00Z",
       "tags": [
         "CISA",
         "Advisory",
         "Threat"
       ],
-      "keywords": "Siemens Mendix OIDC Provider View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest... Siemens Mendix OIDC Provider View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest... CISA Advisory Threat",
-      "title_original": "Siemens Mendix OIDC Provider",
-      "summary_original": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest...",
-      "published_display": "2026-12-08",
-      "id": "f56e2f14636a"
+      "keywords": "Sunhillo Sureline View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affec... Sunhillo Sureline View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affec... CISA Advisory Threat",
+      "title_original": "Sunhillo Sureline",
+      "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affec...",
+      "published_display": "2026-12-10",
+      "id": "00e6517870b8"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Siemens Industrial Edge Management Pro/Virtual",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this v...",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerabi...",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
       "image_url": null,
       "source": "CISA Advisories",
-      "published_at": "2026-12-08T12:00:00Z",
+      "published_at": "2026-12-10T12:00:00Z",
       "tags": [
         "CISA",
         "Advisory",
         "Threat"
       ],
-      "keywords": "Siemens Industrial Edge Management Pro/Virtual View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this v... Siemens Industrial Edge Management Pro/Virtual View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this v... CISA Advisory Threat",
-      "title_original": "Siemens Industrial Edge Management Pro/Virtual",
-      "summary_original": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this v...",
-      "published_display": "2026-12-08",
-      "id": "5a97277b8527"
+      "keywords": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerabi... Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerabi... CISA Advisory Threat",
+      "title_original": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "summary_original": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerabi...",
+      "published_display": "2026-12-10",
+      "id": "d7d8016c237c"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Siemens Industrial Edge",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitiga...",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition...",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
       "image_url": null,
       "source": "CISA Advisories",
-      "published_at": "2026-12-08T12:00:00Z",
+      "published_at": "2026-12-10T12:00:00Z",
       "tags": [
         "CISA",
         "Advisory",
         "Threat"
       ],
-      "keywords": "Siemens Industrial Edge View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitiga... Siemens Industrial Edge View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitiga... CISA Advisory Threat",
-      "title_original": "Siemens Industrial Edge",
-      "summary_original": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitiga...",
-      "published_display": "2026-12-08",
-      "id": "dacf90c3ef8e"
+      "keywords": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition... Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition... CISA Advisory Threat",
+      "title_original": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition...",
+      "published_display": "2026-12-10",
+      "id": "6c4f8fbf3fb5"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-20...",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "image_url": null,
+      "source": "CISA Advisories",
+      "published_at": "2026-12-10T12:00:00Z",
+      "tags": [
+        "CISA",
+        "Advisory",
+        "Threat"
+      ],
+      "keywords": "CISA Adds Four Known Exploited Vulnerabilities to Catalog CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-20... CISA Adds Four Known Exploited Vulnerabilities to Catalog CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-20... CISA Advisory Threat",
+      "title_original": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary_original": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-20...",
+      "published_display": "2026-12-10",
+      "id": "1fac90ece88a"
     },
     {
       "category": "kamera",
