@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T19:00:00Z",
-  "total_posts": 27,
+  "updated_at": "2026-12-14T20:00:00Z",
+  "total_posts": 33,
   "category_counts": {
     "yazilim": 6,
     "ai": 6,
-    "robotik": 0,
+    "robotik": 6,
     "web": 6,
     "siber": 6,
     "kamera": 3
@@ -134,6 +134,26 @@
     {
       "category": "ai",
       "category_label": "Yapay Zeka",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "image_url": null,
+      "source": "OpenAI News",
+      "published_at": "2026-12-14T20:00:00Z",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "Model"
+      ],
+      "keywords": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story. OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa” Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story. AI OpenAI Model",
+      "title_original": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary_original": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "published_display": "2026-12-14",
+      "id": "5e99e4e2516f"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
       "title": "Introducing GPT‑6.3 Astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -232,24 +252,124 @@
       "id": "20550831b3a3"
     },
     {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-10T17:00:00Z",
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "From the Modex show floor: robotics, conveyors, and systems on display - Design World",
+      "summary": "From the Modex show floor: robotics, conveyors, and systems on display Design World",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT1FkYlJCbUh5RDBzSjRjR2JEWmtnU0ZDQzctZ1p5Nm45TFNBdGVkckNucDJjODNQYk93WllSekthQW1EWlFwZm1hby1KQXk0MHhXVUs0cjhOMThsV19Ia2plS3lNRGdjd2JYQXBfazFlSjZJb3IwQkdCazBWNWMyVHA2bEhESHRYeFlmc0prckRmaTIzQm1ER1dFNFJPZw?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-13T17:32:05Z",
       "tags": [
-        "AI",
-        "Product",
-        "Google"
+        "Robotics",
+        "Automation",
+        "Industry"
       ],
-      "keywords": "Playground is expanding to more countries and languages around the world. Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new. Playground is expanding to more countries and languages around the world. Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new. AI Product Google",
-      "title_original": "Playground is expanding to more countries and languages around the world.",
-      "summary_original": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "keywords": "From the Modex show floor: robotics, conveyors, and systems on display - Design World From the Modex show floor: robotics, conveyors, and systems on display Design World From the Modex show floor: robotics, conveyors, and systems on display - Design World From the Modex show floor: robotics, conveyors, and systems on display Design World Robotics Automation Industry",
+      "title_original": "From the Modex show floor: robotics, conveyors, and systems on display - Design World",
+      "summary_original": "From the Modex show floor: robotics, conveyors, and systems on display Design World",
+      "published_display": "2026-12-13",
+      "id": "e21900affe8c"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Servo Drive Amplifiers Market To 2035: Robotics Automation Supports 7–9% CAGR - News and Statistics - IndexBox",
+      "summary": "Servo Drive Amplifiers Market To 2035: Robotics Automation Supports 7–9% CAGR - News and Statistics IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLVpJbzhmWTFlRWpCeHlsVVpCNm55YmNrYWZFUV93N3hoNXlqU3lfdGR6YVFaTnRYcE1ZTUZtaS1VdEFGYnBPNkx3cWxEc2hJZlkwVjRkdGhtaDE1ajQ2UUJpSHRYRFVpektYdThlV0NtV3FSOHhzaTUzQ04zTmJuMnprZ09vVUZOQ250algta1pnWlJNTi05RW03NHJWcFE5NjRQWDhuMTVEUlNvZjNzaDZEZDZITDF0eFo0?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-13T17:26:06Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Servo Drive Amplifiers Market To 2035: Robotics Automation Supports 7–9% CAGR - News and Statistics - IndexBox Servo Drive Amplifiers Market To 2035: Robotics Automation Supports 7–9% CAGR - News and Statistics IndexBox Servo Drive Amplifiers Market To 2035: Robotics Automation Supports 7–9% CAGR - News and Statistics - IndexBox Servo Drive Amplifiers Market To 2035: Robotics Automation Supports 7–9% CAGR - News and Statistics IndexBox Robotics Automation Industry",
+      "title_original": "Servo Drive Amplifiers Market To 2035: Robotics Automation Supports 7–9% CAGR - News and Statistics - IndexBox",
+      "summary_original": "Servo Drive Amplifiers Market To 2035: Robotics Automation Supports 7–9% CAGR - News and Statistics IndexBox",
+      "published_display": "2026-12-13",
+      "id": "7a85d40f7053"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine",
+      "summary": "Teradyne Robotics: Automation Tools Tackle AI Server Defects Data Centre Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzR5LWlnZmFQak5ERjJZeVRDZU02cjZRVHQwcDg5QUZQMzc5ZGo2NTZwX3dtWi1MVjJHM0VUQ2dwLXQwYm9va3NOTmpINWo2S2l5VG1sYXNGSXppYlRRSDRneWZ0ejhSNmR2bkFNbzBTNWQyNmozbXotR2pENkptQWdsVWk3by1raGp1Q25iZUNyRHRXeEQzY1JiNA?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-11T14:30:00Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine Teradyne Robotics: Automation Tools Tackle AI Server Defects Data Centre Magazine Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine Teradyne Robotics: Automation Tools Tackle AI Server Defects Data Centre Magazine Robotics Automation Industry",
+      "title_original": "Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine",
+      "summary_original": "Teradyne Robotics: Automation Tools Tackle AI Server Defects Data Centre Magazine",
+      "published_display": "2026-12-11",
+      "id": "f4108acffdf0"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Physical AI Will Break the Robotics Automation Ceiling in 2027 - Design News",
+      "summary": "Physical AI Will Break the Robotics Automation Ceiling in 2027 Design News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmRDVEkwdlFQV2VRSTlmZ0M2a0lVOFdQaUNZS0dEWlhwdmxPVV9QMGhnVVVfNkVKU1IxZnBDRFhLdWJPOEEydnR5YzVkMTRqV3BVbG4zM1JManRoY1c5dUVQc2VyRldMdFdxUmpoVmZTZnk0NXRsWUhTY0MzczB1V0pONTlRTWptbTJrbV9jOFdOOUFWX19zWE0wQU9fVU44N0E?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-11T02:31:23Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Physical AI Will Break the Robotics Automation Ceiling in 2027 - Design News Physical AI Will Break the Robotics Automation Ceiling in 2027 Design News Physical AI Will Break the Robotics Automation Ceiling in 2027 - Design News Physical AI Will Break the Robotics Automation Ceiling in 2027 Design News Robotics Automation Industry",
+      "title_original": "Physical AI Will Break the Robotics Automation Ceiling in 2027 - Design News",
+      "summary_original": "Physical AI Will Break the Robotics Automation Ceiling in 2027 Design News",
+      "published_display": "2026-12-11",
+      "id": "ab9902b4f0d0"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation - Yahoo Finance",
+      "summary": "Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNWE4SU9XelZmVV9QWmNyUjdZSldaMG1YdzZCajJUdXZ6MUV4OE42OG9UNDRvSzZnVUxpeTNkQ2VyekMtVUJ3M01ERmtnc2ZqWWNUUmVua2xPNUMtRklrZE5lOHdUanAzenFFcm1uZTZjSGdEVG9KemhHZ1lJYXhfRkVpRHJjLVV0S3V4M1RFS2dFbWQwbFQyVw?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-10T14:50:00Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation - Yahoo Finance Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation Yahoo Finance Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation - Yahoo Finance Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation Yahoo Finance Robotics Automation Industry",
+      "title_original": "Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation - Yahoo Finance",
+      "summary_original": "Xylem Robotics Takes Home Two Major Industry Innovation Awards, Cementing Its Position as a Leader in Cannabis Automation Yahoo Finance",
       "published_display": "2026-12-10",
-      "id": "4bb930975ee9"
+      "id": "538cb4f772b3"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "China's Export Controls: Implications for Europe's Robotics Industry - All-About-Industries",
+      "summary": "China's Export Controls: Implications for Europe's Robotics Industry All-About-Industries",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYnN5Z1dNcTZFbU1QR0szYlNaTHFpUmVTX0I3cnY0b0NmaUg0YTdyUW54Z3JKOGo0Y2QxclkzVFVLM0thWVVERzE0REliZVVFVE9JWGVFTm5SaGhsb1Vma0J2bGZOSmFwWFlob3pydlI3WmdVcHkxYm1NOUN4V1Q2OGota0J0YVJiRWdqYWFMUlI2UVctQ0pNekVFbFZwX3dHVWxoVlhiWEhCYi1RODNHYVNhcDZKTXBjM2RTUmltWFcxMElMd2RuX2ZwRjBIemlfQW00YXd4NXY?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-08T08:30:13Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "China's Export Controls: Implications for Europe's Robotics Industry - All-About-Industries China's Export Controls: Implications for Europe's Robotics Industry All-About-Industries China's Export Controls: Implications for Europe's Robotics Industry - All-About-Industries China's Export Controls: Implications for Europe's Robotics Industry All-About-Industries Robotics Automation Industry",
+      "title_original": "China's Export Controls: Implications for Europe's Robotics Industry - All-About-Industries",
+      "summary_original": "China's Export Controls: Implications for Europe's Robotics Industry All-About-Industries",
+      "published_display": "2026-12-08",
+      "id": "fc56f9755f90"
     },
     {
       "category": "web",
@@ -374,6 +494,46 @@
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KZBZND6Z7KGMQ6ZZ4FAYXF.png",
+      "source": "Cloudflare Security",
+      "published_at": "2026-12-14T17:16:25Z",
+      "tags": [
+        "Cloudflare",
+        "Security",
+        "Web"
+      ],
+      "keywords": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact. Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact. Cloudflare Security Web",
+      "title_original": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "summary_original": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "published_display": "2026-12-14",
+      "id": "c589da6926fe"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economi...",
+      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "image_url": null,
+      "source": "CISA Advisories",
+      "published_at": "2026-12-14T12:00:00Z",
+      "tags": [
+        "CISA",
+        "Advisory",
+        "Threat"
+      ],
+      "keywords": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economi... G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economi... CISA Advisory Threat",
+      "title_original": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "summary_original": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economi...",
+      "published_display": "2026-12-14",
+      "id": "b60e1ba808e8"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
       "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
       "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and st...",
       "url": "https://blog.cloudflare.com/pq-your-domain/",
@@ -450,46 +610,6 @@
       "summary_original": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5...",
       "published_display": "2026-12-10",
       "id": "ade11d28ef18"
-    },
-    {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "Sunhillo Sureline",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affec...",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-      "image_url": null,
-      "source": "CISA Advisories",
-      "published_at": "2026-12-10T12:00:00Z",
-      "tags": [
-        "CISA",
-        "Advisory",
-        "Threat"
-      ],
-      "keywords": "Sunhillo Sureline View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affec... Sunhillo Sureline View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affec... CISA Advisory Threat",
-      "title_original": "Sunhillo Sureline",
-      "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affec...",
-      "published_display": "2026-12-10",
-      "id": "00e6517870b8"
-    },
-    {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "image_url": null,
-      "source": "CISA Advisories",
-      "published_at": "2026-12-10T12:00:00Z",
-      "tags": [
-        "CISA",
-        "Advisory",
-        "Threat"
-      ],
-      "keywords": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical... Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical... CISA Advisory Threat",
-      "title_original": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "summary_original": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical...",
-      "published_display": "2026-12-10",
-      "id": "d98620122377"
     },
     {
       "category": "kamera",
