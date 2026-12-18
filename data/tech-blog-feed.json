@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T16:00:00Z",
-  "total_posts": 26,
+  "updated_at": "2026-12-18T19:40:00Z",
+  "total_posts": 32,
   "category_counts": {
     "yazilim": 6,
     "ai": 6,
-    "robotik": 0,
+    "robotik": 6,
     "web": 6,
     "siber": 6,
     "kamera": 2
@@ -14,8 +14,8 @@
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "Kod Taramaya özel CodeQL sorguları ekleme",
-      "summary": "Gelişmiş kurulumdaki seçenekleri nasıl yapılandıracağınızı ve özel CodeQL sorgularını nasıl ekleyeceğinizi öğrenin. Kod Taramaya özel CodeQL sorguları ekleme yazısı ilk olarak GitHub Blogunda göründü.",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
       "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -25,17 +25,17 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "Kod Taramaya özel CodeQL sorguları ekleme Gelişmiş kurulumdaki seçenekleri nasıl yapılandıracağınızı ve özel CodeQL sorgularını nasıl ekleyeceğinizi öğrenin. Kod Taramaya özel CodeQL sorguları ekleme yazısı ilk olarak GitHub Blogunda göründü. Adding custom CodeQL queries to Code Scanning Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog . GitHub Dev Platform",
+      "keywords": "Adding custom CodeQL queries to Code Scanning Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog . Adding custom CodeQL queries to Code Scanning Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog . GitHub Dev Platform",
       "title_original": "Adding custom CodeQL queries to Code Scanning",
       "summary_original": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
       "published_display": "2026-12-18",
-      "id": "025c953e1f5e"
+      "id": "42385e1d399b"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "GitHub Copilot Fusion'ın nasıl model seçtiği ve GitHub Copilot Günü'ndeki diğer sorular",
-      "summary": "GitHub Copilot Günü'nde Copilot Fusion'ın modelleri nasıl seçtiğinden kod incelemelerinde ince ayar yapılmasına, otomasyonların oluşturulmasına ve yapay zeka maliyetlerinin öngörülebilir tutulmasına kadar en sık sorulan soruların yanıtlarını alın. GitHub Copilot Fusion'ın bir modeli nasıl seçtiği ve diğer gönderiler...",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and ot...",
       "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -45,17 +45,17 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "GitHub Copilot Fusion'ın nasıl model seçtiği ve GitHub Copilot Günü'ndeki diğer sorular GitHub Copilot Günü'nde Copilot Fusion'ın modelleri nasıl seçtiğinden kod incelemelerinde ince ayar yapılmasına, otomasyonların oluşturulmasına ve yapay zeka maliyetlerinin öngörülebilir tutulmasına kadar en sık sorulan soruların yanıtlarını alın. GitHub Copilot Fusion'ın bir modeli nasıl seçtiği ve diğer gönderiler... How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and ot... GitHub Dev Platform",
+      "keywords": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and ot... How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and ot... GitHub Dev Platform",
       "title_original": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "summary_original": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and ot...",
       "published_display": "2026-12-17",
-      "id": "58239b5db54b"
+      "id": "c88b35b5fdc4"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "GitHub Copilot'u daha etkili hale getirmek için değerlendirmeler nasıl kullanılır?",
-      "summary": "Bu adım adım kılavuz, her gün kullandığınız becerileri oluşturmanıza ve geliştirmenize yardımcı olacaktır. GitHub Copilot'u daha etkili hale getirmek için değerlendirmeler nasıl kullanılır yazısı ilk olarak GitHub Blogunda yayınlandı.",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -65,17 +65,17 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "GitHub Copilot'u daha etkili hale getirmek için değerlendirmeler nasıl kullanılır? Bu adım adım kılavuz, her gün kullandığınız becerileri oluşturmanıza ve geliştirmenize yardımcı olacaktır. GitHub Copilot'u daha etkili hale getirmek için değerlendirmeler nasıl kullanılır yazısı ilk olarak GitHub Blogunda yayınlandı. How to use evals to make GitHub Copilot more effective This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog . GitHub Dev Platform",
+      "keywords": "How to use evals to make GitHub Copilot more effective This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog . How to use evals to make GitHub Copilot more effective This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog . GitHub Dev Platform",
       "title_original": "How to use evals to make GitHub Copilot more effective",
       "summary_original": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
       "published_display": "2026-12-16",
-      "id": "523561af0bb3"
+      "id": "cc975b4c4421"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "GitHub Copilot Fusion, kodlama aracısı görevlerinde nasıl enerji tasarrufu sağlayabilir?",
-      "summary": "Microsoft'un Yapay Zeka for Good Laboratuvarı ile yapılan yeni bir analizde, Copilot Fusion, Terminal-Bench 4.1'de ikinci olana göre deneme başına tahminen %41 daha az enerji kullandı. GitHub Copilot Fusion'ın kodlama aracısı görevlerinde nasıl enerji tasarrufu sağlayabileceği yazısı ortaya çıktı...",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared...",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -85,17 +85,17 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "GitHub Copilot Fusion, kodlama aracısı görevlerinde nasıl enerji tasarrufu sağlayabilir? Microsoft'un Yapay Zeka for Good Laboratuvarı ile yapılan yeni bir analizde, Copilot Fusion, Terminal-Bench 4.1'de ikinci olana göre deneme başına tahminen %41 daha az enerji kullandı. GitHub Copilot Fusion'ın kodlama aracısı görevlerinde nasıl enerji tasarrufu sağlayabileceği yazısı ortaya çıktı... How GitHub Copilot Fusion can save energy on coding agent tasks In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared... GitHub Dev Platform",
+      "keywords": "How GitHub Copilot Fusion can save energy on coding agent tasks In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared... How GitHub Copilot Fusion can save energy on coding agent tasks In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared... GitHub Dev Platform",
       "title_original": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "summary_original": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared...",
       "published_display": "2026-12-15",
-      "id": "5364f55e9b6d"
+      "id": "31d5bbea447f"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "Mayıs 2026 GitHub güvenlik olayına ilişkin güncelleme",
-      "summary": "Bu olayla ilgili incelememizi tamamladık. Bu yazıda temel nedeni, etkiyi ve neyi değiştirdiğimizi paylaşıyoruz. Mayıs 2026 GitHub güvenlik olayına ilişkin gönderi Güncellemesi ilk olarak GitHub Blogunda yayınlandı.",
+      "title": "Update on the May 2026 GitHub security incident",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -105,17 +105,17 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "Mayıs 2026 GitHub güvenlik olayına ilişkin güncelleme Bu olayla ilgili incelememizi tamamladık. Bu yazıda temel nedeni, etkiyi ve neyi değiştirdiğimizi paylaşıyoruz. Mayıs 2026 GitHub güvenlik olayına ilişkin gönderi Güncellemesi ilk olarak GitHub Blogunda yayınlandı. Update on the May 2026 GitHub security incident We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog . GitHub Dev Platform",
+      "keywords": "Update on the May 2026 GitHub security incident We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog . Update on the May 2026 GitHub security incident We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog . GitHub Dev Platform",
       "title_original": "Update on the May 2026 GitHub security incident",
       "summary_original": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
       "published_display": "2026-12-10",
-      "id": "e3935505cde0"
+      "id": "a229995d1ff5"
     },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
-      "title": "GitHub kullanılabilirlik raporu: Kasım 2026",
-      "summary": "Kasım ayında GitHub hizmetlerinde performansın düşmesine neden olan beş olay yaşadık. GitHub kullanılabilirlik raporu: Kasım 2026 sonrası ilk olarak The GitHub Blog'da yayınlandı.",
+      "title": "GitHub availability report: November 2026",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
       "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -125,17 +125,97 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "GitHub kullanılabilirlik raporu: Kasım 2026 Kasım ayında GitHub hizmetlerinde performansın düşmesine neden olan beş olay yaşadık. GitHub kullanılabilirlik raporu: Kasım 2026 sonrası ilk olarak The GitHub Blog'da yayınlandı. GitHub availability report: November 2026 In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog . GitHub Dev Platform",
+      "keywords": "GitHub availability report: November 2026 In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog . GitHub availability report: November 2026 In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog . GitHub Dev Platform",
       "title_original": "GitHub availability report: November 2026",
       "summary_original": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
       "published_display": "2026-12-10",
-      "id": "beb103584ebd"
+      "id": "85d6d35ef586"
     },
     {
       "category": "ai",
       "category_label": "Yapay Zeka",
-      "title": "Tam çift yönlü videoya sahip GPT-Live-1.2 ile tanışın",
-      "summary": "GPT-Live-1.2, ChatGPT'ye ve OpenAI API'ye tam çift yönlü video getiriyor. Sizi dinlerken ve gerçek zamanlı olarak yanıt verirken paylaştıklarınızı görebilir.",
+      "title": "Mathematical proof discovery with Gemini",
+      "summary": "Algorithms & Theory",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
+      "source": "Google Research Blog",
+      "published_at": "2026-12-18T19:40:00Z",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
+      ],
+      "keywords": "Mathematical proof discovery with Gemini Algorithms & Theory Mathematical proof discovery with Gemini Algorithms & Theory AI Research Google",
+      "title_original": "Mathematical proof discovery with Gemini",
+      "summary_original": "Algorithms & Theory",
+      "published_display": "2026-12-18",
+      "id": "aa85d9b5d384"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "summary": "Health & Bioscience",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
+      "source": "Google Research Blog",
+      "published_at": "2026-12-18T16:53:57Z",
+      "tags": [
+        "AI",
+        "Research",
+        "Google"
+      ],
+      "keywords": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer Health & Bioscience Beyond the bottleneck: Rapid AI prototyping with Model Specializer Health & Bioscience AI Research Google",
+      "title_original": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "summary_original": "Health & Bioscience",
+      "published_display": "2026-12-18",
+      "id": "a76e929cefe7"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-18T16:00:00Z",
+      "tags": [
+        "AI",
+        "Product",
+        "Google"
+      ],
+      "keywords": "Google’s 2026 year in review: Research breakthroughs for the agentic era Look back on a year of progress at Google that transformed how people work, create, and solve problems. Google’s 2026 year in review: Research breakthroughs for the agentic era Look back on a year of progress at Google that transformed how people work, create, and solve problems. AI Product Google",
+      "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary_original": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "published_display": "2026-12-18",
+      "id": "94dccb586b49"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "image_url": null,
+      "source": "OpenAI News",
+      "published_at": "2026-12-18T11:30:00Z",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "Model"
+      ],
+      "keywords": "Staying in the loop: Measuring human oversight of agent-mediated AI research OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them. Staying in the loop: Measuring human oversight of agent-mediated AI research OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them. AI OpenAI Model",
+      "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary_original": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "published_display": "2026-12-18",
+      "id": "afc305fece7c"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "image_url": null,
       "source": "OpenAI News",
@@ -145,117 +225,157 @@
         "OpenAI",
         "Model"
       ],
-      "keywords": "Tam çift yönlü videoya sahip GPT-Live-1.2 ile tanışın GPT-Live-1.2, ChatGPT'ye ve OpenAI API'ye tam çift yönlü video getiriyor. Sizi dinlerken ve gerçek zamanlı olarak yanıt verirken paylaştıklarınızı görebilir. Introducing GPT-Live-1.2 with full-duplex video GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time. AI OpenAI Model",
+      "keywords": "Introducing GPT-Live-1.2 with full-duplex video GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time. Introducing GPT-Live-1.2 with full-duplex video GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time. AI OpenAI Model",
       "title_original": "Introducing GPT-Live-1.2 with full-duplex video",
       "summary_original": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "published_display": "2026-12-18",
-      "id": "50528b393f26"
+      "id": "6415ab3b1485"
     },
     {
       "category": "ai",
       "category_label": "Yapay Zeka",
-      "title": "Gerçek zamanlı piyasa verileri ve anlık analizler için iOS'ta yeni Google Finans uygulamasını deneyin.",
-      "summary": "Yeni Google Finans uygulaması artık iOS'ta. Portföyleri gerçek zamanlı verilerle takip edin ve anında yapay zeka içgörüleri elde edin. Uygulamayı bugün indirin.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-17T17:00:00Z",
-      "tags": [
-        "AI",
-        "Product",
-        "Google"
-      ],
-      "keywords": "Gerçek zamanlı piyasa verileri ve anlık analizler için iOS'ta yeni Google Finans uygulamasını deneyin. Yeni Google Finans uygulaması artık iOS'ta. Portföyleri gerçek zamanlı verilerle takip edin ve anında yapay zeka içgörüleri elde edin. Uygulamayı bugün indirin. Try the new Google Finance app on iOS for real-time market data and instant insights. The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today. AI Product Google",
-      "title_original": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary_original": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "published_display": "2026-12-17",
-      "id": "05da7e12ad59"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Küresel seçim sonrası raporu",
-      "summary": "OpenAI, ChatGPT'nin 2026'da seçmenlerin güvenilir bilgiler bulmasına nasıl yardımcı olduğunu inceliyor. Rapor, yapay zekanın kötüye kullanımını engelleme ve seçim sistemlerini korumaya yönelik çabaları kapsıyor.",
-      "url": "https://openai.com/index/global-post-election-report",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "image_url": null,
       "source": "OpenAI News",
-      "published_at": "2026-12-17T17:00:00Z",
+      "published_at": "2026-12-18T08:00:00Z",
       "tags": [
         "AI",
         "OpenAI",
         "Model"
       ],
-      "keywords": "Küresel seçim sonrası raporu OpenAI, ChatGPT'nin 2026'da seçmenlerin güvenilir bilgiler bulmasına nasıl yardımcı olduğunu inceliyor. Rapor, yapay zekanın kötüye kullanımını engelleme ve seçim sistemlerini korumaya yönelik çabaları kapsıyor. Global post-election report OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems. AI OpenAI Model",
-      "title_original": "Global post-election report",
-      "summary_original": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "published_display": "2026-12-17",
-      "id": "49fb3c921f4b"
+      "keywords": "How we built Intelligent UI in ChatGPT Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers. How we built Intelligent UI in ChatGPT Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers. AI OpenAI Model",
+      "title_original": "How we built Intelligent UI in ChatGPT",
+      "summary_original": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "published_display": "2026-12-18",
+      "id": "c9a4de0a0c51"
     },
     {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Biyotıp için EmbeddingGemma'ya Giriş",
-      "summary": "Biyotıp için EmbeddingGemma ile metin, görseller ve tek hücreli veriler arasında özel, çok modlu arama ve sınıflandırma oluşturun.",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-17T17:00:00Z",
-      "tags": [
-        "AI",
-        "Product",
-        "Google"
-      ],
-      "keywords": "Biyotıp için EmbeddingGemma'ya Giriş Biyotıp için EmbeddingGemma ile metin, görseller ve tek hücreli veriler arasında özel, çok modlu arama ve sınıflandırma oluşturun. Introducing EmbeddingGemma for Biomedicine Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine. AI Product Google",
-      "title_original": "Introducing EmbeddingGemma for Biomedicine",
-      "summary_original": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "published_display": "2026-12-17",
-      "id": "f4b7b2a9c550"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Sanatçılar bize 2026'da yaratıcı araçlar hakkında neler öğretti?",
-      "summary": "Film yapımcıları, müzisyenler, tasarımcılar ve küratörler bize yaratıcı araçlardan neye ihtiyaç duyduklarını gösterdiler. İşte 2026'dan 4 çıkarım.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-      "source": "Google AI Blog",
-      "published_at": "2026-12-17T14:00:00Z",
-      "tags": [
-        "AI",
-        "Product",
-        "Google"
-      ],
-      "keywords": "Sanatçılar bize 2026'da yaratıcı araçlar hakkında neler öğretti? Film yapımcıları, müzisyenler, tasarımcılar ve küratörler bize yaratıcı araçlardan neye ihtiyaç duyduklarını gösterdiler. İşte 2026'dan 4 çıkarım. What artists taught us about creative tools in 2026 Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026. AI Product Google",
-      "title_original": "What artists taught us about creative tools in 2026",
-      "summary_original": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "published_display": "2026-12-17",
-      "id": "bcdeb44bf4b1"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "PerfectTed yapay zekayı herkesin avantajına dönüştürüyor",
-      "summary": "PerfectTed'in yaratıcılığın kilidini açmak, iş akışlarını otomatikleştirmek ve küresel bir matcha markasını ölçeklendirmek için ekibini güçlendirmek için ChatGPT, Codex ve OpenAI API'yi nasıl kullandığını keşfedin.",
-      "url": "https://openai.com/business/customer-stories/perfectted",
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Arm extends MHS for robotics and industrial automation - Engineering.com",
+      "summary": "Arm extends MHS for robotics and industrial automation Engineering.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeG9QLUtZc1FFeXVoaDZhZm5mRk1ta1BZY0ItcjlkN29OTk5ZSVRqUTlOaVVzTW1zTDYxWHpOUzE1cktjV1dHdHZtb0pGRFhWWGtST2pHLVg5NWJEc2NWZVJVb2lzcjQxc3BSOUxsaEJsTEpaVGg5YldyU2lCcnprUzBiMS1aajdGbGhZ?oc=5",
       "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-17T00:00:00Z",
+      "source": "Google News Robotics",
+      "published_at": "2026-12-18T13:34:30Z",
       "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
+        "Robotics",
+        "Automation",
+        "Industry"
       ],
-      "keywords": "PerfectTed yapay zekayı herkesin avantajına dönüştürüyor PerfectTed'in yaratıcılığın kilidini açmak, iş akışlarını otomatikleştirmek ve küresel bir matcha markasını ölçeklendirmek için ekibini güçlendirmek için ChatGPT, Codex ve OpenAI API'yi nasıl kullandığını keşfedin. PerfectTed is making AI everyone’s advantage Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand. AI OpenAI Model",
-      "title_original": "PerfectTed is making AI everyone’s advantage",
-      "summary_original": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "keywords": "Arm extends MHS for robotics and industrial automation - Engineering.com Arm extends MHS for robotics and industrial automation Engineering.com Arm extends MHS for robotics and industrial automation - Engineering.com Arm extends MHS for robotics and industrial automation Engineering.com Robotics Automation Industry",
+      "title_original": "Arm extends MHS for robotics and industrial automation - Engineering.com",
+      "summary_original": "Arm extends MHS for robotics and industrial automation Engineering.com",
+      "published_display": "2026-12-18",
+      "id": "d1d4fe45608d"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation - Analytics India Magazine",
+      "summary": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa2pkX0ZtWHF2SzZfNnFXUGRUcXVCSXVNZ0ladzdpc0pCRXFKUTZZMXZsZEhHNnRvQWlFNzRTV2FTUzFFUFlLaTlUQWVxTTlyaGN6T1Fibi0xandQVk1xb0NHY1ltWDJsemszY0N4OGl0MEtSRkhYR1VJOTljYmZCdk1JX0tiVXVNd09XZGl6RXNpQ3l4eTZWTHpwNEYzV1pBRmV0Y2MydndZVGRpN3c?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-17T06:09:55Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation - Analytics India Magazine Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation Analytics India Magazine Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation - Analytics India Magazine Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation Analytics India Magazine Robotics Automation Industry",
+      "title_original": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation - Analytics India Magazine",
+      "summary_original": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation Analytics India Magazine",
       "published_display": "2026-12-17",
-      "id": "42463aa851df"
+      "id": "193f29096219"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players - Yahoo Finance UK",
+      "summary": "Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT05ZY0IxRXNvQ2VrYzZWLWpMU3BEVlYzOFFiR3RDTzBUVHRfbFlzZzFaQXBuVGxfNUpKMWl3VDBuTWhRTkJfSHVrZFlocnNrbDBMd1lDenZTYkplcEtvWmhQdnE3VnhLUFdOTWNrN045UHp0Z040T0Q4RzVNMTBwcXdUR3VkWk5CcGREbDE3VmFJQVk?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-16T14:37:00Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players - Yahoo Finance UK Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players Yahoo Finance UK Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players - Yahoo Finance UK Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players Yahoo Finance UK Robotics Automation Industry",
+      "title_original": "Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players - Yahoo Finance UK",
+      "summary_original": "Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players Yahoo Finance UK",
+      "published_display": "2026-12-16",
+      "id": "c4b4279cd5f7"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance",
+      "summary": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWhaT09TbFRweUVnNms0dEtPLUJfZzBLVEI0RktuTWxEOG1GRGFaMjZfNXo3TnZBWVNIcDgyUzdvT1V4VjFZQlE5V3lpQXNxSVpQMmxjZnZNU3hkUUNXQmV4U1ZrVFU5UXVBdXU4VGRHbENwbU5PT21INGpyZThORlRCaWFFcEZoVmNJYmhPOTBsLVVXLVlhaXp4Q1RPbWRXXzByOGZJYUpvUVU5Vjh1TGZaVVIzQQ?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-15T13:02:00Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event Yahoo Finance PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event Yahoo Finance Robotics Automation Industry",
+      "title_original": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance",
+      "summary_original": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event Yahoo Finance",
+      "published_display": "2026-12-15",
+      "id": "83b6903ec5f2"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis - The Robot Report",
+      "summary": "Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGx2RHJIRjZka3Nrd3BzVDlkN1BMbmpMa1BIakJWRkJyeW56WmxEUDYweU44Rk5hbEpaUG1meVBTQmpQZFNyTkI2QURhb1ctdnJqREgxeUdkalpieS1ZRXo4QjNqVVVtSnZwZ3ZJZjIzZ2FVWnd1Y1JmRnZHYm5Gc0ZsVnozdVNveXowT00zNjV3NnZUUHYtWTR3UUl4WU93aUVhaGthUmdLTlhr?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-14T20:23:39Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis - The Robot Report Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis The Robot Report Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis - The Robot Report Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis The Robot Report Robotics Automation Industry",
+      "title_original": "Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis - The Robot Report",
+      "summary_original": "Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis The Robot Report",
+      "published_display": "2026-12-14",
+      "id": "714cb56f0ba9"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine",
+      "summary": "Teradyne Robotics: Automation Tools Tackle AI Server Defects Data Centre Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzR5LWlnZmFQak5ERjJZeVRDZU02cjZRVHQwcDg5QUZQMzc5ZGo2NTZwX3dtWi1MVjJHM0VUQ2dwLXQwYm9va3NOTmpINWo2S2l5VG1sYXNGSXppYlRRSDRneWZ0ejhSNmR2bkFNbzBTNWQyNmozbXotR2pENkptQWdsVWk3by1raGp1Q25iZUNyRHRXeEQzY1JiNA?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-11T14:30:00Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine Teradyne Robotics: Automation Tools Tackle AI Server Defects Data Centre Magazine Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine Teradyne Robotics: Automation Tools Tackle AI Server Defects Data Centre Magazine Robotics Automation Industry",
+      "title_original": "Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine",
+      "summary_original": "Teradyne Robotics: Automation Tools Tackle AI Server Defects Data Centre Magazine",
+      "published_display": "2026-12-11",
+      "id": "f4108acffdf0"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Kasım ayında web platformuna yeni",
-      "summary": "Kasım 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin.",
+      "title": "New to the web platform in November",
+      "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during November 2026.",
       "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -265,17 +385,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Kasım ayında web platformuna yeni Kasım 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in November Discover some of the interesting features that have landed in stable and beta web browsers during November 2026. Web Performance Frontend",
+      "keywords": "New to the web platform in November Discover some of the interesting features that have landed in stable and beta web browsers during November 2026. New to the web platform in November Discover some of the interesting features that have landed in stable and beta web browsers during November 2026. Web Performance Frontend",
       "title_original": "New to the web platform in November",
       "summary_original": "Discover some of the interesting features that have landed in stable and beta web browsers during November 2026.",
       "published_display": "2026-12-14",
-      "id": "651b713ab6ae"
+      "id": "5fbd47b3a21a"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Ekim ayında web platformuna yeni",
-      "summary": "Ekim 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin.",
+      "title": "New to the web platform in October",
+      "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during October 2026.",
       "url": "https://web.dev/blog/web-platform-10-2026?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -285,17 +405,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Ekim ayında web platformuna yeni Ekim 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in October Discover some of the interesting features that have landed in stable and beta web browsers during October 2026. Web Performance Frontend",
+      "keywords": "New to the web platform in October Discover some of the interesting features that have landed in stable and beta web browsers during October 2026. New to the web platform in October Discover some of the interesting features that have landed in stable and beta web browsers during October 2026. Web Performance Frontend",
       "title_original": "New to the web platform in October",
       "summary_original": "Discover some of the interesting features that have landed in stable and beta web browsers during October 2026.",
       "published_display": "2026-11-02",
-      "id": "d1499d330dc3"
+      "id": "b399bed69e87"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Deneysel yazılım navigasyonu ölçümleri artık CrUX'ta mevcut",
-      "summary": "CrUX'taki yeni deneysel yazılımla gezinme ölçümleri ve bunların Core Web Vital ölçümlerinizi nasıl etkileyeceği hakkında bilgi edinin.",
+      "title": "Experimental soft navigation metrics now available in CrUX",
+      "summary": "Learn about the new experimental soft navigation metrics in CrUX and how they will impact your Core Web Vital metrics.",
       "url": "https://web.dev/blog/crux-experimental-soft-navs?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -305,17 +425,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Deneysel yazılım navigasyonu ölçümleri artık CrUX'ta mevcut CrUX'taki yeni deneysel yazılımla gezinme ölçümleri ve bunların Core Web Vital ölçümlerinizi nasıl etkileyeceği hakkında bilgi edinin. Experimental soft navigation metrics now available in CrUX Learn about the new experimental soft navigation metrics in CrUX and how they will impact your Core Web Vital metrics. Web Performance Frontend",
+      "keywords": "Experimental soft navigation metrics now available in CrUX Learn about the new experimental soft navigation metrics in CrUX and how they will impact your Core Web Vital metrics. Experimental soft navigation metrics now available in CrUX Learn about the new experimental soft navigation metrics in CrUX and how they will impact your Core Web Vital metrics. Web Performance Frontend",
       "title_original": "Experimental soft navigation metrics now available in CrUX",
       "summary_original": "Learn about the new experimental soft navigation metrics in CrUX and how they will impact your Core Web Vital metrics.",
       "published_display": "2026-10-13",
-      "id": "20b1dc25db85"
+      "id": "ea87625c2867"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Eylül ayında web platformuna yeni",
-      "summary": "Eylül 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin.",
+      "title": "New to the web platform in September",
+      "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during September 2026.",
       "url": "https://web.dev/blog/web-platform-09-2026?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -325,17 +445,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Eylül ayında web platformuna yeni Eylül 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in September Discover some of the interesting features that have landed in stable and beta web browsers during September 2026. Web Performance Frontend",
+      "keywords": "New to the web platform in September Discover some of the interesting features that have landed in stable and beta web browsers during September 2026. New to the web platform in September Discover some of the interesting features that have landed in stable and beta web browsers during September 2026. Web Performance Frontend",
       "title_original": "New to the web platform in September",
       "summary_original": "Discover some of the interesting features that have landed in stable and beta web browsers during September 2026.",
       "published_display": "2026-10-02",
-      "id": "b39291f2c779"
+      "id": "408e82c9a4bc"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Ağustos 2026 Temel aylık özet",
-      "summary": "Ağustos 2026'da Baseline ile ilgili çeşitli olayları okuyun.",
+      "title": "August 2026 Baseline monthly digest",
+      "summary": "Read about various happenings with Baseline during August 2026.",
       "url": "https://web.dev/blog/baseline-digest-aug-2026?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -345,17 +465,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Ağustos 2026 Temel aylık özet Ağustos 2026'da Baseline ile ilgili çeşitli olayları okuyun. August 2026 Baseline monthly digest Read about various happenings with Baseline during August 2026. Web Performance Frontend",
+      "keywords": "August 2026 Baseline monthly digest Read about various happenings with Baseline during August 2026. August 2026 Baseline monthly digest Read about various happenings with Baseline during August 2026. Web Performance Frontend",
       "title_original": "August 2026 Baseline monthly digest",
       "summary_original": "Read about various happenings with Baseline during August 2026.",
       "published_display": "2026-09-28",
-      "id": "1285588553ae"
+      "id": "e508abcdedaa"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Kodlama aracınızla Interop 2027 için desteklenecek özellikleri bulun",
-      "summary": "Olumlu oylanacak Interop 2027 tekliflerini veya önerilecek özellikleri bulmak için kodlama aracınızı nasıl kullanabileceğinizi öğrenin.",
+      "title": "Find features to support for Interop 2027 with your coding agent",
+      "summary": "Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose.",
       "url": "https://web.dev/blog/coding-agents-interop-proposals?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -365,17 +485,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Kodlama aracınızla Interop 2027 için desteklenecek özellikleri bulun Olumlu oylanacak Interop 2027 tekliflerini veya önerilecek özellikleri bulmak için kodlama aracınızı nasıl kullanabileceğinizi öğrenin. Find features to support for Interop 2027 with your coding agent Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose. Web Performance Frontend",
+      "keywords": "Find features to support for Interop 2027 with your coding agent Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose. Find features to support for Interop 2027 with your coding agent Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose. Web Performance Frontend",
       "title_original": "Find features to support for Interop 2027 with your coding agent",
       "summary_original": "Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose.",
       "published_display": "2026-09-18",
-      "id": "b0fc1fea72f2"
+      "id": "25b3b04990ea"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Tozed Kangwei ZLT X300 5G CPE Yönlendirici",
-      "summary": "CSAF Özetini Görüntüle Bu güvenlik açığından başarıyla yararlanılması, bir saldırganın rastgele komutlar eklemesine olanak tanıyarak kod yürütülmesine neden olabilir. Tozed Kangwei ZLT X300 5G CPE Router'ın aşağıdaki sürümleri etkilenir: ZLT...",
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT...",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
       "image_url": null,
       "source": "CISA Advisories",
@@ -385,17 +505,17 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "Tozed Kangwei ZLT X300 5G CPE Yönlendirici CSAF Özetini Görüntüle Bu güvenlik açığından başarıyla yararlanılması, bir saldırganın rastgele komutlar eklemesine olanak tanıyarak kod yürütülmesine neden olabilir. Tozed Kangwei ZLT X300 5G CPE Router'ın aşağıdaki sürümleri etkilenir: ZLT... Tozed Kangwei ZLT X300 5G CPE Router View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT... CISA Advisory Threat",
+      "keywords": "Tozed Kangwei ZLT X300 5G CPE Router View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT... Tozed Kangwei ZLT X300 5G CPE Router View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT... CISA Advisory Threat",
       "title_original": "Tozed Kangwei ZLT X300 5G CPE Router",
       "summary_original": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT...",
       "published_display": "2026-12-17",
-      "id": "5a5ba0520fc0"
+      "id": "99315e9d5d14"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Oxford Instruments Imaris Görüntüleyici",
-      "summary": "CSAF Özetini Görüntüleyin Bu güvenlik açıklarından başarıyla yararlanılması, bir saldırganın bilgileri ifşa etmesine ve rastgele kod yürütmesine olanak tanıyabilir. Oxford Instruments Imaris Viewer'ın aşağıdaki sürümleri etkilenir: Imaris Viewer <=11....",
+      "title": "Oxford Instruments Imaris Viewer",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11....",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "image_url": null,
       "source": "CISA Advisories",
@@ -405,17 +525,17 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "Oxford Instruments Imaris Görüntüleyici CSAF Özetini Görüntüleyin Bu güvenlik açıklarından başarıyla yararlanılması, bir saldırganın bilgileri ifşa etmesine ve rastgele kod yürütmesine olanak tanıyabilir. Oxford Instruments Imaris Viewer'ın aşağıdaki sürümleri etkilenir: Imaris Viewer <=11.... Oxford Instruments Imaris Viewer View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.... CISA Advisory Threat",
+      "keywords": "Oxford Instruments Imaris Viewer View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.... Oxford Instruments Imaris Viewer View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.... CISA Advisory Threat",
       "title_original": "Oxford Instruments Imaris Viewer",
       "summary_original": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11....",
       "published_display": "2026-12-17",
-      "id": "61cae92c555c"
+      "id": "b350ed1061e9"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Netis Sistemleri MW5360",
-      "summary": "CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, bir saldırganın aygıtın tam denetimini ele geçirmesine, rastgele komutlar yürütmesine veya bağlı sistemler için ağ bağlantısını kesmesine olanak verebilir. Neti'nin aşağıdaki sürümleri...",
+      "title": "Netis Systems MW5360",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Neti...",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
       "image_url": null,
       "source": "CISA Advisories",
@@ -425,17 +545,17 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "Netis Sistemleri MW5360 CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, bir saldırganın aygıtın tam denetimini ele geçirmesine, rastgele komutlar yürütmesine veya bağlı sistemler için ağ bağlantısını kesmesine olanak verebilir. Neti'nin aşağıdaki sürümleri... Netis Systems MW5360 View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Neti... CISA Advisory Threat",
+      "keywords": "Netis Systems MW5360 View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Neti... Netis Systems MW5360 View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Neti... CISA Advisory Threat",
       "title_original": "Netis Systems MW5360",
       "summary_original": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Neti...",
       "published_display": "2026-12-17",
-      "id": "9392e9949787"
+      "id": "0e1b77dd80f2"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Lantronix Inc.EDS5000",
-      "summary": "CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın, kök ayrıcalıklı hizmetin, saldırgan tarafından sağlanan içeriğe sahip öngörülebilir bir dosya oluşturmasına veya bu dosyanın üzerine yazmasına olanak verebilir. Aşağıdaki sürümler...",
+      "title": "Lantronix Inc. EDS5000",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of...",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
       "image_url": null,
       "source": "CISA Advisories",
@@ -445,17 +565,17 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "Lantronix Inc.EDS5000 CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın, kök ayrıcalıklı hizmetin, saldırgan tarafından sağlanan içeriğe sahip öngörülebilir bir dosya oluşturmasına veya bu dosyanın üzerine yazmasına olanak verebilir. Aşağıdaki sürümler... Lantronix Inc. EDS5000 View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of... CISA Advisory Threat",
+      "keywords": "Lantronix Inc. EDS5000 View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of... Lantronix Inc. EDS5000 View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of... CISA Advisory Threat",
       "title_original": "Lantronix Inc. EDS5000",
       "summary_original": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of...",
       "published_display": "2026-12-17",
-      "id": "db5ac1456934"
+      "id": "633dcd92d1a5"
     },
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
       "title": "LPD-MAX LPD-503",
-      "summary": "CSAF Özetini Görüntüle Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın cihazın ağını ve Modbus yapılandırmasını görüntülemesine ve değiştirmesine olanak verebilir. LPD-MAX LPD-503'ün aşağıdaki sürümleri etkilenir: LPD-503 sürümü...",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 ver...",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
       "image_url": null,
       "source": "CISA Advisories",
@@ -465,7 +585,7 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "LPD-MAX LPD-503 CSAF Özetini Görüntüle Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın cihazın ağını ve Modbus yapılandırmasını görüntülemesine ve değiştirmesine olanak verebilir. LPD-MAX LPD-503'ün aşağıdaki sürümleri etkilenir: LPD-503 sürümü... LPD-MAX LPD-503 View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 ver... CISA Advisory Threat",
+      "keywords": "LPD-MAX LPD-503 View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 ver... LPD-MAX LPD-503 View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 ver... CISA Advisory Threat",
       "title_original": "LPD-MAX LPD-503",
       "summary_original": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 ver...",
       "published_display": "2026-12-17",
@@ -474,8 +594,8 @@
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "Endüktif Otomasyon Ateşlemesi",
-      "summary": "CSAF Özetini Görüntüle Bu güvenlik açığından başarıyla yararlanılması, veri kaynağı hesabının izinleri dahilinde veritabanı kayıtlarının değiştirilmesine olanak verebilir. Endüktif Otomasyon Ateşlemenin aşağıdaki sürümleri etkilenir: Ateşleme Ağ Geçidi...",
+      "title": "Inductive Automation Ignition",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gatewa...",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
       "image_url": null,
       "source": "CISA Advisories",
@@ -485,17 +605,17 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "Endüktif Otomasyon Ateşlemesi CSAF Özetini Görüntüle Bu güvenlik açığından başarıyla yararlanılması, veri kaynağı hesabının izinleri dahilinde veritabanı kayıtlarının değiştirilmesine olanak verebilir. Endüktif Otomasyon Ateşlemenin aşağıdaki sürümleri etkilenir: Ateşleme Ağ Geçidi... Inductive Automation Ignition View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gatewa... CISA Advisory Threat",
+      "keywords": "Inductive Automation Ignition View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gatewa... Inductive Automation Ignition View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gatewa... CISA Advisory Threat",
       "title_original": "Inductive Automation Ignition",
       "summary_original": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gatewa...",
       "published_display": "2026-12-17",
-      "id": "e63965467bf2"
+      "id": "6c2866578bbb"
     },
     {
       "category": "kamera",
       "category_label": "Kamera Sistemleri",
-      "title": "CCTV Pazar Büyüklüğü, Payı, Büyüme Analizi | Tahmin 2035 - Pazar Araştırmasının Geleceği",
-      "summary": "CCTV Pazar Büyüklüğü, Payı, Büyüme Analizi | Tahmin 2035 Pazar Araştırması Geleceği",
+      "title": "CCTV Market Size, Share, Growth Analysis | Forecast 2035 - Market Research Future",
+      "summary": "CCTV Market Size, Share, Growth Analysis | Forecast 2035 Market Research Future",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xYVMxZjhwdTFmRWRJZ1FWR0pqSzBEU1JqeVg1TUVackF3b0NhcnRuOVFYOGdVdjNMNy0wV21abzF1OWFvZXVuUjJ0THd4ZVpuSVhMekpxWWppMlFDbElxaUdBUVp0UkdwSm9Lcg?oc=5",
       "image_url": null,
       "source": "Google News Camera Security",
@@ -505,17 +625,17 @@
         "Video",
         "Surveillance"
       ],
-      "keywords": "CCTV Pazar Büyüklüğü, Payı, Büyüme Analizi | Tahmin 2035 - Pazar Araştırmasının Geleceği CCTV Pazar Büyüklüğü, Payı, Büyüme Analizi | Tahmin 2035 Pazar Araştırması Geleceği CCTV Market Size, Share, Growth Analysis | Forecast 2035 - Market Research Future CCTV Market Size, Share, Growth Analysis | Forecast 2035 Market Research Future IP Camera Video Surveillance",
+      "keywords": "CCTV Market Size, Share, Growth Analysis | Forecast 2035 - Market Research Future CCTV Market Size, Share, Growth Analysis | Forecast 2035 Market Research Future CCTV Market Size, Share, Growth Analysis | Forecast 2035 - Market Research Future CCTV Market Size, Share, Growth Analysis | Forecast 2035 Market Research Future IP Camera Video Surveillance",
       "title_original": "CCTV Market Size, Share, Growth Analysis | Forecast 2035 - Market Research Future",
       "summary_original": "CCTV Market Size, Share, Growth Analysis | Forecast 2035 Market Research Future",
       "published_display": "2026-12-01",
-      "id": "e22a2ff8fc75"
+      "id": "b3894a25eadb"
     },
     {
       "category": "kamera",
       "category_label": "Kamera Sistemleri",
-      "title": "Akıllı evinizi bilgisayar korsanlarından nasıl korursunuz, yönlendiriciler, kameralar ve TV'ler için on adım - Pasquale Pillitteri",
-      "summary": "Akıllı evinizi bilgisayar korsanlarından nasıl korursunuz, yönlendiriciler, kameralar ve TV'ler için on adım Pasquale Pillitteri",
+      "title": "How to protect your smart home from hackers, ten steps for routers, cameras and TVs - Pasquale Pillitteri",
+      "summary": "How to protect your smart home from hackers, ten steps for routers, cameras and TVs Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGdkejRkcDNGMzlSV3M5UWFCZGdMUE13Y0JtV1ZER3U1dGVEOUJ6TDlxN1VDaGg0U0l4S0JPYldwbFNoT0lCc25CMUMtcUxoUTJrUDRlTUJaX05zT2pyRzQ2YVpUVG11MUpITnN5T0ZfX0w5bmlXMmRDODZ2YUpYTA?oc=5",
       "image_url": null,
       "source": "Google News Camera Security",
@@ -525,11 +645,11 @@
         "Video",
         "Surveillance"
       ],
-      "keywords": "Akıllı evinizi bilgisayar korsanlarından nasıl korursunuz, yönlendiriciler, kameralar ve TV'ler için on adım - Pasquale Pillitteri Akıllı evinizi bilgisayar korsanlarından nasıl korursunuz, yönlendiriciler, kameralar ve TV'ler için on adım Pasquale Pillitteri How to protect your smart home from hackers, ten steps for routers, cameras and TVs - Pasquale Pillitteri How to protect your smart home from hackers, ten steps for routers, cameras and TVs Pasquale Pillitteri IP Camera Video Surveillance",
+      "keywords": "How to protect your smart home from hackers, ten steps for routers, cameras and TVs - Pasquale Pillitteri How to protect your smart home from hackers, ten steps for routers, cameras and TVs Pasquale Pillitteri How to protect your smart home from hackers, ten steps for routers, cameras and TVs - Pasquale Pillitteri How to protect your smart home from hackers, ten steps for routers, cameras and TVs Pasquale Pillitteri IP Camera Video Surveillance",
       "title_original": "How to protect your smart home from hackers, ten steps for routers, cameras and TVs - Pasquale Pillitteri",
       "summary_original": "How to protect your smart home from hackers, ten steps for routers, cameras and TVs Pasquale Pillitteri",
       "published_display": "2026-11-15",
-      "id": "7a390a446adb"
+      "id": "b5138c167bef"
     }
   ]
 }
