@@ -1,16 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T23:34:10Z",
-  "total_posts": 32,
+  "updated_at": "2026-12-18T16:00:00Z",
+  "total_posts": 26,
   "category_counts": {
     "yazilim": 6,
     "ai": 6,
-    "robotik": 6,
+    "robotik": 0,
     "web": 6,
     "siber": 6,
     "kamera": 2
   },
   "posts": [
+    {
+      "category": "yazilim",
+      "category_label": "Yazilim Gelistirme",
+      "title": "Kod Taramaya özel CodeQL sorguları ekleme",
+      "summary": "Gelişmiş kurulumdaki seçenekleri nasıl yapılandıracağınızı ve özel CodeQL sorgularını nasıl ekleyeceğinizi öğrenin. Kod Taramaya özel CodeQL sorguları ekleme yazısı ilk olarak GitHub Blogunda göründü.",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "image_url": null,
+      "source": "GitHub Blog",
+      "published_at": "2026-12-18T16:00:00Z",
+      "tags": [
+        "GitHub",
+        "Dev",
+        "Platform"
+      ],
+      "keywords": "Kod Taramaya özel CodeQL sorguları ekleme Gelişmiş kurulumdaki seçenekleri nasıl yapılandıracağınızı ve özel CodeQL sorgularını nasıl ekleyeceğinizi öğrenin. Kod Taramaya özel CodeQL sorguları ekleme yazısı ilk olarak GitHub Blogunda göründü. Adding custom CodeQL queries to Code Scanning Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog . GitHub Dev Platform",
+      "title_original": "Adding custom CodeQL queries to Code Scanning",
+      "summary_original": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "published_display": "2026-12-18",
+      "id": "025c953e1f5e"
+    },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
@@ -112,24 +132,24 @@
       "id": "beb103584ebd"
     },
     {
-      "category": "yazilim",
-      "category_label": "Yazilim Gelistirme",
-      "title": "Algoravlardan kuantum bilişime yaratıcı kodlama",
-      "summary": "Kendinizi sınırlamadan öğrenmeye devam etmenin ne anlama geldiğini tartışmak için hesaplama sanatçısı ve geliştirici Char Stiles ile bir araya geldik. Algoravlardan kuantum bilişime yaratıcı kodlama sonrası yazısı ilk olarak GitHub Blogunda ortaya çıktı.",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Tam çift yönlü videoya sahip GPT-Live-1.2 ile tanışın",
+      "summary": "GPT-Live-1.2, ChatGPT'ye ve OpenAI API'ye tam çift yönlü video getiriyor. Sizi dinlerken ve gerçek zamanlı olarak yanıt verirken paylaştıklarınızı görebilir.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "image_url": null,
-      "source": "GitHub Blog",
-      "published_at": "2026-12-09T18:29:37Z",
+      "source": "OpenAI News",
+      "published_at": "2026-12-18T08:00:00Z",
       "tags": [
-        "GitHub",
-        "Dev",
-        "Platform"
+        "AI",
+        "OpenAI",
+        "Model"
       ],
-      "keywords": "Algoravlardan kuantum bilişime yaratıcı kodlama Kendinizi sınırlamadan öğrenmeye devam etmenin ne anlama geldiğini tartışmak için hesaplama sanatçısı ve geliştirici Char Stiles ile bir araya geldik. Algoravlardan kuantum bilişime yaratıcı kodlama sonrası yazısı ilk olarak GitHub Blogunda ortaya çıktı. Creative coding from algoraves to quantum computing We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog . GitHub Dev Platform",
-      "title_original": "Creative coding from algoraves to quantum computing",
-      "summary_original": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
-      "published_display": "2026-12-09",
-      "id": "58a3b54b8ab6"
+      "keywords": "Tam çift yönlü videoya sahip GPT-Live-1.2 ile tanışın GPT-Live-1.2, ChatGPT'ye ve OpenAI API'ye tam çift yönlü video getiriyor. Sizi dinlerken ve gerçek zamanlı olarak yanıt verirken paylaştıklarınızı görebilir. Introducing GPT-Live-1.2 with full-duplex video GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time. AI OpenAI Model",
+      "title_original": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary_original": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "published_display": "2026-12-18",
+      "id": "50528b393f26"
     },
     {
       "category": "ai",
@@ -230,146 +250,6 @@
       "summary_original": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "published_display": "2026-12-17",
       "id": "42463aa851df"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Hastalık salgınlarına karşı gezegensel dayanıklılık oluşturmak",
-      "summary": "Dünya Yapay Zekası",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif",
-      "source": "Google Research Blog",
-      "published_at": "2026-12-16T21:50:44Z",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ],
-      "keywords": "Hastalık salgınlarına karşı gezegensel dayanıklılık oluşturmak Dünya Yapay Zekası Building planetary resilience against disease outbreaks Earth AI AI Research Google",
-      "title_original": "Building planetary resilience against disease outbreaks",
-      "summary_original": "Earth AI",
-      "published_display": "2026-12-16",
-      "id": "03b9cc9b20a3"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Arm, Anthropic, Robotik ve Endüstriyel Otomasyon için Yapay Zeka Standardını Genişletiyor - Analytics Hindistan Dergisi",
-      "summary": "Arm, Anthropic, Robotik ve Endüstriyel Otomasyon Analitiği için Yapay Zeka Standardını Genişletiyor Hindistan Dergisi",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa2pkX0ZtWHF2SzZfNnFXUGRUcXVCSXVNZ0ladzdpc0pCRXFKUTZZMXZsZEhHNnRvQWlFNzRTV2FTUzFFUFlLaTlUQWVxTTlyaGN6T1Fibi0xandQVk1xb0NHY1ltWDJsemszY0N4OGl0MEtSRkhYR1VJOTljYmZCdk1JX0tiVXVNd09XZGl6RXNpQ3l4eTZWTHpwNEYzV1pBRmV0Y2MydndZVGRpN3c?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-17T06:09:55Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Arm, Anthropic, Robotik ve Endüstriyel Otomasyon için Yapay Zeka Standardını Genişletiyor - Analytics Hindistan Dergisi Arm, Anthropic, Robotik ve Endüstriyel Otomasyon Analitiği için Yapay Zeka Standardını Genişletiyor Hindistan Dergisi Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation - Analytics India Magazine Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation Analytics India Magazine Robotics Automation Industry",
-      "title_original": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation - Analytics India Magazine",
-      "summary_original": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation Analytics India Magazine",
-      "published_display": "2026-12-17",
-      "id": "0ca1c7c9ea76"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Robotik ve Otomasyon Pazarı Tahmini, ABB, FANUC, Siemens ve Diğer 13 Önemli Oyuncunun Profil Oluşturulmasıyla 2030'a Kadar 94,53 Milyar Dolardan (2026) 202,54 Milyar Dolara Çıkacak - Yahoo Finance UK",
-      "summary": "Robotik ve Otomasyon Pazarı Tahmini, ABB, FANUC, Siemens ve 13 Diğer Önemli Oyuncunun Profil Oluşturulması ile 2030'a Kadar 94,53 Milyar Dolardan (2026) 202,54 Milyar Dolara Çıkacak Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT05ZY0IxRXNvQ2VrYzZWLWpMU3BEVlYzOFFiR3RDTzBUVHRfbFlzZzFaQXBuVGxfNUpKMWl3VDBuTWhRTkJfSHVrZFlocnNrbDBMd1lDenZTYkplcEtvWmhQdnE3VnhLUFdOTWNrN045UHp0Z040T0Q4RzVNMTBwcXdUR3VkWk5CcGREbDE3VmFJQVk?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-16T14:37:00Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Robotik ve Otomasyon Pazarı Tahmini, ABB, FANUC, Siemens ve Diğer 13 Önemli Oyuncunun Profil Oluşturulmasıyla 2030'a Kadar 94,53 Milyar Dolardan (2026) 202,54 Milyar Dolara Çıkacak - Yahoo Finance UK Robotik ve Otomasyon Pazarı Tahmini, ABB, FANUC, Siemens ve 13 Diğer Önemli Oyuncunun Profil Oluşturulması ile 2030'a Kadar 94,53 Milyar Dolardan (2026) 202,54 Milyar Dolara Çıkacak Yahoo Finance UK Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players - Yahoo Finance UK Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players Yahoo Finance UK Robotics Automation Industry",
-      "title_original": "Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players - Yahoo Finance UK",
-      "summary_original": "Robotics and Automation Market Forecast to Grow from $94.53 Billion (2026) to $202.54 Billion by 2030, Profiling ABB, FANUC, Siemens & 13 Other Key Players Yahoo Finance UK",
-      "published_display": "2026-12-16",
-      "id": "b6fbcd6192e1"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor - Yahoo Finance",
-      "summary": "PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWhaT09TbFRweUVnNms0dEtPLUJfZzBLVEI0RktuTWxEOG1GRGFaMjZfNXo3TnZBWVNIcDgyUzdvT1V4VjFZQlE5V3lpQXNxSVpQMmxjZnZNU3hkUUNXQmV4U1ZrVFU5UXVBdXU4VGRHbENwbU5PT21INGpyZThORlRCaWFFcEZoVmNJYmhPOTBsLVVXLVlhaXp4Q1RPbWRXXzByOGZJYUpvUVU5Vjh1TGZaVVIzQQ?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-15T13:02:00Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor - Yahoo Finance PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor Yahoo Finance PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event Yahoo Finance Robotics Automation Industry",
-      "title_original": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance",
-      "summary_original": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event Yahoo Finance",
-      "published_display": "2026-12-15",
-      "id": "efc00a8653c5"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor - GlobeNewswire",
-      "summary": "PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor GlobeNewswire",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZ0FJZXk0bXR0OFBQQ3N6clZlNjhkQzlJUWwzb3ZLZ043MkhBTkM1Y0dNMEVrc21MNjlPR1pWZlBjLXNnTUZ4SW5XbFVCXzdnZm5IWFhlTFFLMm05R3NYNGZuV2laTmFCNGRnZ3E4Tm95N2UzTHpDemhPN1hERUJ4MTNiM2l4cVI1T1V1Nl9HUk5pSi05Y2kwazJzaGRUbExnRWNnNm40MjlxenN3U1lmMGhyXzcxQ1Z0SmNkdWVXdWxXM0dHU2R3OEh5ZVkydmI0SWtFdmNUZnZrSkNhRVpLcjhjcDR5Nlh3ZlBLMzcxekFOeWo1YmxERTFVRQ?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-15T13:02:00Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor - GlobeNewswire PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor GlobeNewswire PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - GlobeNewswire PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event GlobeNewswire Robotics Automation Industry",
-      "title_original": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - GlobeNewswire",
-      "summary_original": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event GlobeNewswire",
-      "published_display": "2026-12-15",
-      "id": "51717b669971"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Interact Analysis'e göre Symbotic, depo otomasyonu pazar payında 1 numara oldu - The Robot Report",
-      "summary": "Interact Analysis The Robot Report'a göre Symbotic, depo otomasyonu pazar payında 1 numara oldu",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGx2RHJIRjZka3Nrd3BzVDlkN1BMbmpMa1BIakJWRkJyeW56WmxEUDYweU44Rk5hbEpaUG1meVBTQmpQZFNyTkI2QURhb1ctdnJqREgxeUdkalpieS1ZRXo4QjNqVVVtSnZwZ3ZJZjIzZ2FVWnd1Y1JmRnZHYm5Gc0ZsVnozdVNveXowT00zNjV3NnZUUHYtWTR3UUl4WU93aUVhaGthUmdLTlhr?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-14T20:23:39Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Interact Analysis'e göre Symbotic, depo otomasyonu pazar payında 1 numara oldu - The Robot Report Interact Analysis The Robot Report'a göre Symbotic, depo otomasyonu pazar payında 1 numara oldu Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis - The Robot Report Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis The Robot Report Robotics Automation Industry",
-      "title_original": "Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis - The Robot Report",
-      "summary_original": "Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis The Robot Report",
-      "published_display": "2026-12-14",
-      "id": "32e1cb9f8877"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Teradyne Robotics: Otomasyon Araçları Yapay Zeka Sunucu Kusurlarıyla Mücadele Ediyor - Data Center Magazine",
-      "summary": "Teradyne Robotics: Otomasyon Araçları Yapay Zeka Sunucu Kusurlarıyla Mücadele Ediyor Data Center Dergisi",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYzR5LWlnZmFQak5ERjJZeVRDZU02cjZRVHQwcDg5QUZQMzc5ZGo2NTZwX3dtWi1MVjJHM0VUQ2dwLXQwYm9va3NOTmpINWo2S2l5VG1sYXNGSXppYlRRSDRneWZ0ejhSNmR2bkFNbzBTNWQyNmozbXotR2pENkptQWdsVWk3by1raGp1Q25iZUNyRHRXeEQzY1JiNA?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-11T14:30:00Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Teradyne Robotics: Otomasyon Araçları Yapay Zeka Sunucu Kusurlarıyla Mücadele Ediyor - Data Center Magazine Teradyne Robotics: Otomasyon Araçları Yapay Zeka Sunucu Kusurlarıyla Mücadele Ediyor Data Center Dergisi Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine Teradyne Robotics: Automation Tools Tackle AI Server Defects Data Centre Magazine Robotics Automation Industry",
-      "title_original": "Teradyne Robotics: Automation Tools Tackle AI Server Defects - Data Centre Magazine",
-      "summary_original": "Teradyne Robotics: Automation Tools Tackle AI Server Defects Data Centre Magazine",
-      "published_display": "2026-12-11",
-      "id": "773aee67e444"
     },
     {
       "category": "web",
