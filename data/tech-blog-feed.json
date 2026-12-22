@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:00:00Z",
+  "updated_at": "2026-12-22T16:00:00Z",
   "total_posts": 33,
   "category_counts": {
     "yazilim": 6,
@@ -11,6 +11,26 @@
     "kamera": 3
   },
   "posts": [
+    {
+      "category": "yazilim",
+      "category_label": "Yazilim Gelistirme",
+      "title": "Veri analitiği temsilciniz istekler arasında öğrenebilirse ne olur?",
+      "summary": "Bu, kendini geliştiren bir analiz temsilcisine doğru atılan ilk adımdır. Gönderi Veri analitiği temsilciniz istekler arasında öğrenebilirse ne olur? İlk olarak GitHub Blogunda göründü.",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "image_url": null,
+      "source": "GitHub Blog",
+      "published_at": "2026-12-22T16:00:00Z",
+      "tags": [
+        "GitHub",
+        "Dev",
+        "Platform"
+      ],
+      "keywords": "Veri analitiği temsilciniz istekler arasında öğrenebilirse ne olur? Bu, kendini geliştiren bir analiz temsilcisine doğru atılan ilk adımdır. Gönderi Veri analitiği temsilciniz istekler arasında öğrenebilirse ne olur? İlk olarak GitHub Blogunda göründü. What if your data analytics agent can learn in between requests? This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog . GitHub Dev Platform",
+      "title_original": "What if your data analytics agent can learn in between requests?",
+      "summary_original": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "published_display": "2026-12-22",
+      "id": "0807df20b618"
+    },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
@@ -112,24 +132,44 @@
       "id": "58239b5db54b"
     },
     {
-      "category": "yazilim",
-      "category_label": "Yazilim Gelistirme",
-      "title": "GitHub Copilot'u daha etkili hale getirmek için değerlendirmeler nasıl kullanılır?",
-      "summary": "Bu adım adım kılavuz, her gün kullandığınız becerileri oluşturmanıza ve geliştirmenize yardımcı olacaktır. GitHub Copilot'u daha etkili hale getirmek için değerlendirmeler nasıl kullanılır yazısı ilk olarak GitHub Blogunda yayınlandı.",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "image_url": null,
-      "source": "GitHub Blog",
-      "published_at": "2026-12-16T17:31:44Z",
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Google Alışveriş'te yerleştirme gerektirmeyen konu keşfi",
+      "summary": "Makine Zekası",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png",
+      "source": "Google Research Blog",
+      "published_at": "2026-12-22T15:57:40Z",
       "tags": [
-        "GitHub",
-        "Dev",
-        "Platform"
+        "AI",
+        "Research",
+        "Google"
       ],
-      "keywords": "GitHub Copilot'u daha etkili hale getirmek için değerlendirmeler nasıl kullanılır? Bu adım adım kılavuz, her gün kullandığınız becerileri oluşturmanıza ve geliştirmenize yardımcı olacaktır. GitHub Copilot'u daha etkili hale getirmek için değerlendirmeler nasıl kullanılır yazısı ilk olarak GitHub Blogunda yayınlandı. How to use evals to make GitHub Copilot more effective This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog . GitHub Dev Platform",
-      "title_original": "How to use evals to make GitHub Copilot more effective",
-      "summary_original": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
-      "published_display": "2026-12-16",
-      "id": "523561af0bb3"
+      "keywords": "Google Alışveriş'te yerleştirme gerektirmeyen konu keşfi Makine Zekası Embedding-free topic discovery in Google Shopping Machine Intelligence AI Research Google",
+      "title_original": "Embedding-free topic discovery in Google Shopping",
+      "summary_original": "Machine Intelligence",
+      "published_display": "2026-12-22",
+      "id": "aa43ba41ce76"
+    },
+    {
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI Toronto'da bir ofis açıyor ve yerel olarak işe alım yapıyor. Kanadalı şirketlerin envanteri yönetmek ve mali belgeleri incelemek için yapay zekayı nasıl kullandığını görün.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "image_url": null,
+      "source": "OpenAI News",
+      "published_at": "2026-12-22T00:00:00Z",
+      "tags": [
+        "AI",
+        "OpenAI",
+        "Model"
+      ],
+      "keywords": "Opening an OpenAI Office in Canada OpenAI Toronto'da bir ofis açıyor ve yerel olarak işe alım yapıyor. Kanadalı şirketlerin envanteri yönetmek ve mali belgeleri incelemek için yapay zekayı nasıl kullandığını görün. Opening an OpenAI Office in Canada OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents. AI OpenAI Model",
+      "title_original": "Opening an OpenAI Office in Canada",
+      "summary_original": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published_display": "2026-12-22",
+      "id": "d16c54bfc296"
     },
     {
       "category": "ai",
@@ -212,86 +252,6 @@
       "id": "74d497e20f03"
     },
     {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Daybreak'te GPT‑6.2 Siber ve siber kritik modellerle tanışın",
-      "summary": "Daybreak Red aracılığıyla erken erişime sahip, OpenAI'nin güvenlik açığı araştırması ve ikili tersine mühendislik için en yeni siber güvenlik modeli olan GPT-6.2 Cyber ​​ile tanışın.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-21T00:00:00Z",
-      "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
-      ],
-      "keywords": "Daybreak'te GPT‑6.2 Siber ve siber kritik modellerle tanışın Daybreak Red aracılığıyla erken erişime sahip, OpenAI'nin güvenlik açığı araştırması ve ikili tersine mühendislik için en yeni siber güvenlik modeli olan GPT-6.2 Cyber ​​ile tanışın. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red. AI OpenAI Model",
-      "title_original": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary_original": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "published_display": "2026-12-21",
-      "id": "38d485db6113"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Hebbia, GPT-6.3 ile %40 daha az adımda doğru cevaba ulaşıyor",
-      "summary": "GPT-6.3 Astra ile Hebbia, anlaşma ekiplerinin sayıları bir araya getirmeye daha az, bunların ne anlama geldiğini tartmaya daha fazla zaman ayırmasına yardımcı oluyor.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-21T00:00:00Z",
-      "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
-      ],
-      "keywords": "Hebbia, GPT-6.3 ile %40 daha az adımda doğru cevaba ulaşıyor GPT-6.3 Astra ile Hebbia, anlaşma ekiplerinin sayıları bir araya getirmeye daha az, bunların ne anlama geldiğini tartmaya daha fazla zaman ayırmasına yardımcı oluyor. Hebbia gets the right answer in 40% fewer steps with GPT-6.3 With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. AI OpenAI Model",
-      "title_original": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary_original": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "published_display": "2026-12-21",
-      "id": "a8eaa4988c0f"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "HCXRobot, Endüstriyel Otomasyonu İşletmeler ve Bireyler için Erişilebilir Hale Getirmek İçin İkili RaaS ve RaaStp Ekosistemini Başlatıyor - AiThority",
-      "summary": "HCXRobot, Endüstriyel Otomasyonu İşletmeler ve Bireyler İçin Erişilebilir Hale Getirmek İçin İkili RaaS ve RaaStp Ekosistemini Başlatıyor AiThority",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcWRjRzZvaWljbjFiWWRjajc0cnRoMnc5ZHRPaHByYTN5bmg3LWpwUmR2dlE5ZW1kdTk3VHk1ejhZOUhEVjV6b1VBWGNTdExmZ1dUQXctMzFhekQ0c3ItLWM3TTM0WkxsZHhtTUd0Tk5VTXZvaU5nWFU0M3NKMkdBdzdZeG1VTGptbThCemRJc1VZUjhHaHVMVzl4MDM3MHZ0QXQwRDFEVGdxZDYzMmw1ODQ2Yy1Zbm41TjAzb2FrMC02eFU5Mi05OEZTeXRrQTFiVXkwVXd1UTR2VVQ5akYtdGpKZw?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-21T10:02:31Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "HCXRobot, Endüstriyel Otomasyonu İşletmeler ve Bireyler için Erişilebilir Hale Getirmek İçin İkili RaaS ve RaaStp Ekosistemini Başlatıyor - AiThority HCXRobot, Endüstriyel Otomasyonu İşletmeler ve Bireyler İçin Erişilebilir Hale Getirmek İçin İkili RaaS ve RaaStp Ekosistemini Başlatıyor AiThority HCXRobot Launches Dual RaaS and RaaStp Ecosystem to Make Industrial Automation Accessible to Businesses and Individuals - AiThority HCXRobot Launches Dual RaaS and RaaStp Ecosystem to Make Industrial Automation Accessible to Businesses and Individuals AiThority Robotics Automation Industry",
-      "title_original": "HCXRobot Launches Dual RaaS and RaaStp Ecosystem to Make Industrial Automation Accessible to Businesses and Individuals - AiThority",
-      "summary_original": "HCXRobot Launches Dual RaaS and RaaStp Ecosystem to Make Industrial Automation Accessible to Businesses and Individuals AiThority",
-      "published_display": "2026-12-21",
-      "id": "49a02ff0e97b"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Arm, MHS'yi robotik ve endüstriyel otomasyon için genişletiyor - Engineering.com®",
-      "summary": "Arm, robotik ve endüstriyel otomasyon için MHS'yi genişletiyor Engineering.com®",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeG9QLUtZc1FFeXVoaDZhZm5mRk1ta1BZY0ItcjlkN29OTk5ZSVRqUTlOaVVzTW1zTDYxWHpOUzE1cktjV1dHdHZtb0pGRFhWWGtST2pHLVg5NWJEc2NWZVJVb2lzcjQxc3BSOUxsaEJsTEpaVGg5YldyU2lCcnprUzBiMS1aajdGbGhZ?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-18T13:34:30Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Arm, MHS'yi robotik ve endüstriyel otomasyon için genişletiyor - Engineering.com® Arm, robotik ve endüstriyel otomasyon için MHS'yi genişletiyor Engineering.com® Arm extends MHS for robotics and industrial automation - Engineering.com® Arm extends MHS for robotics and industrial automation Engineering.com® Robotics Automation Industry",
-      "title_original": "Arm extends MHS for robotics and industrial automation - Engineering.com®",
-      "summary_original": "Arm extends MHS for robotics and industrial automation Engineering.com®",
-      "published_display": "2026-12-18",
-      "id": "4cf145539327"
-    },
-    {
       "category": "robotik",
       "category_label": "Robotik",
       "title": "PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor - Yahoo Finance",
@@ -372,6 +332,46 @@
       "id": "8aeb28156bee"
     },
     {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Çin'in İhracat Kontrolleri: Avrupa'nın Robotik Endüstrisine Etkileri - All-About-Industries",
+      "summary": "Çin'in İhracat Kontrolleri: Avrupa'nın Robotik Endüstrisi (Tüm Endüstriler) için Etkileri",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYnN5Z1dNcTZFbU1QR0szYlNaTHFpUmVTX0I3cnY0b0NmaUg0YTdyUW54Z3JKOGo0Y2QxclkzVFVLM0thWVVERzE0REliZVVFVE9JWGVFTm5SaGhsb1Vma0J2bGZOSmFwWFlob3pydlI3WmdVcHkxYm1NOUN4V1Q2OGota0J0YVJiRWdqYWFMUlI2UVctQ0pNekVFbFZwX3dHVWxoVlhiWEhCYi1RODNHYVNhcDZKTXBjM2RTUmltWFcxMElMd2RuX2ZwRjBIemlfQW00YXd4NXY?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-08T08:00:00Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Çin'in İhracat Kontrolleri: Avrupa'nın Robotik Endüstrisine Etkileri - All-About-Industries Çin'in İhracat Kontrolleri: Avrupa'nın Robotik Endüstrisi (Tüm Endüstriler) için Etkileri China's Export Controls: Implications for Europe's Robotics Industry - All-About-Industries China's Export Controls: Implications for Europe's Robotics Industry All-About-Industries Robotics Automation Industry",
+      "title_original": "China's Export Controls: Implications for Europe's Robotics Industry - All-About-Industries",
+      "summary_original": "China's Export Controls: Implications for Europe's Robotics Industry All-About-Industries",
+      "published_display": "2026-12-08",
+      "id": "42c0a296c52e"
+    },
+    {
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Xylem Robotics, Esrar Otomasyonunda Lider Konumunu Sağlamlaştırarak 2 Büyük Endüstri İnovasyon Ödülünü Aldı - Cannabis Business Times",
+      "summary": "Xylem Robotics, Esrar Otomasyonunda Lider Konumunu Sağlamlaştırarak 2 Büyük Endüstri İnovasyon Ödülünü Aldı Cannabis Business Times",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQd0dkQlJOY2lzZzN4YzJyWjI3OVgtTV9qam5jcGpNOENreWVlTDU0MllkNmVPTWdndXI0OEhUZklVNnRVTThtc2Nncm04VkZFRnhtWjdGUFZUSmJKVEg0SVpJRV94S0liWmJ2VWFlRDJjel92c1JHbnJ2Zm1PT0Fpc283NFhVbG9NMEF6N0RTQ2pZMHZMRjdyS2J5VGJjeFY0WDdXcTl5QXg3VEpQeXdWaG9JcmJOV1R2UDdySGJyblVxR2hQX0RtLVJZUlE4YlR5VTBHd2lNenVFSW5wM1VYbDhSbDBYZGR3V3ozQ203TEJLMnpTZGNheFZXN2dJbEpLcEVuX2VnSQ?oc=5",
+      "image_url": null,
+      "source": "Google News Robotics",
+      "published_at": "2026-12-07T08:00:00Z",
+      "tags": [
+        "Robotics",
+        "Automation",
+        "Industry"
+      ],
+      "keywords": "Xylem Robotics, Esrar Otomasyonunda Lider Konumunu Sağlamlaştırarak 2 Büyük Endüstri İnovasyon Ödülünü Aldı - Cannabis Business Times Xylem Robotics, Esrar Otomasyonunda Lider Konumunu Sağlamlaştırarak 2 Büyük Endüstri İnovasyon Ödülünü Aldı Cannabis Business Times Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation - Cannabis Business Times Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation Cannabis Business Times Robotics Automation Industry",
+      "title_original": "Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation - Cannabis Business Times",
+      "summary_original": "Xylem Robotics Takes Home 2 Major Industry Innovation Awards, Cementing Position as Leader in Cannabis Automation Cannabis Business Times",
+      "published_display": "2026-12-07",
+      "id": "0ee199b9b680"
+    },
+    {
       "category": "web",
       "category_label": "Web Tasarimi",
       "title": "Kasım ayında web platformuna yeni",
@@ -394,7 +394,7 @@
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Ekim ayında web platformuna yeni",
+      "title": "Ekim ayında web platformundaki yenilikler",
       "summary": "Ekim 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin.",
       "url": "https://web.dev/blog/web-platform-10-2026?hl=en",
       "image_url": null,
@@ -405,11 +405,11 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Ekim ayında web platformuna yeni Ekim 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in October Discover some of the interesting features that have landed in stable and beta web browsers during October 2026. Web Performance Frontend",
+      "keywords": "Ekim ayında web platformundaki yenilikler Ekim 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in October Discover some of the interesting features that have landed in stable and beta web browsers during October 2026. Web Performance Frontend",
       "title_original": "New to the web platform in October",
       "summary_original": "Discover some of the interesting features that have landed in stable and beta web browsers during October 2026.",
       "published_display": "2026-11-02",
-      "id": "d1499d330dc3"
+      "id": "cd7131cda1f3"
     },
     {
       "category": "web",
@@ -514,7 +514,7 @@
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
-      "title": "CISA, Kataloğa Bilinen 10 İstismara Uğrayan Güvenlik Açığı Ekliyor",
+      "title": "CISA, Kataloğa Bilinen 10 İstismar Edilen Güvenlik Açığı Ekliyor",
       "summary": "CISA, aktif istismar kanıtlarına dayanarak Bilinen Suistimal Edilen Güvenlik Açıkları (KEV) Kataloğuna 10 yeni güvenlik açığı ekledi. CVE-2026-146857 Mitel MiCollab SQL Enjeksiyon Güvenlik Açığı CVE-2026-146859 Mitel MiCollab İşletim Sistemi Komutu I...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "image_url": null,
@@ -525,11 +525,11 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "CISA, Kataloğa Bilinen 10 İstismara Uğrayan Güvenlik Açığı Ekliyor CISA, aktif istismar kanıtlarına dayanarak Bilinen Suistimal Edilen Güvenlik Açıkları (KEV) Kataloğuna 10 yeni güvenlik açığı ekledi. CVE-2026-146857 Mitel MiCollab SQL Enjeksiyon Güvenlik Açığı CVE-2026-146859 Mitel MiCollab İşletim Sistemi Komutu I... CISA Adds 10 Known Exploited Vulnerabilities to Catalog CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command I... CISA Advisory Threat",
+      "keywords": "CISA, Kataloğa Bilinen 10 İstismar Edilen Güvenlik Açığı Ekliyor CISA, aktif istismar kanıtlarına dayanarak Bilinen Suistimal Edilen Güvenlik Açıkları (KEV) Kataloğuna 10 yeni güvenlik açığı ekledi. CVE-2026-146857 Mitel MiCollab SQL Enjeksiyon Güvenlik Açığı CVE-2026-146859 Mitel MiCollab İşletim Sistemi Komutu I... CISA Adds 10 Known Exploited Vulnerabilities to Catalog CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command I... CISA Advisory Threat",
       "title_original": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "summary_original": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command I...",
       "published_display": "2026-12-18",
-      "id": "d479c6fd3eb5"
+      "id": "e8d67fb5744c"
     },
     {
       "category": "siber",
@@ -595,7 +595,7 @@
       "category": "siber",
       "category_label": "Siber Guvenlik",
       "title": "Lantronix Inc.EDS5000",
-      "summary": "CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın, kök ayrıcalıklı hizmetin, saldırgan tarafından sağlanan içeriğe sahip öngörülebilir bir dosya oluşturmasına veya bu dosyanın üzerine yazmasına olanak verebilir. Aşağıdaki sürümler...",
+      "summary": "CSAF Özetini Görüntüle Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın, kök ayrıcalıklı hizmetin, saldırgan tarafından sağlanan içeriğe sahip öngörülebilir bir dosya oluşturmasına veya bu dosyanın üzerine yazmasına olanak verebilir. Aşağıdaki sürümler...",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
       "image_url": null,
       "source": "CISA Advisories",
@@ -605,7 +605,7 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "Lantronix Inc.EDS5000 CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın, kök ayrıcalıklı hizmetin, saldırgan tarafından sağlanan içeriğe sahip öngörülebilir bir dosya oluşturmasına veya bu dosyanın üzerine yazmasına olanak verebilir. Aşağıdaki sürümler... Lantronix Inc. EDS5000 View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of... CISA Advisory Threat",
+      "keywords": "Lantronix Inc.EDS5000 CSAF Özetini Görüntüle Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın, kök ayrıcalıklı hizmetin, saldırgan tarafından sağlanan içeriğe sahip öngörülebilir bir dosya oluşturmasına veya bu dosyanın üzerine yazmasına olanak verebilir. Aşağıdaki sürümler... Lantronix Inc. EDS5000 View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of... CISA Advisory Threat",
       "title_original": "Lantronix Inc. EDS5000",
       "summary_original": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of...",
       "published_display": "2026-12-17",
@@ -614,7 +614,7 @@
     {
       "category": "kamera",
       "category_label": "Kamera Sistemleri",
-      "title": "Fabrika Gözetim Kameraları Başlıca Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor - THE ELEC, Korea Electronics Industry Media",
+      "title": "Fabrika Gözetleme Kameraları Başlıca Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor - THE ELEC, Korea Electronics Industry Media",
       "summary": "Fabrika Gözetleme Kameraları Büyük Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor THE ELEC, Kore Elektronik Endüstrisi Medyası",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EOE9tSDlnNHdSMk05LWpLRnhEdlBUbmhndF9TamtoY0Z1blpkb1RGLVg1YlZTcVRrZ18wYTk2bzVYTWc0QXNZdUhfSzNha3dGM3JvLWo5T1dlYmFHVExadUJ3dkxDb1k?oc=5",
       "image_url": null,
@@ -625,11 +625,11 @@
         "Video",
         "Surveillance"
       ],
-      "keywords": "Fabrika Gözetim Kameraları Başlıca Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor - THE ELEC, Korea Electronics Industry Media Fabrika Gözetleme Kameraları Büyük Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor THE ELEC, Kore Elektronik Endüstrisi Medyası Factory Surveillance Cameras Emerge as Major Cyberattack Targets - THE ELEC, Korea Electronics Industry Media Factory Surveillance Cameras Emerge as Major Cyberattack Targets THE ELEC, Korea Electronics Industry Media IP Camera Video Surveillance",
+      "keywords": "Fabrika Gözetleme Kameraları Başlıca Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor - THE ELEC, Korea Electronics Industry Media Fabrika Gözetleme Kameraları Büyük Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor THE ELEC, Kore Elektronik Endüstrisi Medyası Factory Surveillance Cameras Emerge as Major Cyberattack Targets - THE ELEC, Korea Electronics Industry Media Factory Surveillance Cameras Emerge as Major Cyberattack Targets THE ELEC, Korea Electronics Industry Media IP Camera Video Surveillance",
       "title_original": "Factory Surveillance Cameras Emerge as Major Cyberattack Targets - THE ELEC, Korea Electronics Industry Media",
       "summary_original": "Factory Surveillance Cameras Emerge as Major Cyberattack Targets THE ELEC, Korea Electronics Industry Media",
       "published_display": "2026-12-10",
-      "id": "b24e5292ae33"
+      "id": "e116cdce28e1"
     },
     {
       "category": "kamera",
