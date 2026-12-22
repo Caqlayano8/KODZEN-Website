@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T17:30:16Z",
+  "updated_at": "2026-12-21T20:00:00Z",
   "total_posts": 33,
   "category_counts": {
     "yazilim": 6,
@@ -11,6 +11,26 @@
     "kamera": 3
   },
   "posts": [
+    {
+      "category": "yazilim",
+      "category_label": "Yazilim Gelistirme",
+      "title": "Azure İşlevlerinde Barındırılan Beceriler, Squish ile Tanışın",
+      "summary": "LLM amaç yönlendirmesini deterministik, olay odaklı iş mantığıyla birleştirmek için Azure İşlevleri Barındırılan Becerileri kullanın. Azure İşlevleri Barındırılan Beceriler, Meet The Squish yazısı ilk olarak Geliştiriciler için Microsoft'ta göründü.",
+      "url": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+      "image_url": null,
+      "source": "Microsoft DevBlogs",
+      "published_at": "2026-12-21T20:00:00Z",
+      "tags": [
+        "Microsoft",
+        "Dev",
+        "Cloud"
+      ],
+      "keywords": "Azure İşlevlerinde Barındırılan Beceriler, Squish ile Tanışın LLM amaç yönlendirmesini deterministik, olay odaklı iş mantığıyla birleştirmek için Azure İşlevleri Barındırılan Becerileri kullanın. Azure İşlevleri Barındırılan Beceriler, Meet The Squish yazısı ilk olarak Geliştiriciler için Microsoft'ta göründü. Azure Functions Hosted Skills, Meet The Squish Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. The post Azure Functions Hosted Skills, Meet The Squish appeared first on Microsoft for Developers . Microsoft Dev Cloud",
+      "title_original": "Azure Functions Hosted Skills, Meet The Squish",
+      "summary_original": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic. The post Azure Functions Hosted Skills, Meet The Squish appeared first on Microsoft for Developers .",
+      "published_display": "2026-12-21",
+      "id": "f233ac2097bb"
+    },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
@@ -112,29 +132,29 @@
       "id": "523561af0bb3"
     },
     {
-      "category": "yazilim",
-      "category_label": "Yazilim Gelistirme",
-      "title": "GitHub Copilot Fusion, kodlama aracısı görevlerinde nasıl enerji tasarrufu sağlayabilir?",
-      "summary": "Microsoft'un Yapay Zeka for Good Laboratuvarı ile yapılan yeni bir analizde, Copilot Fusion, Terminal-Bench 4.1'de ikinci olana göre deneme başına tahminen %41 daha az enerji kullandı. GitHub Copilot Fusion'ın kodlama aracısı görevlerinde nasıl enerji tasarrufu sağlayabileceği yazısı ortaya çıktı...",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "image_url": null,
-      "source": "GitHub Blog",
-      "published_at": "2026-12-15T16:00:00Z",
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "2026'nın en faydalı ipuçlarından ve istemlerinden 70'i",
+      "summary": "Gemini, Gemini Notebook, Aramada Yapay Zeka Modu, Google Fotoğraflar ve daha fazlası için Google'ın 2026'ya ait en yararlı 70 yapay zeka ipucunu ve istemini burada bulabilirsiniz.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-21T16:00:00Z",
       "tags": [
-        "GitHub",
-        "Dev",
-        "Platform"
+        "AI",
+        "Product",
+        "Google"
       ],
-      "keywords": "GitHub Copilot Fusion, kodlama aracısı görevlerinde nasıl enerji tasarrufu sağlayabilir? Microsoft'un Yapay Zeka for Good Laboratuvarı ile yapılan yeni bir analizde, Copilot Fusion, Terminal-Bench 4.1'de ikinci olana göre deneme başına tahminen %41 daha az enerji kullandı. GitHub Copilot Fusion'ın kodlama aracısı görevlerinde nasıl enerji tasarrufu sağlayabileceği yazısı ortaya çıktı... How GitHub Copilot Fusion can save energy on coding agent tasks In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared... GitHub Dev Platform",
-      "title_original": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "summary_original": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared...",
-      "published_display": "2026-12-15",
-      "id": "5364f55e9b6d"
+      "keywords": "2026'nın en faydalı ipuçlarından ve istemlerinden 70'i Gemini, Gemini Notebook, Aramada Yapay Zeka Modu, Google Fotoğraflar ve daha fazlası için Google'ın 2026'ya ait en yararlı 70 yapay zeka ipucunu ve istemini burada bulabilirsiniz. 70 of our most helpful tips and prompts of 2026 Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more. AI Product Google",
+      "title_original": "70 of our most helpful tips and prompts of 2026",
+      "summary_original": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "published_display": "2026-12-21",
+      "id": "a55d78e2294d"
     },
     {
       "category": "ai",
       "category_label": "Yapay Zeka",
-      "title": "OpenAI Voyager'a Giriş",
+      "title": "OpenAI Voyager'la Tanışın",
       "summary": "OpenAI Voyager, şirketlere ve araştırmacılara, uzun süredir devam eden sorunları çözmek ve daha önce imkansız sonuçlara ulaşmak için yapay zeka yeteneklerindeki bir sonraki büyük atılımlara erişim sağlayan yeni bir programdır.",
       "url": "https://openai.com/index/voyager",
       "image_url": null,
@@ -145,11 +165,11 @@
         "OpenAI",
         "Model"
       ],
-      "keywords": "OpenAI Voyager'a Giriş OpenAI Voyager, şirketlere ve araştırmacılara, uzun süredir devam eden sorunları çözmek ve daha önce imkansız sonuçlara ulaşmak için yapay zeka yeteneklerindeki bir sonraki büyük atılımlara erişim sağlayan yeni bir programdır. Introducing OpenAI Voyager OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. AI OpenAI Model",
+      "keywords": "OpenAI Voyager'la Tanışın OpenAI Voyager, şirketlere ve araştırmacılara, uzun süredir devam eden sorunları çözmek ve daha önce imkansız sonuçlara ulaşmak için yapay zeka yeteneklerindeki bir sonraki büyük atılımlara erişim sağlayan yeni bir programdır. Introducing OpenAI Voyager OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. AI OpenAI Model",
       "title_original": "Introducing OpenAI Voyager",
       "summary_original": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "published_display": "2026-12-21",
-      "id": "d908fa540c91"
+      "id": "e633127a40f0"
     },
     {
       "category": "ai",
@@ -194,67 +214,47 @@
     {
       "category": "ai",
       "category_label": "Yapay Zeka",
-      "title": "Avrupa'nın arama verileri paylaşma zorunluluğu neden kullanıcıların gizliliğini riske atıyor?",
-      "summary": "Makine Zekası",
-      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
-      "source": "Google Research Blog",
-      "published_at": "2026-12-18T22:05:00Z",
+      "title": "Daybreak'te GPT‑6.2 Siber ve siber kritik modellerle tanışın",
+      "summary": "Daybreak Red aracılığıyla erken erişime sahip, OpenAI'nin güvenlik açığı araştırması ve ikili tersine mühendislik için en yeni siber güvenlik modeli olan GPT-6.2 Cyber ​​ile tanışın.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "image_url": null,
+      "source": "OpenAI News",
+      "published_at": "2026-12-21T00:00:00Z",
       "tags": [
         "AI",
-        "Research",
-        "Google"
+        "OpenAI",
+        "Model"
       ],
-      "keywords": "Avrupa'nın arama verileri paylaşma zorunluluğu neden kullanıcıların gizliliğini riske atıyor? Makine Zekası Why Europe’s search data sharing mandate puts users’ privacy at risk Machine Intelligence AI Research Google",
-      "title_original": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-      "summary_original": "Machine Intelligence",
-      "published_display": "2026-12-18",
-      "id": "1b1eb3ce9f26"
+      "keywords": "Daybreak'te GPT‑6.2 Siber ve siber kritik modellerle tanışın Daybreak Red aracılığıyla erken erişime sahip, OpenAI'nin güvenlik açığı araştırması ve ikili tersine mühendislik için en yeni siber güvenlik modeli olan GPT-6.2 Cyber ​​ile tanışın. Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red. AI OpenAI Model",
+      "title_original": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary_original": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "published_display": "2026-12-21",
+      "id": "38d485db6113"
     },
     {
       "category": "ai",
       "category_label": "Yapay Zeka",
-      "title": "Gemini ile matematiksel kanıt keşfi",
-      "summary": "Algoritmalar ve Teori",
-      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
-      "source": "Google Research Blog",
-      "published_at": "2026-12-18T19:40:00Z",
+      "title": "Hebbia, GPT-6.3 ile %40 daha az adımda doğru cevaba ulaşıyor",
+      "summary": "GPT-6.3 Astra ile Hebbia, anlaşma ekiplerinin sayıları bir araya getirmeye daha az, bunların ne anlama geldiğini tartmaya daha fazla zaman ayırmasına yardımcı oluyor.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "image_url": null,
+      "source": "OpenAI News",
+      "published_at": "2026-12-21T00:00:00Z",
       "tags": [
         "AI",
-        "Research",
-        "Google"
+        "OpenAI",
+        "Model"
       ],
-      "keywords": "Gemini ile matematiksel kanıt keşfi Algoritmalar ve Teori Mathematical proof discovery with Gemini Algorithms & Theory AI Research Google",
-      "title_original": "Mathematical proof discovery with Gemini",
-      "summary_original": "Algorithms & Theory",
-      "published_display": "2026-12-18",
-      "id": "106648e78540"
-    },
-    {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "Darboğazın ötesinde: Model Uzmanı ile hızlı yapay zeka prototipleme",
-      "summary": "Sağlık ve Biyoloji",
-      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
-      "source": "Google Research Blog",
-      "published_at": "2026-12-18T16:53:57Z",
-      "tags": [
-        "AI",
-        "Research",
-        "Google"
-      ],
-      "keywords": "Darboğazın ötesinde: Model Uzmanı ile hızlı yapay zeka prototipleme Sağlık ve Biyoloji Beyond the bottleneck: Rapid AI prototyping with Model Specializer Health & Bioscience AI Research Google",
-      "title_original": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-      "summary_original": "Health & Bioscience",
-      "published_display": "2026-12-18",
-      "id": "fee37ead5fc5"
+      "keywords": "Hebbia, GPT-6.3 ile %40 daha az adımda doğru cevaba ulaşıyor GPT-6.3 Astra ile Hebbia, anlaşma ekiplerinin sayıları bir araya getirmeye daha az, bunların ne anlama geldiğini tartmaya daha fazla zaman ayırmasına yardımcı oluyor. Hebbia gets the right answer in 40% fewer steps with GPT-6.3 With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean. AI OpenAI Model",
+      "title_original": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary_original": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "published_display": "2026-12-21",
+      "id": "a8eaa4988c0f"
     },
     {
       "category": "robotik",
       "category_label": "Robotik",
-      "title": "Esnek Elektronik Montaj Genişledikçe İşbirliğine Dayalı Robot Silah Pazarı Talebi 2035'e Doğru Hızlanıyor - IndexBox",
+      "title": "Esnek Elektronik Montaj Genişledikçe İşbirlikçi Robot Silahları Pazar Talebi 2035'e Doğru Hızlanıyor - IndexBox",
       "summary": "Esnek Elektronik Düzeneği IndexBox'ı Genişledikçe İşbirlikçi Robot Silahları Pazar Talebi 2035'e Doğru Hızlanıyor",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNazBGQ05NVUhJY1Y3YVV1WUl3LTN4MTBlSXdpNXRaZEdBSGMydzQ4Z3gtRUZPTmhzaHg2ajJlb1gzWVpWQUdSeG5Rc2QxRHNFRGhiaUVaTEpYd2tkemhWVTIwTEdHZ3B4MXdCeFZWbUd6aEgyd3BfdzV2NmQ2MkY2WUNpNnM1SG9USklON25CaGM0Q29MQ05tX2VEdmFTMl9GNGNOeFZzOEUtN2h0NmxBZW1tTnY5NWV6cDhabmlZVUZlUW5oM0xXQ0liWkxUZw?oc=5",
       "image_url": null,
@@ -265,17 +265,17 @@
         "Automation",
         "Industry"
       ],
-      "keywords": "Esnek Elektronik Montaj Genişledikçe İşbirliğine Dayalı Robot Silah Pazarı Talebi 2035'e Doğru Hızlanıyor - IndexBox Esnek Elektronik Düzeneği IndexBox'ı Genişledikçe İşbirlikçi Robot Silahları Pazar Talebi 2035'e Doğru Hızlanıyor Collaborative Robot Arms Market Demand Accelerates Toward 2035 as Flexible Electronics Assembly Expands - IndexBox Collaborative Robot Arms Market Demand Accelerates Toward 2035 as Flexible Electronics Assembly Expands IndexBox Robotics Automation Industry",
+      "keywords": "Esnek Elektronik Montaj Genişledikçe İşbirlikçi Robot Silahları Pazar Talebi 2035'e Doğru Hızlanıyor - IndexBox Esnek Elektronik Düzeneği IndexBox'ı Genişledikçe İşbirlikçi Robot Silahları Pazar Talebi 2035'e Doğru Hızlanıyor Collaborative Robot Arms Market Demand Accelerates Toward 2035 as Flexible Electronics Assembly Expands - IndexBox Collaborative Robot Arms Market Demand Accelerates Toward 2035 as Flexible Electronics Assembly Expands IndexBox Robotics Automation Industry",
       "title_original": "Collaborative Robot Arms Market Demand Accelerates Toward 2035 as Flexible Electronics Assembly Expands - IndexBox",
       "summary_original": "Collaborative Robot Arms Market Demand Accelerates Toward 2035 as Flexible Electronics Assembly Expands IndexBox",
       "published_display": "2026-12-21",
-      "id": "9e7b4fe1e6b4"
+      "id": "c949759ccb3c"
     },
     {
       "category": "robotik",
       "category_label": "Robotik",
       "title": "Motionwell Automation, Singapur Endüstriyel Otomasyon Sektörü 2027 Raporunu Yayınladı - DagangNews",
-      "summary": "Motionwell Automation, Singapur Endüstriyel Otomasyon Sektörü 2027 Raporunu Yayınladı DagangNews",
+      "summary": "Motionwell Automation, Singapur Endüstriyel Otomasyon Endüstrisi Raporu 2027'yi Yayımladı DagangNews",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd3Y0T1RadXZwZmxWbHV2b0ltWmdkVUZXU3lGaDY1R2pSenRfMVFVSjZ5blllN0JlZVB2akhQZmFqVkh0UERHbE43WGdCWWNGaGFhOW01S2M4ZmJncmFRWGpxMHFYVm5XZzJBSzRaT1lrN2FfZGtwbV90RFMxNHVBazNpakNib3dwaDdqWENJU2NFNi1zN2NIY2s1aUpXclNMMzZBRlNRSDRqWkp1cFdXWEZTcGlLb0FUSGdwejdRMk4xWG1hVG5kLWl4ZlVVUQ?oc=5",
       "image_url": null,
       "source": "Google News Robotics",
@@ -285,7 +285,7 @@
         "Automation",
         "Industry"
       ],
-      "keywords": "Motionwell Automation, Singapur Endüstriyel Otomasyon Sektörü 2027 Raporunu Yayınladı - DagangNews Motionwell Automation, Singapur Endüstriyel Otomasyon Sektörü 2027 Raporunu Yayınladı DagangNews Motionwell Automation Publishes Singapore Industrial Automation Industry Report 2027 - DagangNews Motionwell Automation Publishes Singapore Industrial Automation Industry Report 2027 DagangNews Robotics Automation Industry",
+      "keywords": "Motionwell Automation, Singapur Endüstriyel Otomasyon Sektörü 2027 Raporunu Yayınladı - DagangNews Motionwell Automation, Singapur Endüstriyel Otomasyon Endüstrisi Raporu 2027'yi Yayımladı DagangNews Motionwell Automation Publishes Singapore Industrial Automation Industry Report 2027 - DagangNews Motionwell Automation Publishes Singapore Industrial Automation Industry Report 2027 DagangNews Robotics Automation Industry",
       "title_original": "Motionwell Automation Publishes Singapore Industrial Automation Industry Report 2027 - DagangNews",
       "summary_original": "Motionwell Automation Publishes Singapore Industrial Automation Industry Report 2027 DagangNews",
       "published_display": "2026-12-21",
@@ -434,7 +434,7 @@
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Eylül ayında web platformuna yeni",
+      "title": "Eylül ayında web platformunda yeni",
       "summary": "Eylül 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin.",
       "url": "https://web.dev/blog/web-platform-09-2026?hl=en",
       "image_url": null,
@@ -445,11 +445,11 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Eylül ayında web platformuna yeni Eylül 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in September Discover some of the interesting features that have landed in stable and beta web browsers during September 2026. Web Performance Frontend",
+      "keywords": "Eylül ayında web platformunda yeni Eylül 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in September Discover some of the interesting features that have landed in stable and beta web browsers during September 2026. Web Performance Frontend",
       "title_original": "New to the web platform in September",
       "summary_original": "Discover some of the interesting features that have landed in stable and beta web browsers during September 2026.",
       "published_display": "2026-10-02",
-      "id": "b39291f2c779"
+      "id": "5c34f3e54888"
     },
     {
       "category": "web",
@@ -575,7 +575,7 @@
       "category": "siber",
       "category_label": "Siber Guvenlik",
       "title": "Netis Sistemleri MW5360",
-      "summary": "CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, bir saldırganın aygıtın tam denetimini ele geçirmesine, rastgele komutlar yürütmesine veya bağlı sistemler için ağ bağlantısını kesmesine olanak verebilir. Neti'nin aşağıdaki sürümleri...",
+      "summary": "CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, bir saldırganın aygıtın tam denetimini ele geçirmesine, rastgele komutlar yürütmesine veya bağlı sistemler için ağ bağlantısını kesmesine olanak tanıyabilir. Neti'nin aşağıdaki sürümleri...",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
       "image_url": null,
       "source": "CISA Advisories",
@@ -585,7 +585,7 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "Netis Sistemleri MW5360 CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, bir saldırganın aygıtın tam denetimini ele geçirmesine, rastgele komutlar yürütmesine veya bağlı sistemler için ağ bağlantısını kesmesine olanak verebilir. Neti'nin aşağıdaki sürümleri... Netis Systems MW5360 View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Neti... CISA Advisory Threat",
+      "keywords": "Netis Sistemleri MW5360 CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, bir saldırganın aygıtın tam denetimini ele geçirmesine, rastgele komutlar yürütmesine veya bağlı sistemler için ağ bağlantısını kesmesine olanak tanıyabilir. Neti'nin aşağıdaki sürümleri... Netis Systems MW5360 View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Neti... CISA Advisory Threat",
       "title_original": "Netis Systems MW5360",
       "summary_original": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Neti...",
       "published_display": "2026-12-17",
@@ -595,7 +595,7 @@
       "category": "siber",
       "category_label": "Siber Guvenlik",
       "title": "Lantronix Inc.EDS5000",
-      "summary": "CSAF Özetini Görüntüle Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın, kök ayrıcalıklı hizmetin, saldırgan tarafından sağlanan içeriğe sahip öngörülebilir bir dosya oluşturmasına veya bu dosyanın üzerine yazmasına olanak verebilir. Aşağıdaki sürümler...",
+      "summary": "CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın, kök ayrıcalıklı hizmetin, saldırgan tarafından sağlanan içeriğe sahip öngörülebilir bir dosya oluşturmasına veya bu dosyanın üzerine yazmasına olanak verebilir. Aşağıdaki sürümler...",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
       "image_url": null,
       "source": "CISA Advisories",
@@ -605,7 +605,7 @@
         "Advisory",
         "Threat"
       ],
-      "keywords": "Lantronix Inc.EDS5000 CSAF Özetini Görüntüle Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın, kök ayrıcalıklı hizmetin, saldırgan tarafından sağlanan içeriğe sahip öngörülebilir bir dosya oluşturmasına veya bu dosyanın üzerine yazmasına olanak verebilir. Aşağıdaki sürümler... Lantronix Inc. EDS5000 View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of... CISA Advisory Threat",
+      "keywords": "Lantronix Inc.EDS5000 CSAF Özetini Görüntüleyin Bu güvenlik açığından başarıyla yararlanılması, kimliği doğrulanmamış bir saldırganın, kök ayrıcalıklı hizmetin, saldırgan tarafından sağlanan içeriğe sahip öngörülebilir bir dosya oluşturmasına veya bu dosyanın üzerine yazmasına olanak verebilir. Aşağıdaki sürümler... Lantronix Inc. EDS5000 View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of... CISA Advisory Threat",
       "title_original": "Lantronix Inc. EDS5000",
       "summary_original": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of...",
       "published_display": "2026-12-17",
@@ -614,22 +614,22 @@
     {
       "category": "kamera",
       "category_label": "Kamera Sistemleri",
-      "title": "Fabrika Gözetleme Kameraları Başlıca Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor - THE ELEC, Korea Electronics Industry Media",
+      "title": "Fabrika Gözetim Kameraları Başlıca Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor - THE ELEC, Korea Electronics Industry Media",
       "summary": "Fabrika Gözetleme Kameraları Büyük Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor THE ELEC, Kore Elektronik Endüstrisi Medyası",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EOE9tSDlnNHdSMk05LWpLRnhEdlBUbmhndF9TamtoY0Z1blpkb1RGLVg1YlZTcVRrZ18wYTk2bzVYTWc0QXNZdUhfSzNha3dGM3JvLWo5T1dlYmFHVExadUJ3dkxDb1k?oc=5",
       "image_url": null,
       "source": "Google News Camera Security",
-      "published_at": "2026-12-09T23:24:23Z",
+      "published_at": "2026-12-10T08:00:00Z",
       "tags": [
         "IP Camera",
         "Video",
         "Surveillance"
       ],
-      "keywords": "Fabrika Gözetleme Kameraları Başlıca Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor - THE ELEC, Korea Electronics Industry Media Fabrika Gözetleme Kameraları Büyük Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor THE ELEC, Kore Elektronik Endüstrisi Medyası Factory Surveillance Cameras Emerge as Major Cyberattack Targets - THE ELEC, Korea Electronics Industry Media Factory Surveillance Cameras Emerge as Major Cyberattack Targets THE ELEC, Korea Electronics Industry Media IP Camera Video Surveillance",
+      "keywords": "Fabrika Gözetim Kameraları Başlıca Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor - THE ELEC, Korea Electronics Industry Media Fabrika Gözetleme Kameraları Büyük Siber Saldırı Hedefleri Olarak Ortaya Çıkıyor THE ELEC, Kore Elektronik Endüstrisi Medyası Factory Surveillance Cameras Emerge as Major Cyberattack Targets - THE ELEC, Korea Electronics Industry Media Factory Surveillance Cameras Emerge as Major Cyberattack Targets THE ELEC, Korea Electronics Industry Media IP Camera Video Surveillance",
       "title_original": "Factory Surveillance Cameras Emerge as Major Cyberattack Targets - THE ELEC, Korea Electronics Industry Media",
       "summary_original": "Factory Surveillance Cameras Emerge as Major Cyberattack Targets THE ELEC, Korea Electronics Industry Media",
-      "published_display": "2026-12-09",
-      "id": "e116cdce28e1"
+      "published_display": "2026-12-10",
+      "id": "b24e5292ae33"
     },
     {
       "category": "kamera",
