@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T05:00:00Z",
+  "updated_at": "2026-12-28T16:00:00Z",
   "total_posts": 32,
   "category_counts": {
     "yazilim": 6,
@@ -11,6 +11,26 @@
     "kamera": 2
   },
   "posts": [
+    {
+      "category": "yazilim",
+      "category_label": "Yazilim Gelistirme",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DN...",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "image_url": null,
+      "source": "GitHub Blog",
+      "published_at": "2026-12-28T16:00:00Z",
+      "tags": [
+        "GitHub",
+        "Dev",
+        "Platform"
+      ],
+      "keywords": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DN... Re-architecting GitHub’s DNS: Building a simpler, more resilient stack When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DN... GitHub Dev Platform",
+      "title_original": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary_original": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DN...",
+      "published_display": "2026-12-28",
+      "id": "2256f5b96dae"
+    },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
@@ -112,24 +132,24 @@
       "id": "42385e1d399b"
     },
     {
-      "category": "yazilim",
-      "category_label": "Yazilim Gelistirme",
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and ot...",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "image_url": null,
-      "source": "GitHub Blog",
-      "published_at": "2026-12-17T23:34:10Z",
+      "category": "ai",
+      "category_label": "Yapay Zeka",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+      "source": "Google AI Blog",
+      "published_at": "2026-12-28T16:00:00Z",
       "tags": [
-        "GitHub",
-        "Dev",
-        "Platform"
+        "AI",
+        "Product",
+        "Google"
       ],
-      "keywords": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and ot... How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and ot... GitHub Dev Platform",
-      "title_original": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "summary_original": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and ot...",
-      "published_display": "2026-12-17",
-      "id": "c88b35b5fdc4"
+      "keywords": "6 ways to stick to your 2027 resolutions with Search See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027. 6 ways to stick to your 2027 resolutions with Search See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027. AI Product Google",
+      "title_original": "6 ways to stick to your 2027 resolutions with Search",
+      "summary_original": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "published_display": "2026-12-28",
+      "id": "eea90aba52cb"
     },
     {
       "category": "ai",
@@ -232,24 +252,24 @@
       "id": "a4964a737523"
     },
     {
-      "category": "ai",
-      "category_label": "Yapay Zeka",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "url": "https://openai.com/index/openai-safety-cases-update",
+      "category": "robotik",
+      "category_label": "Robotik",
+      "title": "Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations - Embedded Computing Design",
+      "summary": "Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations Embedded Computing Design",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNWXhpVlVKc011U0hNUnBBcHlUZGQ2NWZMWllyMjR1WE1uUDNuTlEtOXBQMW1HZXNlQ3VNak9aOE1lRnQ5TE9HQUdKcnQzTlh5Mk5YZGYtd0dVM3V0aFZhSzVpN2hBLU1NY2dHeVh4WEZMT2JuSi0wdjNKR01HczB0U0M0ajRwSXRjc055dDAtVHkzcTVnX0RWUmdyV1lRdXhJb1hVUVJ5Z2hXY3ZTNzhlQ1NMZl96UmRvYmJKbjRVNXNnajllQjJuWTNha25SYklxOVpnd1dCQXhGNmxjZ0lRdnpCU2MwcHpULUpocUZBUDk2NGZJUWhaR3gwZng2UklvQVdJeFBQQjNCNlFUY2dZdWpkZ0FNdVdzTmtvUEhIUko1YlVYR3ZEMFdIaw?oc=5",
       "image_url": null,
-      "source": "OpenAI News",
-      "published_at": "2026-12-22T12:00:00Z",
+      "source": "Google News Robotics",
+      "published_at": "2026-12-28T15:07:39Z",
       "tags": [
-        "AI",
-        "OpenAI",
-        "Model"
+        "Robotics",
+        "Automation",
+        "Industry"
       ],
-      "keywords": "An update on OpenAI’s approach to safety cases OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring. An update on OpenAI’s approach to safety cases OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring. AI OpenAI Model",
-      "title_original": "An update on OpenAI’s approach to safety cases",
-      "summary_original": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "published_display": "2026-12-22",
-      "id": "8eee84441c18"
+      "keywords": "Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations - Embedded Computing Design Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations Embedded Computing Design Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations - Embedded Computing Design Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations Embedded Computing Design Robotics Automation Industry",
+      "title_original": "Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations - Embedded Computing Design",
+      "summary_original": "Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations Embedded Computing Design",
+      "published_display": "2026-12-28",
+      "id": "88f3ac322da1"
     },
     {
       "category": "robotik",
@@ -290,26 +310,6 @@
       "summary_original": "Top Article 2026 - Robot-Driven Manufacturing Enables \"Lights-Out\" Production Robotics Tomorrow",
       "published_display": "2026-12-23",
       "id": "b58b16f9a7b8"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation - Business Wire",
-      "summary": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORUh3ZXdoSVV1XzVIbTFpYnRvSFEtdUJLUmU0eVh6VE93M1lJSGhVb2dLYnI1Z01OcnlWT0JGZ2NlQU9aWTVVUFJlamJoYzRTMWsta251eDlZaWlDOGpaaXV3SUdVRmpLMzduOUd0Z29RS3Fkcy1mQi0tNUdwYTJiZmd5NFFzOC1TODdwTDVzN1RhaUQxX2hQY1J2cHVfcE9xNXF3bWs0X3VmMkdJM3pqMEo3TEFrb2FoWWxpR296TzVJN2R0MlR3dWcwcWJCbnFoOUtvcm5BTlFYRWhOdG50VVQ4ak8zOVVQbzRqdjRHV2oySTZQeGV6TVJn?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-22T13:46:00Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation - Business Wire Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation Business Wire Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation - Business Wire Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation Business Wire Robotics Automation Industry",
-      "title_original": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation - Business Wire",
-      "summary_original": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation Business Wire",
-      "published_display": "2026-12-22",
-      "id": "347327591cf9"
     },
     {
       "category": "robotik",
@@ -494,6 +494,26 @@
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA10...",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "image_url": null,
+      "source": "CISA Advisories",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "CISA",
+        "Advisory",
+        "Threat"
+      ],
+      "keywords": "CISA Adds Three Known Exploited Vulnerabilities to Catalog CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA10... CISA Adds Three Known Exploited Vulnerabilities to Catalog CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA10... CISA Advisory Threat",
+      "title_original": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary_original": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA10...",
+      "published_display": "2026-12-28",
+      "id": "2739c9167a6f"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -590,26 +610,6 @@
       "summary_original": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
       "published_display": "2026-12-21",
       "id": "33131c52e82e"
-    },
-    {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command I...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "image_url": null,
-      "source": "CISA Advisories",
-      "published_at": "2026-12-18T12:00:00Z",
-      "tags": [
-        "CISA",
-        "Advisory",
-        "Threat"
-      ],
-      "keywords": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command I... CISA Adds 10 Known Exploited Vulnerabilities to Catalog CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command I... CISA Advisory Threat",
-      "title_original": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "summary_original": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command I...",
-      "published_display": "2026-12-18",
-      "id": "1bef040d3b65"
     },
     {
       "category": "kamera",
