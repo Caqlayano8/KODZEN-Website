@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T16:00:00Z",
+  "updated_at": "2026-12-30T16:00:00Z",
   "total_posts": 36,
   "category_counts": {
     "yazilim": 6,
@@ -11,6 +11,26 @@
     "kamera": 6
   },
   "posts": [
+    {
+      "category": "yazilim",
+      "category_label": "Yazilim Gelistirme",
+      "title": "Kodlama aracıları, otomasyon ve Git: 2026'nın en popüler blog gönderileri",
+      "summary": "GitHub Blog okuyucularının aracılarla birlikte çalışmak ve yoğun işleri otomatikleştirmek için başvurduğu hikayeleri yeniden ziyaret edin. Kodlama aracıları, otomasyon ve Git yazısı: 2026'nın en iyi blog gönderileri ilk olarak The GitHub Blog'da göründü.",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "image_url": null,
+      "source": "GitHub Blog",
+      "published_at": "2026-12-30T16:00:00Z",
+      "tags": [
+        "GitHub",
+        "Dev",
+        "Platform"
+      ],
+      "keywords": "Kodlama aracıları, otomasyon ve Git: 2026'nın en popüler blog gönderileri GitHub Blog okuyucularının aracılarla birlikte çalışmak ve yoğun işleri otomatikleştirmek için başvurduğu hikayeleri yeniden ziyaret edin. Kodlama aracıları, otomasyon ve Git yazısı: 2026'nın en iyi blog gönderileri ilk olarak The GitHub Blog'da göründü. Coding agents, automation, and Git under the hood: Top blog posts of 2026 Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog . GitHub Dev Platform",
+      "title_original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "summary_original": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "published_display": "2026-12-30",
+      "id": "e14afb38f241"
+    },
     {
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
@@ -110,26 +130,6 @@
       "summary_original": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
       "published_display": "2026-12-21",
       "id": "b4a6eb98f232"
-    },
-    {
-      "category": "yazilim",
-      "category_label": "Yazilim Gelistirme",
-      "title": "Bunlar GitHub çalışanlarının her gün kullandığı Yardımcı Pilot becerileridir",
-      "summary": "Beş GitHub çalışanı nasıl çalıştıklarını, neyi otomatikleştirdiklerini ve kendi becerilerinizi nasıl geliştirebileceğinizi paylaşıyor. Bunlar GitHub çalışanlarının her gün kullandığı Yardımcı Pilot becerileridir yazısı ilk olarak GitHub Blogunda göründü.",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-      "image_url": null,
-      "source": "GitHub Blog",
-      "published_at": "2026-12-21T16:00:00Z",
-      "tags": [
-        "GitHub",
-        "Dev",
-        "Platform"
-      ],
-      "keywords": "Bunlar GitHub çalışanlarının her gün kullandığı Yardımcı Pilot becerileridir Beş GitHub çalışanı nasıl çalıştıklarını, neyi otomatikleştirdiklerini ve kendi becerilerinizi nasıl geliştirebileceğinizi paylaşıyor. Bunlar GitHub çalışanlarının her gün kullandığı Yardımcı Pilot becerileridir yazısı ilk olarak GitHub Blogunda göründü. These are the Copilot skills GitHub employees use every day Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog . GitHub Dev Platform",
-      "title_original": "These are the Copilot skills GitHub employees use every day",
-      "summary_original": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
-      "published_display": "2026-12-21",
-      "id": "b096c867974b"
     },
     {
       "category": "ai",
@@ -494,6 +494,26 @@
     {
       "category": "siber",
       "category_label": "Siber Guvenlik",
+      "title": "CISA Kataloğa Bilinen Sekiz İstismara Uğrayan Güvenlik Açığı Ekliyor",
+      "summary": "CISA, aktif istismar kanıtlarına dayanarak Bilinen Suistimal Edilen Güvenlik Açıkları (KEV) Kataloğuna sekiz yeni güvenlik açığı ekledi. CVE-2026-13403 Trellix HX Konsolunda Sunucu Tarafı İstek Sahteciliği Güvenlik Açığı CVE-2026-94182 PaperCut...",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "image_url": null,
+      "source": "CISA Advisories",
+      "published_at": "2026-12-30T12:00:00Z",
+      "tags": [
+        "CISA",
+        "Advisory",
+        "Threat"
+      ],
+      "keywords": "CISA Kataloğa Bilinen Sekiz İstismara Uğrayan Güvenlik Açığı Ekliyor CISA, aktif istismar kanıtlarına dayanarak Bilinen Suistimal Edilen Güvenlik Açıkları (KEV) Kataloğuna sekiz yeni güvenlik açığı ekledi. CVE-2026-13403 Trellix HX Konsolunda Sunucu Tarafı İstek Sahteciliği Güvenlik Açığı CVE-2026-94182 PaperCut... CISA Adds Eight Known Exploited Vulnerabilities to Catalog CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut... CISA Advisory Threat",
+      "title_original": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "summary_original": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut...",
+      "published_display": "2026-12-30",
+      "id": "c85299e5303b"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
       "title": "CISA, Kataloğa Bilinen Dört İstismara Uğrayan Güvenlik Açığı Ekliyor",
       "summary": "CISA, aktif istismar kanıtlarına dayanarak Bilinen Suistimal Edilen Güvenlik Açıkları (KEV) Kataloğuna dört yeni güvenlik açığı ekledi. CVE-2020-15175 Dış Tarafların Erişebildiği Teclib GLPI Dosyaları veya Dizinleri Güvenlik Açığı CVE-202...",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -590,26 +610,6 @@
       "summary_original": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
       "published_display": "2026-12-22",
       "id": "779ee36f7847"
-    },
-    {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "CISA, Kataloğa Bilinen İki İstismara Uğrayan Güvenlik Açığı Ekliyor",
-      "summary": "CISA, aktif istismar kanıtlarına dayanarak Bilinen Suistimal Edilen Güvenlik Açıkları (KEV) Kataloğuna iki yeni güvenlik açığı ekledi. CVE-2026-138442 ServiceNow AI Platformunda Güvenli Olmayan Yansıma Güvenlik Açığı CVE-2026-145459 Apple iOS ve...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "image_url": null,
-      "source": "CISA Advisories",
-      "published_at": "2026-12-22T12:00:00Z",
-      "tags": [
-        "CISA",
-        "Advisory",
-        "Threat"
-      ],
-      "keywords": "CISA, Kataloğa Bilinen İki İstismara Uğrayan Güvenlik Açığı Ekliyor CISA, aktif istismar kanıtlarına dayanarak Bilinen Suistimal Edilen Güvenlik Açıkları (KEV) Kataloğuna iki yeni güvenlik açığı ekledi. CVE-2026-138442 ServiceNow AI Platformunda Güvenli Olmayan Yansıma Güvenlik Açığı CVE-2026-145459 Apple iOS ve... CISA Adds Two Known Exploited Vulnerabilities to Catalog CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and... CISA Advisory Threat",
-      "title_original": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "summary_original": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and...",
-      "published_display": "2026-12-22",
-      "id": "a970cc138809"
     },
     {
       "category": "kamera",
