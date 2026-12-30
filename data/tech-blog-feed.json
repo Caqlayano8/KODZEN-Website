@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-29T16:00:00Z",
-  "total_posts": 32,
+  "total_posts": 26,
   "category_counts": {
     "yazilim": 6,
     "ai": 6,
-    "robotik": 6,
+    "robotik": 0,
     "web": 6,
     "siber": 6,
     "kamera": 2
@@ -15,7 +15,7 @@
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
       "title": "Niels Provos bcrypt, honeypot'lar, yapay zeka ajanları ve işlerin nasıl ters gittiğini hayal etme üzerine",
-      "summary": "Bcrypt'in ortak yaratıcısı, Kanada'da kripto kodu yazma, hackathonun doğuşu iddiası, Google Güvenli Tarama, yapay zeka aracılarının güvenliğinin sağlanması, siber güvenlik EDM ve sahtekarlık hakkında konuşuyor. Niels Provos'un bcrypt, honeypot'lar, yapay zeka ajanları hakkındaki gönderisi ve...",
+      "summary": "Bcrypt'in ortak yaratıcısı, Kanada'da kripto kodu yazma, hackathonun doğuşu iddiası, Google Güvenli Tarama, yapay zeka aracılarının güvenliğinin sağlanması, siber güvenlik EDM ve sahtekarlık hakkında konuşuyor. Niels Provos'un bcrypt, honeypot'lar, AI ajanları ve...",
       "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -25,7 +25,7 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "Niels Provos bcrypt, honeypot'lar, yapay zeka ajanları ve işlerin nasıl ters gittiğini hayal etme üzerine Bcrypt'in ortak yaratıcısı, Kanada'da kripto kodu yazma, hackathonun doğuşu iddiası, Google Güvenli Tarama, yapay zeka aracılarının güvenliğinin sağlanması, siber güvenlik EDM ve sahtekarlık hakkında konuşuyor. Niels Provos'un bcrypt, honeypot'lar, yapay zeka ajanları hakkındaki gönderisi ve... Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, an... GitHub Dev Platform",
+      "keywords": "Niels Provos bcrypt, honeypot'lar, yapay zeka ajanları ve işlerin nasıl ters gittiğini hayal etme üzerine Bcrypt'in ortak yaratıcısı, Kanada'da kripto kodu yazma, hackathonun doğuşu iddiası, Google Güvenli Tarama, yapay zeka aracılarının güvenliğinin sağlanması, siber güvenlik EDM ve sahtekarlık hakkında konuşuyor. Niels Provos'un bcrypt, honeypot'lar, AI ajanları ve... Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, an... GitHub Dev Platform",
       "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "summary_original": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, an...",
       "published_display": "2026-12-29",
@@ -95,7 +95,7 @@
       "category": "yazilim",
       "category_label": "Yazilim Gelistirme",
       "title": "Git 2.98'den öne çıkanlar",
-      "summary": "Git 2.98, proje Git 3.0'a hazırlanırken, büyük depolara gönderimleri hızlandırır ve alternatifler aracılığıyla nesneleri paylaşan depoların performansını artırır. Git 2.98'den Öne Çıkanlar yazısı ilk olarak GitHub Blogunda göründü.",
+      "summary": "Git 2.98, büyük depolara yapılan gönderimleri hızlandırır ve alternatifler aracılığıyla nesneleri paylaşan depoların performansını artırırken proje Git 3.0'a hazırlanır. Git 2.98'den Öne Çıkanlar yazısı ilk olarak GitHub Blogunda göründü.",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
       "image_url": null,
       "source": "GitHub Blog",
@@ -105,7 +105,7 @@
         "Dev",
         "Platform"
       ],
-      "keywords": "Git 2.98'den öne çıkanlar Git 2.98, proje Git 3.0'a hazırlanırken, büyük depolara gönderimleri hızlandırır ve alternatifler aracılığıyla nesneleri paylaşan depoların performansını artırır. Git 2.98'den Öne Çıkanlar yazısı ilk olarak GitHub Blogunda göründü. Highlights from Git 2.98 Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog . GitHub Dev Platform",
+      "keywords": "Git 2.98'den öne çıkanlar Git 2.98, büyük depolara yapılan gönderimleri hızlandırır ve alternatifler aracılığıyla nesneleri paylaşan depoların performansını artırırken proje Git 3.0'a hazırlanır. Git 2.98'den Öne Çıkanlar yazısı ilk olarak GitHub Blogunda göründü. Highlights from Git 2.98 Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog . GitHub Dev Platform",
       "title_original": "Highlights from Git 2.98",
       "summary_original": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
       "published_display": "2026-12-21",
@@ -252,126 +252,6 @@
       "id": "7852196904de"
     },
     {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Patil Automation, Rs 8,08 crore robotik otomasyon siparişini aldı - Manufacturing Today India",
-      "summary": "Patil Automation, 8,08 Rs crore robotik otomasyon siparişi aldı Manufacturing Today Hindistan",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FNkxrSHlrNkhxX3NpUGJJOC1UUFZ3LS1rSWd0REYwN0tWd2xrcldHMGNYV0NGendFYnA2elBSZGhlbGVPby1GcFg4cDE3ZWlKd1dSUjE2ZE5PLW01X0s3Sl9XTFcxQUVhSUNEczRGclktOGpBZmRYUW9mbjc?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-29T11:35:18Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Patil Automation, Rs 8,08 crore robotik otomasyon siparişini aldı - Manufacturing Today India Patil Automation, 8,08 Rs crore robotik otomasyon siparişi aldı Manufacturing Today Hindistan Patil Automation secures Rs 8.08 crore robotic automation order - Manufacturing Today India Patil Automation secures Rs 8.08 crore robotic automation order Manufacturing Today India Robotics Automation Industry",
-      "title_original": "Patil Automation secures Rs 8.08 crore robotic automation order - Manufacturing Today India",
-      "summary_original": "Patil Automation secures Rs 8.08 crore robotic automation order Manufacturing Today India",
-      "published_display": "2026-12-29",
-      "id": "69cd7ea32ac1"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Endüstriyel Perspektifler: Robotik Otomasyonun Potansiyelinin Farkına Varmak | Bölüm 2: Mühendislik Zorlukları ve Platformla İlgili Hususlar - Gömülü Bilgi İşlem Tasarımı",
-      "summary": "Endüstriyel Perspektifler: Robotik Otomasyonun Potansiyelinin Farkına Varmak | Bölüm 2: Mühendislik Zorlukları ve Platformla İlgili Hususlar Gömülü Bilgi İşlem Tasarımı",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNWXhpVlVKc011U0hNUnBBcHlUZGQ2NWZMWllyMjR1WE1uUDNuTlEtOXBQMW1HZXNlQ3VNak9aOE1lRnQ5TE9HQUdKcnQzTlh5Mk5YZGYtd0dVM3V0aFZhSzVpN2hBLU1NY2dHeVh4WEZMT2JuSi0wdjNKR01HczB0U0M0ajRwSXRjc055dDAtVHkzcTVnX0RWUmdyV1lRdXhJb1hVUVJ5Z2hXY3ZTNzhlQ1NMZl96UmRvYmJKbjRVNXNnajllQjJuWTNha25SYklxOVpnd1dCQXhGNmxjZ0lRdnpCU2MwcHpULUpocUZBUDk2NGZJUWhaR3gwZng2UklvQVdJeFBQQjNCNlFUY2dZdWpkZ0FNdVdzTmtvUEhIUko1YlVYR3ZEMFdIaw?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-28T15:07:39Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Endüstriyel Perspektifler: Robotik Otomasyonun Potansiyelinin Farkına Varmak | Bölüm 2: Mühendislik Zorlukları ve Platformla İlgili Hususlar - Gömülü Bilgi İşlem Tasarımı Endüstriyel Perspektifler: Robotik Otomasyonun Potansiyelinin Farkına Varmak | Bölüm 2: Mühendislik Zorlukları ve Platformla İlgili Hususlar Gömülü Bilgi İşlem Tasarımı Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations - Embedded Computing Design Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations Embedded Computing Design Robotics Automation Industry",
-      "title_original": "Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations - Embedded Computing Design",
-      "summary_original": "Industrial Perspectives: Realizing the Potential of Robotic Automation | Episode 2: Engineering Challenges and Platform Considerations Embedded Computing Design",
-      "published_display": "2026-12-28",
-      "id": "f8331f3d8cfb"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Ana Makale 2026 - Robot Güdümlü Üretim \"Işıklar Kapalı\" Üretimi Sağlıyor - Robotik Yarın",
-      "summary": "Ana Makale 2026 - Robot Güdümlü Üretim, Yarın \"Işıklar Kapalı\" Üretim Robotlarına Olanak Sağlıyor",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOd3BPM0ZTbUtoSGpWWFVOWHJFYWk0cEFmdzg4ZXhmb00xaGx0MDRaT0lMR1ZhS2pRNS1ReGxGUzVBQ0VxZ0tkeG1FdjhXSEdsV00xZ2t5ZnFkU01hSWktVTRlUUZ0TndCVDRjaE9vS2Q5eVNIdVdLREN3aG90NUw5SVU1eGU0Q05RX09EeUUxdHhXcXp3c0ZOWVU5dDN2MHI0cmdSUlNvVnd6RWNubHJISzZmUXpQTmJCVEUwMnBUSGFUZ0RGYlA0?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-23T13:30:09Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Ana Makale 2026 - Robot Güdümlü Üretim \"Işıklar Kapalı\" Üretimi Sağlıyor - Robotik Yarın Ana Makale 2026 - Robot Güdümlü Üretim, Yarın \"Işıklar Kapalı\" Üretim Robotlarına Olanak Sağlıyor Top Article 2026 - Robot-Driven Manufacturing Enables \"Lights-Out\" Production - Robotics Tomorrow Top Article 2026 - Robot-Driven Manufacturing Enables \"Lights-Out\" Production Robotics Tomorrow Robotics Automation Industry",
-      "title_original": "Top Article 2026 - Robot-Driven Manufacturing Enables \"Lights-Out\" Production - Robotics Tomorrow",
-      "summary_original": "Top Article 2026 - Robot-Driven Manufacturing Enables \"Lights-Out\" Production Robotics Tomorrow",
-      "published_display": "2026-12-23",
-      "id": "0db89e6eb1c2"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Motionwell Automation, Singapur Endüstriyel Otomasyon Endüstrisi Raporu 2027'yi Yayımladı - Otobüs Raporu",
-      "summary": "Motionwell Automation, Singapur Endüstriyel Otomasyon Endüstrisi Raporu 2027 Otobüs Raporunu Yayınladı",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNay1DRUwxLU5yZEIwQ2NQNzZvdk1SUXZSNFc1UHE1OWxST0RZV3VXdkJJWDlRejRBYTlhb0VyV1R4cUZrMDctb0M5ejhybWJnOHM0N2hLWEduWjVIaDJOVEpWaWRFaUs0emh5YVU5aV92c2stRmhiQmJBcVNlbnE1cWVmZll1NDVYNld0aGtOcjY3cFdxWGlxZllFSzZMQ0k2NGN4NFd1TkFRa0ZRRTdOMDJIVGlmZkN5OXpIOXc1cXVYaXFFLWlVVWNaOVFwTThmblE?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-21T02:00:00Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Motionwell Automation, Singapur Endüstriyel Otomasyon Endüstrisi Raporu 2027'yi Yayımladı - Otobüs Raporu Motionwell Automation, Singapur Endüstriyel Otomasyon Endüstrisi Raporu 2027 Otobüs Raporunu Yayınladı Motionwell Automation Publishes Singapore Industrial Automation Industry Report 2027 - 巴士的報 Motionwell Automation Publishes Singapore Industrial Automation Industry Report 2027 巴士的報 Robotics Automation Industry",
-      "title_original": "Motionwell Automation Publishes Singapore Industrial Automation Industry Report 2027 - 巴士的報",
-      "summary_original": "Motionwell Automation Publishes Singapore Industrial Automation Industry Report 2027 巴士的報",
-      "published_display": "2026-12-21",
-      "id": "93dd4dddc406"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor - Yahoo Finance",
-      "summary": "PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWhaT09TbFRweUVnNms0dEtPLUJfZzBLVEI0RktuTWxEOG1GRGFaMjZfNXo3TnZBWVNIcDgyUzdvT1V4VjFZQlE5V3lpQXNxSVpQMmxjZnZNU3hkUUNXQmV4U1ZrVFU5UXVBdXU4VGRHbENwbU5PT21INGpyZThORlRCaWFFcEZoVmNJYmhPOTBsLVVXLVlhaXp4Q1RPbWRXXzByOGZJYUpvUVU5Vjh1TGZaVVIzQQ?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-15T08:00:00Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor - Yahoo Finance PIA Automation, Alman Endüstri Etkinliğinde İnsansı Robotların Endüstriyel Uygulamalarını Gösteriyor Yahoo Finance PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event Yahoo Finance Robotics Automation Industry",
-      "title_original": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance",
-      "summary_original": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event Yahoo Finance",
-      "published_display": "2026-12-15",
-      "id": "efc00a8653c5"
-    },
-    {
-      "category": "robotik",
-      "category_label": "Robotik",
-      "title": "Başkanlık Raporu Yazan: Jane Heffner - IFR Uluslararası Robotik Federasyonu",
-      "summary": "Başkanlık Raporu, Jane Heffner IFR Uluslararası Robotik Federasyonu",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcjRwRFRQLUI2cGtTR3VFTnkzeENXNUYtSGxvcjVzSWNma2ctNnRPeVRQT2hxZXY0U2ZoUkk4bW91bl9CWV84cEdCdFUtWUhXN1BtSW5yT3hidzV5QmV4b2k4RDRzQVVTeVlCU2NDbVpsS3YzeWFESllyVUNpVDRfLU5YVzM0OGM?oc=5",
-      "image_url": null,
-      "source": "Google News Robotics",
-      "published_at": "2026-12-15T08:00:00Z",
-      "tags": [
-        "Robotics",
-        "Automation",
-        "Industry"
-      ],
-      "keywords": "Başkanlık Raporu Yazan: Jane Heffner - IFR Uluslararası Robotik Federasyonu Başkanlık Raporu, Jane Heffner IFR Uluslararası Robotik Federasyonu President’s Report by Jane Heffner - IFR International Federation of Robotics President’s Report by Jane Heffner IFR International Federation of Robotics Robotics Automation Industry",
-      "title_original": "President’s Report by Jane Heffner - IFR International Federation of Robotics",
-      "summary_original": "President’s Report by Jane Heffner IFR International Federation of Robotics",
-      "published_display": "2026-12-15",
-      "id": "c0eedd814540"
-    },
-    {
       "category": "web",
       "category_label": "Web Tasarimi",
       "title": "Kasım ayında web platformuna yeni",
@@ -394,7 +274,7 @@
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Ekim ayında web platformundaki yenilikler",
+      "title": "Ekim ayında web platformuna yeni",
       "summary": "Ekim 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin.",
       "url": "https://web.dev/blog/web-platform-10-2026?hl=en",
       "image_url": null,
@@ -405,17 +285,17 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Ekim ayında web platformundaki yenilikler Ekim 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in October Discover some of the interesting features that have landed in stable and beta web browsers during October 2026. Web Performance Frontend",
+      "keywords": "Ekim ayında web platformuna yeni Ekim 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in October Discover some of the interesting features that have landed in stable and beta web browsers during October 2026. Web Performance Frontend",
       "title_original": "New to the web platform in October",
       "summary_original": "Discover some of the interesting features that have landed in stable and beta web browsers during October 2026.",
       "published_display": "2026-11-02",
-      "id": "cd7131cda1f3"
+      "id": "d1499d330dc3"
     },
     {
       "category": "web",
       "category_label": "Web Tasarimi",
       "title": "Deneysel yazılım navigasyonu ölçümleri artık CrUX'ta mevcut",
-      "summary": "CrUX'taki yeni deneysel yazılımla gezinme ölçümleri ve bunların Core Web Vital ölçümlerinizi nasıl etkileyeceği hakkında bilgi edinin.",
+      "summary": "CrUX'taki yeni deneysel sanal gezinme ölçümleri ve bunların Core Web Vital ölçümlerinizi nasıl etkileyeceği hakkında bilgi edinin.",
       "url": "https://web.dev/blog/crux-experimental-soft-navs?hl=en",
       "image_url": null,
       "source": "web.dev",
@@ -425,7 +305,7 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Deneysel yazılım navigasyonu ölçümleri artık CrUX'ta mevcut CrUX'taki yeni deneysel yazılımla gezinme ölçümleri ve bunların Core Web Vital ölçümlerinizi nasıl etkileyeceği hakkında bilgi edinin. Experimental soft navigation metrics now available in CrUX Learn about the new experimental soft navigation metrics in CrUX and how they will impact your Core Web Vital metrics. Web Performance Frontend",
+      "keywords": "Deneysel yazılım navigasyonu ölçümleri artık CrUX'ta mevcut CrUX'taki yeni deneysel sanal gezinme ölçümleri ve bunların Core Web Vital ölçümlerinizi nasıl etkileyeceği hakkında bilgi edinin. Experimental soft navigation metrics now available in CrUX Learn about the new experimental soft navigation metrics in CrUX and how they will impact your Core Web Vital metrics. Web Performance Frontend",
       "title_original": "Experimental soft navigation metrics now available in CrUX",
       "summary_original": "Learn about the new experimental soft navigation metrics in CrUX and how they will impact your Core Web Vital metrics.",
       "published_display": "2026-10-13",
@@ -434,7 +314,7 @@
     {
       "category": "web",
       "category_label": "Web Tasarimi",
-      "title": "Eylül ayında web platformunda yeni",
+      "title": "Eylül ayında web platformuna yeni",
       "summary": "Eylül 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin.",
       "url": "https://web.dev/blog/web-platform-09-2026?hl=en",
       "image_url": null,
@@ -445,11 +325,11 @@
         "Performance",
         "Frontend"
       ],
-      "keywords": "Eylül ayında web platformunda yeni Eylül 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in September Discover some of the interesting features that have landed in stable and beta web browsers during September 2026. Web Performance Frontend",
+      "keywords": "Eylül ayında web platformuna yeni Eylül 2026'da kararlı ve beta web tarayıcılarına sunulan ilginç özelliklerden bazılarını keşfedin. New to the web platform in September Discover some of the interesting features that have landed in stable and beta web browsers during September 2026. Web Performance Frontend",
       "title_original": "New to the web platform in September",
       "summary_original": "Discover some of the interesting features that have landed in stable and beta web browsers during September 2026.",
       "published_display": "2026-10-02",
-      "id": "5c34f3e54888"
+      "id": "b39291f2c779"
     },
     {
       "category": "web",
@@ -490,6 +370,26 @@
       "summary_original": "Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose.",
       "published_display": "2026-09-18",
       "id": "b0fc1fea72f2"
+    },
+    {
+      "category": "siber",
+      "category_label": "Siber Guvenlik",
+      "title": "CISA, Kataloğa Bilinen Dört İstismara Uğrayan Güvenlik Açığı Ekliyor",
+      "summary": "CISA, aktif istismar kanıtlarına dayanarak Bilinen Suistimal Edilen Güvenlik Açıkları (KEV) Kataloğuna dört yeni güvenlik açığı ekledi. CVE-2020-15175 Dış Tarafların Erişebildiği Teclib GLPI Dosyaları veya Dizinleri Güvenlik Açığı CVE-202...",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "image_url": null,
+      "source": "CISA Advisories",
+      "published_at": "2026-12-29T12:00:00Z",
+      "tags": [
+        "CISA",
+        "Advisory",
+        "Threat"
+      ],
+      "keywords": "CISA, Kataloğa Bilinen Dört İstismara Uğrayan Güvenlik Açığı Ekliyor CISA, aktif istismar kanıtlarına dayanarak Bilinen Suistimal Edilen Güvenlik Açıkları (KEV) Kataloğuna dört yeni güvenlik açığı ekledi. CVE-2020-15175 Dış Tarafların Erişebildiği Teclib GLPI Dosyaları veya Dizinleri Güvenlik Açığı CVE-202... CISA Adds Four Known Exploited Vulnerabilities to Catalog CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-202... CISA Advisory Threat",
+      "title_original": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary_original": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-202...",
+      "published_display": "2026-12-29",
+      "id": "a34f556f6c62"
     },
     {
       "category": "siber",
@@ -555,7 +455,7 @@
       "category": "siber",
       "category_label": "Siber Guvenlik",
       "title": "Ön saflardan alınan dersler: Yapay zeka destekli siber saldırılara karşı savunma",
-      "summary": "Saldırganların üretim dışı sitelere, API'lere ve çalıntı belirteçlere karşı aracı çerçeveler kullanması nedeniyle olay müdahale çağrıları 1 Aralık'tan bu yana %3.000 arttı. İşte bu saldırıların nasıl ortaya çıktığı ve bunların nasıl engelleneceği.",
+      "summary": "Saldırganların üretim dışı sitelere, API'lere ve çalınan belirteçlere karşı aracı çerçeveler kullanması nedeniyle olay müdahale çağrıları 1 Aralık'tan bu yana %3.000 arttı. İşte bu saldırıların nasıl ortaya çıktığı ve bunların nasıl engelleneceği.",
       "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
       "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE61HY3EWQ0STG87FT6KC.png",
       "source": "Cloudflare Security",
@@ -565,7 +465,7 @@
         "Security",
         "Web"
       ],
-      "keywords": "Ön saflardan alınan dersler: Yapay zeka destekli siber saldırılara karşı savunma Saldırganların üretim dışı sitelere, API'lere ve çalıntı belirteçlere karşı aracı çerçeveler kullanması nedeniyle olay müdahale çağrıları 1 Aralık'tan bu yana %3.000 arttı. İşte bu saldırıların nasıl ortaya çıktığı ve bunların nasıl engelleneceği. Lessons from the front lines: Defending against AI-powered cyber attacks Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them. Cloudflare Security Web",
+      "keywords": "Ön saflardan alınan dersler: Yapay zeka destekli siber saldırılara karşı savunma Saldırganların üretim dışı sitelere, API'lere ve çalınan belirteçlere karşı aracı çerçeveler kullanması nedeniyle olay müdahale çağrıları 1 Aralık'tan bu yana %3.000 arttı. İşte bu saldırıların nasıl ortaya çıktığı ve bunların nasıl engelleneceği. Lessons from the front lines: Defending against AI-powered cyber attacks Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them. Cloudflare Security Web",
       "title_original": "Lessons from the front lines: Defending against AI-powered cyber attacks",
       "summary_original": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
       "published_display": "2026-12-22",
@@ -592,29 +492,9 @@
       "id": "a970cc138809"
     },
     {
-      "category": "siber",
-      "category_label": "Siber Guvenlik",
-      "title": "Küresel oran sınırlamasıyla tanışın",
-      "summary": "Cloudflare'in yeni küresel hız sınırlaması, kaynak sunucuları yüksek düzeyde dağıtılmış saldırılara karşı korur. Performanstan ödün vermeden uç ağımızdaki sayaçları senkronize etmek için katmanlı, push tabanlı bir çoğaltma sistemini nasıl oluşturduğumuzu öğrenin.",
-      "url": "https://blog.cloudflare.com/global-rate-limiting/",
-      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPWYA9WAV7ZK7EX43MSGN.png",
-      "source": "Cloudflare Security",
-      "published_at": "2026-12-21T14:00:00Z",
-      "tags": [
-        "Cloudflare",
-        "Security",
-        "Web"
-      ],
-      "keywords": "Küresel oran sınırlamasıyla tanışın Cloudflare'in yeni küresel hız sınırlaması, kaynak sunucuları yüksek düzeyde dağıtılmış saldırılara karşı korur. Performanstan ödün vermeden uç ağımızdaki sayaçları senkronize etmek için katmanlı, push tabanlı bir çoğaltma sistemini nasıl oluşturduğumuzu öğrenin. Introducing global rate limiting Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance. Cloudflare Security Web",
-      "title_original": "Introducing global rate limiting",
-      "summary_original": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
-      "published_display": "2026-12-21",
-      "id": "0d18ab7fbaa2"
-    },
-    {
       "category": "kamera",
       "category_label": "Kamera Sistemleri",
-      "title": "Hindistan Video Gözetim Sistemleri Pazar Büyüklüğü ve Trendler 2035 - IMARC Group",
+      "title": "Hindistan Videolu Gözetim Sistemleri Pazar Büyüklüğü ve Trendler 2035 - IMARC Group",
       "summary": "Hindistan Video Gözetim Sistemleri Pazar Büyüklüğü ve Trendler 2035 IMARC Group",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xYWk0RkoxZjNmSUJKVF9yODd3dGNtdGJvOWpkTlJfVFVqZ1BqY1JTaVpFOUhFdzNCVWd5NENUXy02b1VYV1BuSjUwYnZoQzY5UkQ1NHdraGR0djNqWjBVa01zc2tPYjR0NEhTcFM4LXRUSUNl?oc=5",
       "image_url": null,
@@ -625,11 +505,11 @@
         "Video",
         "Surveillance"
       ],
-      "keywords": "Hindistan Video Gözetim Sistemleri Pazar Büyüklüğü ve Trendler 2035 - IMARC Group Hindistan Video Gözetim Sistemleri Pazar Büyüklüğü ve Trendler 2035 IMARC Group India Video Surveillance Systems Market Size & Trends 2035 - IMARC Group India Video Surveillance Systems Market Size & Trends 2035 IMARC Group IP Camera Video Surveillance",
+      "keywords": "Hindistan Videolu Gözetim Sistemleri Pazar Büyüklüğü ve Trendler 2035 - IMARC Group Hindistan Video Gözetim Sistemleri Pazar Büyüklüğü ve Trendler 2035 IMARC Group India Video Surveillance Systems Market Size & Trends 2035 - IMARC Group India Video Surveillance Systems Market Size & Trends 2035 IMARC Group IP Camera Video Surveillance",
       "title_original": "India Video Surveillance Systems Market Size & Trends 2035 - IMARC Group",
       "summary_original": "India Video Surveillance Systems Market Size & Trends 2035 IMARC Group",
       "published_display": "2026-12-03",
-      "id": "6bdad49f3117"
+      "id": "b83e8b05fb31"
     },
     {
       "category": "kamera",
